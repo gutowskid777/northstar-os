@@ -5,11 +5,17 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash \"$CLAUDE_PROJECT_DIR/brain/tools/reply-brevity.sh\""
-          },
+            "command": "bash \"$CLAUDE_PROJECT_DIR/brain/tools/turn-hook.sh\""
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
           {
             "type": "command",
-            "command": "bash \"$CLAUDE_PROJECT_DIR/brain/tools/rabbit-gate.sh\""
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/brain/tools/due.py\" --hook"
           }
         ]
       }

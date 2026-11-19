@@ -1,7 +1,7 @@
-# brain/brain-state.md — live state
+# brain/brain-state.md: live state
 # HARD CAP: 150 lines / 12,000 bytes. Enforced by brain/tools/brain-guard.sh on every commit.
 # When it would overflow: DON'T append. Move superseded content to brain/history/decisions-YYYY-MM.md.
-# STATUS: PLACEHOLDER — run /setup.
+# STATUS: PLACEHOLDER. Run /setup.
 #
 # Why the cap exists: this file auto-loads at the start of every session. Unbounded, it grows into
 # the single most expensive thing you read, and the boot cost quietly eats the context you wanted

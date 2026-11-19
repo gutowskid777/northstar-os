@@ -4,19 +4,12 @@
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![no dependencies](https://img.shields.io/badge/dependencies-none-success)](https://github.com/gutowskid777/northstar-os)
 
-**It catches you rabbit-holing. It runs itself. Setup takes five minutes.**
+**A personal AI OS for Claude Code. It knows your goals, keeps one queue, and tells you when you drift.**
 
-You know the feeling of surfacing after three hours and realizing none of it mattered. Your AI
-watched the whole thing and said nothing, because it had no idea what you were supposed to be doing.
-
-northstar-os gives it your ranked goals, and then it interrupts you. Mid-answer, in the same turn,
-not in a summary afterwards: *"heads up, your #1 is the launch, and this doesn't move it."* You can
-keep going. It just stops being an accident.
-
-That interruption is a hook, not a rule it has to remember. Every message carries your live #1 and
-has to open with a verdict — **SHIP**, **UPKEEP**, or **RABBIT** — before it does any work. A
-RABBIT verdict files the idea and stops, until you type `override`. It also trips on the phrases
-you use while talking yourself into a detour: *real quick*, *just this one*, *while I'm here*.
+Your goals, tasks and working style live in plain files in one folder. A hook (a small script Claude
+Code runs on every message) puts your goal and your next move next to everything you type, so a side
+quest gets named before it eats the afternoon. Packs add school, your mail and calendar, and a
+knowledge brain, each in its own step.
 
 ```bash
 git clone https://github.com/gutowskid777/northstar-os
@@ -25,169 +18,214 @@ bash brain/tools/install.sh
 claude          # then type /setup
 ```
 
-`/setup` interviews you and writes your goals, your working style and your first task list. Five
-minutes, nothing to fill in by hand. Needs [Claude Code](https://claude.com/claude-code), git and
-python3 — no npm, no accounts, no API keys.
+Copy and paste those four lines into a terminal. `/setup` asks how far you want to go today and
+interviews you. Nothing to fill in by hand. Needs [Claude Code](https://claude.com/claude-code), git
+and python3. No npm, no accounts, no API keys.
 
-The other half is that it costs you nothing to keep. No cron, no daily grooming, no weekly tidy-up.
-Files cap themselves and rotate their own history. The weekly review remembers it's due on its own.
-It proposes its own improvements, scored against your goals, and the default answer is no.
+**See it before you set anything up:** `python3 serve.py --demo`, then open http://127.0.0.1:8000.
+It is a full made-up student's dashboard, and demo mode writes nothing.
 
-![Running /setup in a fresh clone](docs/img/setup-cli.png)
-
-And none of it is a rule you have to trust it to follow. **Every one is a hook, a cap, or a schema
-check** — the state file physically cannot grow past its cap, because the commit gets blocked.
-
-![The dashboard, Home tab](docs/img/dashboard-home.jpg)
-
-If that sounds like a problem you have, a star helps other people find it.
+![Today, in the demo](docs/img/today.png)
 
 ---
 
-## Install, in detail
+## Who it is for
 
-`/setup` asks for your north star, your top 3 ranked, your live projects, how blunt you want it,
-and what's currently on your plate. Then it writes your brain, seeds your queue, and gives you your
-first move.
+- **Anyone who works with Claude Code.** The core: goals in two layers, a drift check on every
+  message, one queue, a folder layout that enforces itself, and guards that hold without anyone
+  remembering them.
+- **Students.** The student pack reads your school sites once, files every class, and puts every due
+  date on one tracker. Then a short daily sync keeps it current.
 
-`install.sh` links the pre-commit guard (git hooks aren't cloned, so this is the one thing a clone
-can't do for you) and deliberately trips it so you watch it block a bad commit before you trust it.
+## Setup is a ladder
 
-On first launch Claude Code will ask you to approve the project hooks in `.claude/settings.json`.
-There are two: `brain/tools/reply-brevity.sh`, nine lines of `cat`, and `brain/tools/rabbit-gate.sh`,
-which reads your goals file and prints. Read both before you say yes. Approving a hook from a repo
-you cloned without reading it is a bad habit, and these are short enough that you don't have to.
+Go as far as you want today. Every rung you skip has its own command for later.
 
----
+| Rung | What you get | Command | Time |
+|---|---|---|---|
+| Quick | The core: goals, working style, first tasks, your next move | `/setup` | about 5 min |
+| Student | The core, then every class filed from your school sites | `/setup`, or `/school` later | about 20 min |
+| Full | Everything, one step at a time, each one skippable | `/setup` | 30 to 45 min |
+| Connect | Gmail, Google Calendar, Slack: who is waiting on you, your week | `/connect` | about 5 min |
+| Footprint | The knowledge brain, from your own files, chats, Notes and texts | `/footprint` | 15 min to start |
+| Dashboard | Your own page, built from the tiles you pick | `/dashboard` | about 2 min |
 
-## What you get
-
-**A brain that loads in four files.** `brain-state.md` (what's happening), `goals.md` (the ranking),
-`rules.md` (how it behaves), `facts-core.md` (things it must never invent about you). All four are
-size-capped, so session startup stays cheap forever instead of slowly eating your context window.
-
-**One queue.** `brain/queue.json`. Every task, idea, and open decision in a single file. Ideas park
-by default and only graduate by out-ranking something you're already doing. "Noted" without a row
-means not noted.
-
-**A dashboard.** `python3 serve.py`, then `127.0.0.1:8000`. Your brief, your projects on a kanban,
-your todos, a nested life list, an archive. One HTML file and one Python file, both zero-dependency,
-localhost only.
-
-![The dashboard, Builds tab](docs/img/dashboard-builds.jpg)
-
-**Guard rails that hold when nobody's watching.** See below.
+Each step says what it is, what it will read and how long it takes before it asks for anything.
+After setup, `/sync` runs every job that is due, `/move` shows your next move, `/weekly-review`
+prunes the queue, and `/retire` closes a chat so the files hold what it learned.
 
 ---
 
-## The part nobody else has
+## What makes it different
 
-Every "AI second brain" repo ships rules. Rules get read once at session start and buried by turn
-forty. You can write the same rule in seven different files and it still fades, because the problem
-was never that the rule was missing. The problem is distance.
+Every "AI second brain" ships rules. Rules get read once at the start of a chat and are buried by
+turn forty. So here, every rule is backed by a mechanism: a hook, a cap, a schema check or a guard.
 
-So the rules here are backed by mechanisms:
-
-| The rule | What actually enforces it |
+| The rule | What enforces it |
 |---|---|
-| Keep state small | Pre-commit hook rejects `brain-state.md` over 150 lines or 12KB |
-| Don't corrupt the queue | Schema check: unique ids, required fields, `_meta.count` must match reality |
-| Don't let a stale session erase your work | Mass-erase guard blocks any commit dropping 10+ row ids without a rotation file alongside it |
-| Never commit a secret | Regex scan of every staged addition, plus a hard block on `credentials.md` |
-| Don't rabbit-hole | A `UserPromptSubmit` hook that names your #1 and demands a SHIP/UPKEEP/RABBIT verdict before any work, and won't proceed on RABBIT without the override word |
-| Keep replies short | A `UserPromptSubmit` hook that reinjects the contract on every single message |
-| Keep the folder tree intact | Pre-commit check: four kinds at the root, a mandatory `context.md` per project, a closed file list at `brain/` root |
-| Run the weekly review | A watermark in `routines/config.json`, checked at session start |
+| Stay on your goals | `brain/tools/turn-hook.sh` runs on every message with your long-term goal, this season's #1 and your move |
+| Drift means off both goal layers | The check counts work as on-goal when it serves the long-term goal, its chain, a season priority or a dated obligation. Two modes: a one-line heads-up once per chat (default), or a hard stop until you type `override` |
+| Keep the folders clean | `brain/tree.json` is the folder law and `tree-check.py` judges it at every commit. A new top folder, a stray file in `brain/` or a project without a `context.md` is blocked |
+| Keep state small | The pre-commit guard blocks `brain-state.md` over 150 lines and the queue over 250 rows |
+| Do not corrupt the queue | Schema check: unique ids, required fields, a row count that must match |
+| Do not lose a session's work | The guard blocks a commit that drops more than 10 queue rows without a rotation file |
+| Never commit a secret | A scan of every staged line for key-shaped text, and a hard block on `brain/credentials.md` |
+| Run what is due, with no cron | Every job writes to a run log. At chat start, `due.py` lists what is due and offers it in one line |
+| Keep your brain private | The pre-push guard blocks pushing a filled-in brain to the public project, or to any repo GitHub says is public |
+| Change rules from evidence | `chat-friction.py` lists your own corrections from recent chats. The weekly review proposes at most one rule change from them |
 
-The install script deliberately trips the guard so you watch it block a bad commit before you trust
-it with anything.
+`install.sh` trips the guard on purpose, so you watch it block a bad commit before you trust it.
+Nothing is ever deleted: overflow rotates into `brain/history/`, and retired files move to `_trash/`.
 
-**Nothing is ever deleted.** State overflows into `brain/history/decisions-YYYY-MM.md`. Closed queue
-rows rotate into `brain/history/queue-closed-YYYY-MM.json`. Rotation fires at 90% of cap rather than
-on a schedule, because a ritual you perform every session is upkeep, and upkeep is the exact thing
-this is built to avoid.
+**Goals in two layers.** `brain/goals.md` holds where you are going in your own words, and how your
+kinds of work feed it and each other (projects become a portfolio, the portfolio gets interviews).
+Then this season's top three, re-cut at a date you pick. A side project that feeds your portfolio is
+on-goal. Rebuilding your notes app for the third time is not.
 
 ---
 
-## Try it before you set it up
+## The student pack
 
-```bash
-python3 serve.py
-```
+One scan in your own signed-in Chrome files every class. It uses Claude in Chrome (the browser
+extension that lets Claude read pages you are signed in to) to read Canvas and Gradescope, then
+builds `school/<term>/<class>/` with the files sorted by kind, the announcements, an overview made
+from the syllabus, and every dated assignment on the tracker. No typing in due dates. It also lists
+the parts of your grade that have no due date (participation, weekly labs), so you know what the
+tracker cannot warn you about.
 
-The dashboard boots with example data so every tab has something in it. `example/` holds a fully
-populated brain for a fictional user, so you can see what a filled-in `goals.md`, `queue.json`, and
-`brain-state.md` actually look like before you write your own.
+No Chrome extension, or a school that is not on Canvas? It steps down a ladder: a Canvas access token,
+the Canvas calendar feed, notice emails through Gmail, or syllabus files you drop in a folder.
+
+**The tracker** is every assignment, quiz and exam with its date and status. Stars and statuses you
+set are yours: a sync only moves their dates and never removes a row. It holds no grades.
+
+![The tracker, in the demo](docs/img/tracker.png)
+
+**Lecture transcripts.** Record class with the Voice Memos app and your Mac writes the transcript on
+its own, on the device. Say "file my lectures" and Claude files each one under the right class by its
+time slot and writes short notes beside it. `/school` walks you through it the first time.
+
+**What it never does.** It never submits, uploads, clicks a submit button or types a password. It
+does not write your coursework. It organizes your classes and helps you study, and the work you hand
+in is yours. Check your school's rules before recording a class.
+
+---
+
+## Connect and Footprint
+
+**Connect** (`/connect`) uses the connectors you already linked to your Claude account (Settings,
+then Connectors). Gmail: the few threads where a real person is waiting on you, plus school notices.
+Google Calendar: your next 7 days with a clash check. Slack: direct messages and mentions waiting on
+you. Optionally, a voice profile learned from 30 to 50 emails you sent, so drafts sound like you; you
+approve five examples first. It stores who and one line, never message bodies. Reading is the only
+standing permission: nothing is sent, replied to or marked read without your yes in that chat.
+
+**Footprint** (`/footprint`) builds a knowledge brain in `brain/knowledge/`: people, projects,
+decisions, facts and a timeline, from your own written files, your Claude Code chats, and on a Mac,
+Apple Notes and iMessage. Sources turn on one at a time, each with a size estimate first.
+- It stays on your machine and in your own private repo. Raw text is never committed.
+- Extraction runs through your own Claude subscription (the `claude` command). No API key.
+- Each run stops at 25 model calls, so a big footprint builds over several sessions.
+- Passwords, codes and card numbers are always held back, and so is romance by default. Add any topic
+  you want left out.
+
+Exactly what each part reads and what leaves your computer: [docs/privacy.md](docs/privacy.md).
+
+---
+
+## The dashboard
+
+`python3 serve.py`, then http://127.0.0.1:8000. `/dashboard` builds your own page from tiles in a
+two-minute interview: your move, what
+is due, your week, who needs you, school news, the queue, projects, and job status. Less is more:
+pick the three or four you will look at, and a tile with no data is not shown at all. The Tracker
+tab holds every school item.
+
+The status tile has one row per recurring job and one box per week for the last 8 weeks. Each run is
+a bar in its week's box, so a weekly job reads as one fat bar, and a second run that week splits the
+box in two. A daily or weekly job that missed a week shows a dashed empty box.
+
+![Weekly status bars, in the demo](docs/img/status.png)
+
+One HTML file and one Python file, both with no dependencies, on your machine only.
+
+---
+
+## Requirements and honest limits
+
+- Claude Code, git and python3. That is all the core needs.
+- The school scan needs the Claude in Chrome extension. The ladder works without it, with less.
+- Lecture transcripts, Apple Notes and iMessage are macOS only. Everything else runs anywhere.
+- The Canvas scan has run for real at one school so far: six classes, about 300 files and 54 dated
+  assignments found and sorted in under a minute. The Gradescope scan, the token path and the
+  read of other school sites have only run against made-up data. Schools set Canvas up
+  differently, and yours may need a fix. Issues are welcome.
+- The Notes and iMessage readers are tested on made-up data, not yet on many real Macs. Run their
+  size estimate first, as `/footprint` does.
+- Connect routines run inside a chat with your real connectors. Tool names differ between installs,
+  so the routines find tools by the connector's name.
+- There is no cron and nothing runs in the background. Jobs run when you open a chat and they are
+  due, or when you ask. Close your laptop for a week and nothing happens.
+
+---
+
+## Security
+
+`serve.py` binds `127.0.0.1` only, refuses cross-origin writes, requires `Content-Type:
+application/json`, serves nothing outside `dashboard/`, and writes atomically with a backup. It has no
+login by design, because it is a single-user local tool. Do not port-forward it or run it on a shared
+machine.
+
+Once you run `/setup`, this folder holds your goals and tasks, and maybe your classes and other
+people's messages. It belongs in your own private repo. `/setup` gives you the commands, and the
+pre-push guard blocks the public project as a target. `brain/credentials.md` is gitignored and
+guard-blocked, but git history is forever, and the guard only checks commits made after you install
+it.
+
+On first launch Claude Code asks you to approve the project hooks in `.claude/settings.json`. There
+are two: `brain/tools/turn-hook.sh` (reads your goals and prints a few lines) and
+`brain/tools/due.py --hook` (reads the run log and prints what is due). Read both before you say yes.
 
 ---
 
 ## Layout
 
 ```
-CLAUDE.md              55 lines. Zero live data. Names the four files to read at session start.
-AGENTS.md              The same contract for Codex, Cursor, and anything else.
-brain/                 Root holds only what loads at session start. The list is closed.
-  brain-state.md       Live state. Capped at 150 lines.
-  goals.md             The ranked anchor. Everything is scored against this.
-  rules.md             The constitution. Generic, safe to pull updates into.
-  rules.local.md       Your working style. Yours, never overwritten.
-  facts-core.md        Atomic facts. Capped at 50 lines.
-  queue.json           THE queue. Capped at 250 rows.
-  doc-structure.md     The tree, and the doc rules. Enforced by the guard.
-  docs/                Standing docs you don't read every session.
-  history/             Where everything rotates. Nothing is deleted.
-  routines/            Weekly review, Your Move, capture, grind mode. Plus the watermark file.
-  tools/               brain-guard.sh, rabbit-gate.sh, reply-brevity.sh, install.sh
-projects/<name>/       Your projects. context.md at the top of each is mandatory.
-.claude/
-  settings.json        Wires both hooks via $CLAUDE_PROJECT_DIR. Cloning is the install.
-  commands/            /setup  /sync  /weekly-review  /move
-serve.py               Zero-dependency dashboard server, localhost only.
-dashboard/             One HTML file plus seed data.
-example/               A fictional user's fully populated brain.
-docs/                  how-it-works.md, customizing.md
-_trash/                Gitignored. Retired things move here; nothing is ever rm'd.
+CLAUDE.md  AGENTS.md     The boot map. No live data. Names the four files to read at chat start.
+brain/                   The core. Its root is a closed list of files.
+  goals.md               Two layers: where you are going, and this season's top three
+  your-move.md           The one thing to do next
+  queue.json             THE queue. Every task, idea and decision. Capped at 250 rows
+  brain-state.md         Live state. Capped at 150 lines
+  rules.md  rules.local.md   How it behaves (generic), and your own style (never overwritten)
+  facts-core.md          Facts about you, so nothing gets invented. Capped at 50 lines
+  tree.json              The folder law as data
+  tools/                 turn-hook.sh, brain-guard.sh, push-guard.sh, tree-check.py, due.py, runlog.py ...
+  routines/              Weekly review, retire, your move, plus config.json
+  workflows/             Your own methods, saved the second time you explain one
+  knowledge/             Only with the footprint pack
+packs/                   student, connect, footprint. Each: README, pack.json, install.py, routines
+school/                  Only with the student pack: term, then class, then kind
+projects/<name>/         Your projects. Each has a context.md
+dashboard/  serve.py     The local dashboard and its data. dashboard/demo/ is the made-up data set
+.claude/                 settings.json (the two hooks) and the slash commands
+docs/  example/          How it works, and a fictional user's filled-in brain
+_trash/                  Gitignored. Retired things move here; nothing is ever deleted
 ```
 
----
-
-That tree is enforced, not suggested: the pre-commit guard rejects a new top-level folder, a file
-loose in `projects/`, a project with no `context.md`, and anything dropped at `brain/` root that
-isn't on the list. Changing the shape means editing the guard and `brain/doc-structure.md` in the
-same commit, which is the right amount of friction for a structural decision.
+That tree is enforced, not suggested. A new top folder goes through
+`python3 brain/tools/tree-check.py add-root <name>`, which is what the pack installers use.
 
 ---
 
 ## Make it yours
 
-`rules.md` is generic and `rules.local.md` is yours, so you can pull updates to the constitution
-without losing your own preferences. `/setup` writes the local file; after that, add to it whenever
-you catch yourself giving the same correction twice. That is the highest-value maintenance this
-system asks of you, and it's optional.
+`rules.md` is generic and `rules.local.md` is yours, so you can pull updates without losing your
+preferences. Add a line to `rules.local.md` whenever you catch yourself giving the same correction
+twice. `example/` holds a fictional user's filled-in brain, so you can see what good looks like.
 
-`docs/customizing.md` covers adding routines, adding slash commands, changing the caps, and turning
-individual guards off.
-
----
-
-## Security
-
-`serve.py` binds `127.0.0.1` only, refuses cross-origin writes, requires
-`Content-Type: application/json`, serves nothing outside `dashboard/`, and writes atomically with a
-backup. It's still unauthenticated by design, because it's a single-user local tool. **Don't
-port-forward it and don't run it on a shared machine.**
-
-If you fork this and make your fork public, blank `brain/facts-core.md` and the People section
-first, and check `git log -p` before you push. `credentials.md` is gitignored and guard-blocked, but
-git history is forever and the guard only runs on commits made after you install it.
-
----
-
-## Roadmap
-
-- A contacts module (relationship cadences, follow-up nudges), currently held back because it needs
-  its editor ported before it would be usable rather than decorative.
-- Optional phone mirror for Your Move.
+More: [how it works](docs/how-it-works.md), [customizing](docs/customizing.md),
+[writing a pack](docs/packs.md), [privacy](docs/privacy.md).
 
 ---
 

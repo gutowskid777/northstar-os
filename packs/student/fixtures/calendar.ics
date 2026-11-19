@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example University//Canvas Fixture//EN
+BEGIN:VEVENT
+UID:event-assignment-5002
+DTSTART:20261124T045900Z
+SUMMARY:Problem Set 2 [BIO 1010 Intro Biology]
+URL:https://canvas.example.edu/courses/1001/assignments/5002
+END:VEVENT
+BEGIN:VEVENT
+UID:event-calendar-event-77
+DTSTART;VALUE=DATE:20261119
+SUMMARY:Essay workshop [HIST 1500 Modern World History]
+END:VEVENT
+BEGIN:VEVENT
+UID:event-assignment-8801
+DTSTART:20261203T170000Z
+SUMMARY:Poster draft [ART 1200 Studio Drawing,
+  Section 2]
+END:VEVENT
+END:VCALENDAR

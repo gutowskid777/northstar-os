@@ -1,5 +1,5 @@
-# brain/facts-core.md — atomic facts, so they can never be invented
-# EXAMPLE FILE — fictional. Yours lives at brain/facts-core.md.
+# brain/facts-core.md: atomic facts, so they can never be invented
+# EXAMPLE FILE, fictional. Yours lives at brain/facts-core.md.
 # CAP: 50 content lines. Adding one means cutting one.
 # Never put passwords or keys here. Those go in credentials.md, which is gitignored.
 
@@ -20,10 +20,10 @@
 
 ## Projects and surfaces
 
-- **Trailmark** — hike planning app. trailmark.app. Next.js, Postgres, Stripe. Solo project.
-- **trailmark.blog** — writing, on the same domain. Currently one draft, nothing published.
-- **Northgate** — client, active, invoiced monthly.
-- **Basil Co** — client, paused, waiting on their side.
+- **Trailmark**: hike planning app. trailmark.app. Next.js, Postgres, Stripe. Solo project.
+- **trailmark.blog**: writing, on the same domain. Currently one draft, nothing published.
+- **Northgate**: client, active, invoiced monthly.
+- **Basil Co**: client, paused, waiting on their side.
 - Code lives in `~/dev/`. Trailmark deploys on push to `main`, no staging environment.
 
 ## Hard rules
@@ -35,6 +35,6 @@
 
 ## People
 
-- **Jordan** — Northgate's PM, the only contact who matters there. Prefers async, hates calls.
-- **Rae** — friend, designer, will trade feedback for beer. The person to ask before shipping
+- **Jordan**: Northgate's PM, the only contact who matters there. Prefers async, hates calls.
+- **Rae**: friend, designer, will trade feedback for beer. The person to ask before shipping
   anything visual.

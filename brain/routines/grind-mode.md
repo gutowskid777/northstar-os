@@ -24,11 +24,11 @@ orchestrator itself stays thin and never holds the full output of everything it 
    never know the fan-out width before you look, and guessing it wrong is the expensive mistake.
 2. **Fan out, one item per agent.** Each returns structured data, not prose. Each writes its own
    artifact to its own path so nothing collides.
-3. **Verify adversarially.** For anything a fan-out *found* (bugs, risks, opportunities), spawn
+3. **Verify adversarially.** For anything a fan-out found (bugs, risks, opportunities), spawn
    independent checkers prompted to REFUTE the finding, not confirm it. A finding that survives a
    genuine attempt to kill it is worth acting on. One that was only ever confirmed is not.
 4. **Synthesize from the files**, not from the agents' return values.
-5. **Report what got dropped.** If the run capped coverage anywhere — top-N, no retries, sampling —
+5. **Report what got dropped.** If the run capped coverage anywhere (top-N, no retries, sampling),
    say so. Silent truncation reads exactly like complete coverage, and that's how a run gets
    trusted more than it earned.
 

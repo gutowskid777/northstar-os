@@ -31,8 +31,12 @@
         "rationale",
         "next",
         "verified_by",
-        "expires"
-      ]
+        "expires",
+        "updated",
+        "due"
+      ],
+      "score": "optional int 0-10, written by brain/tools/queue-rank.py --write. Never required; the guard checks the range when present.",
+      "due": "optional YYYY-MM-DD. A dated obligation: queue-rank.py ranks it up as the date nears."
     },
     "caps": "250 rows / 300,000 bytes, enforced by brain/tools/brain-guard.sh at commit time. Rotate at 90% of cap, not on a schedule.",
     "rotation": "Move rows with a closed status dated before the current month to brain/history/queue-closed-YYYY-MM.json. Rotate, never delete.",
@@ -47,7 +51,7 @@
       "status": "todo",
       "starred": true,
       "project_id": "example-site",
-      "text": "Example starred task - this is what Today's Focus shows on the Home tab",
+      "text": "Example starred task: starred rows sit at the top of the Up next tile",
       "created": "2026-01-12"
     },
     {
@@ -57,7 +61,7 @@
       "status": "todo",
       "starred": false,
       "project_id": "example-site",
-      "text": "Example task - unstarred, so it only shows under All or its project tab",
+      "text": "Example task: unstarred, so it sits under the starred rows",
       "created": "2026-01-11"
     },
     {
@@ -67,7 +71,7 @@
       "status": "todo",
       "starred": true,
       "project_id": "example-app",
-      "text": "Example starred task on a second project - replace with your own",
+      "text": "Example starred task on a second project: replace with your own",
       "created": "2026-01-10"
     },
     {
@@ -77,7 +81,7 @@
       "status": "todo",
       "starred": false,
       "project_id": "general",
-      "text": "Example task with no project - anything typed into the General add row lands here",
+      "text": "Example task with no project: a row does not need one",
       "created": "2026-01-09"
     },
     {
@@ -87,7 +91,7 @@
       "status": "done",
       "starred": false,
       "project_id": "example-site",
-      "text": "Example finished task - marked done, so it shows on the Archive tab",
+      "text": "Example finished task: marked done, so it shows on the Archive tab",
       "created": "2026-01-08",
       "verified_by": "dashboard/data/projects.json"
     },
@@ -98,7 +102,7 @@
       "status": "parked",
       "starred": false,
       "project_id": "general",
-      "text": "Example idea - parked by default, kept in the same file, never shown on the Todo tab",
+      "text": "Example idea: parked by default, kept in the same file, never shown as a task",
       "created": "2026-01-07"
     },
     {
@@ -108,7 +112,7 @@
       "status": "open",
       "starred": false,
       "project_id": "example-app",
-      "text": "Example open decision - replace with a real call only you can make",
+      "text": "Example open decision: replace with a real call only you can make",
       "created": "2026-01-06"
     }
   ]

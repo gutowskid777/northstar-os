@@ -1,0 +1,184 @@
+[
+ {
+  "match": "SOURCE: chats 0a1b2c3d",
+  "answer": {
+   "facts": [
+    {
+     "kind": "decision",
+     "who": "Trailmark",
+     "topic": "work",
+     "text": "Sam dropped the agency retainer and moved Fridays to Trailmark.",
+     "date": "2026-06-02"
+    },
+    {
+     "kind": "person",
+     "who": "Priya Shah",
+     "topic": "",
+     "text": "Priya Shah offered to beta test the Trailmark export feature.",
+     "date": "2026-06-02"
+    },
+    {
+     "kind": "fact",
+     "who": "me",
+     "topic": "tools",
+     "text": "Sam keeps a billing sandbox test card 4242 4242 4242 4242 for Trailmark.",
+     "date": "2026-06-02"
+    }
+   ]
+  }
+ },
+ {
+  "match": "SOURCE: notes \"Trip plan\"",
+  "answer": {
+   "facts": [
+    {
+     "kind": "event",
+     "who": "Marcus Hale",
+     "topic": "",
+     "text": "Sam plans a coast trip with Marcus Hale in August 2026.",
+     "date": "2026-08"
+    },
+    {
+     "kind": "person",
+     "who": "Marcus Hale",
+     "topic": "",
+     "text": "Marcus Hale books the cabin for the August trip and Sam owes him half, about 180 dollars.",
+     "date": "2026-05-10"
+    }
+   ]
+  }
+ },
+ {
+  "match": "SOURCE: notes \"Pricing ideas\"",
+  "answer": {
+   "facts": [
+    {
+     "kind": "decision",
+     "who": "Trailmark pricing",
+     "topic": "work",
+     "text": "Sam decided against a Trailmark free tier because support time is the real cost.",
+     "date": "2026-04-03"
+    },
+    {
+     "kind": "project",
+     "who": "Trailmark",
+     "topic": "",
+     "text": "Trailmark plans a 29 dollar team plan once five people ask for it.",
+     "date": "2026-04-03"
+    }
+   ]
+  }
+ },
+ {
+  "match": "SOURCE: notes \"Books\"",
+  "answer": {
+   "facts": [
+    {
+     "kind": "fact",
+     "who": "me",
+     "topic": "tastes",
+     "text": "Sam finished Deep Work in February 2026 and wants to reread The Pragmatic Programmer.",
+     "date": "2026-03-01"
+    }
+   ]
+  }
+ },
+ {
+  "match": "SOURCE: imessage priya-shah",
+  "answer": {
+   "facts": [
+    {
+     "kind": "person",
+     "who": "Priya Shah",
+     "topic": "",
+     "text": "Priya Shah starts a new job at the bike co-op on the 15th.",
+     "date": "2026-10-10"
+    },
+    {
+     "kind": "person",
+     "who": "Priya Shah",
+     "topic": "",
+     "text": "Priya Shah offered to beta test the Trailmark export feature.",
+     "date": "2026-10-09"
+    }
+   ]
+  }
+ },
+ {
+  "match": "SOURCE: imessage alex-kim",
+  "answer": {
+   "facts": [
+    {
+     "kind": "person",
+     "who": "Alex Kim",
+     "topic": "",
+     "text": "Alex Kim kissed Jordan Lee after the concert.",
+     "date": "2026-10-19"
+    },
+    {
+     "kind": "person",
+     "who": "Alex Kim",
+     "topic": "",
+     "text": "Alex Kim goes climbing with Sam on Thursdays.",
+     "date": "2026-10-20"
+    }
+   ]
+  }
+ },
+ {
+  "match": "SOURCE: imessage marcus-hale",
+  "answer": {
+   "facts": [
+    {
+     "kind": "event",
+     "who": "Marcus Hale",
+     "topic": "",
+     "text": "Marcus Hale booked the cabin for August 14 to 17.",
+     "date": "2026-10-29"
+    }
+   ]
+  }
+ },
+ {
+  "match": "SOURCE: written projects/trailmark/context.md",
+  "answer": {
+   "facts": [
+    {
+     "kind": "project",
+     "who": "Trailmark",
+     "topic": "",
+     "text": "Trailmark is a small app for logging hikes that launched in January 2026 with four paying users.",
+     "date": "2026-01"
+    }
+   ]
+  }
+ },
+ {
+  "match": "SOURCE: connectors gmail",
+  "answer": {
+   "facts": [
+    {
+     "kind": "person",
+     "who": "Dana Wells",
+     "topic": "",
+     "text": "Dana Wells said she would love to join the Trailmark beta and logs about three hikes a week.",
+     "date": "2026-09-14"
+    }
+   ]
+  }
+ },
+ {
+  "match": "PRIVACY CHECK",
+  "answer": {
+   "verdicts": [
+    false
+   ]
+  }
+ },
+ {
+  "match": "*",
+  "answer": {
+   "facts": []
+  }
+ }
+]

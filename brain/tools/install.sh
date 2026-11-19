@@ -1,5 +1,5 @@
 #!/bin/bash
-# install.sh — wires up the one thing a git clone can't do for you.
+# install.sh: wires up the one thing a git clone can't do for you.
 #
 # Git hooks live in .git/hooks/, which is not tracked and not cloned. So brain-guard.sh ships in
 # the repo where you can read it, and this links it into place. Run it once after cloning.
@@ -26,7 +26,7 @@ if command -v python3 >/dev/null 2>&1; then
   echo "  ✓ python3  $(python3 --version 2>&1 | cut -d' ' -f2)"
 else
   echo "  ✖ python3 not found."
-  echo "    Needed by: the dashboard server (serve.py) and the queue schema check in brain-guard."
+  echo "    Needed by: the dashboard server (serve.py), the folder check, the run log and the queue check."
   echo "    macOS: xcode-select --install    Debian/Ubuntu: sudo apt install python3"
   exit 1
 fi
@@ -47,12 +47,48 @@ cat > "$HOOK" <<'SHIM'
 exec "$(git rev-parse --show-toplevel)/brain/tools/brain-guard.sh"
 SHIM
 chmod +x "$HOOK"
-chmod +x "$ROOT/brain/tools/brain-guard.sh" "$ROOT/brain/tools/reply-brevity.sh" "$ROOT/brain/tools/rabbit-gate.sh"
-echo "  ✓ pre-commit hook installed → brain/tools/brain-guard.sh"
+for t in brain-guard.sh push-guard.sh turn-hook.sh install.sh tree-check.py runlog.py queue-rank.py chat-friction.py due.py; do
+  [ -f "$ROOT/brain/tools/$t" ] && chmod +x "$ROOT/brain/tools/$t"
+done
+echo "  ✓ pre-commit hook installed: brain/tools/brain-guard.sh"
+
+# --- 2a. the pre-push hook ---------------------------------------------------------------------
+# Keeps a filled-in brain out of a public repo (brain/tools/push-guard.sh says exactly what it checks).
+PUSH_HOOK="$HOOK_DIR/pre-push"
+if [ -e "$PUSH_HOOK" ] && ! grep -q 'push-guard.sh' "$PUSH_HOOK" 2>/dev/null; then
+  cp "$PUSH_HOOK" "$PUSH_HOOK.pre-northstar.bak"
+  echo "  ! An existing pre-push hook was backed up to $(basename "$PUSH_HOOK").pre-northstar.bak"
+fi
+cat > "$PUSH_HOOK" <<'SHIM'
+#!/bin/bash
+# Installed by brain/tools/install.sh. The logic lives in the repo so it's reviewable.
+exec "$(git rev-parse --show-toplevel)/brain/tools/push-guard.sh" "$@"
+SHIM
+chmod +x "$PUSH_HOOK"
+echo "  ✓ pre-push hook installed: brain/tools/push-guard.sh (a filled-in brain never goes to a public repo)"
+
+# --- 2b. the per-message hook ---------------------------------------------------------------
+# .claude/settings.json already wires brain/tools/turn-hook.sh into every message. Prove it runs.
+HOOK_OUT=$(printf '{"prompt":"install check"}' | CLAUDE_PROJECT_DIR="$ROOT" bash "$ROOT/brain/tools/turn-hook.sh" 2>/dev/null || true)
+if [ -n "$HOOK_OUT" ]; then
+  echo "  ✓ per-message hook runs: brain/tools/turn-hook.sh (wired in .claude/settings.json)"
+else
+  echo "  ! brain/tools/turn-hook.sh printed nothing. Check that the file exists and .claude/settings.json points at it."
+fi
+
+# --- 2c. the folder law ----------------------------------------------------------------------
+if TREE_OUT=$(python3 "$ROOT/brain/tools/tree-check.py" --all 2>&1); then
+  echo "  ✓ folder law: $(printf '%s' "$TREE_OUT" | head -1 | sed 's/^Folder check: //')"
+else
+  echo "  ! the folder law found problems in files already here. They will not block this install, but"
+  echo "    a commit that adds more will be blocked. What is wrong and how to fix each one:"
+  printf '%s\n' "$TREE_OUT" | sed 's/^/    /'
+fi
 
 # --- 3. prove the guard actually fires -------------------------------------------------------
 # A hook you haven't seen block anything is a hook you don't trust. So trip it on purpose.
-echo -n "  · testing the guard... "
+# The test makes the queue's row counter wrong on purpose, tries to commit it, and puts it back.
+echo -n "  · testing the guard (a commit with a broken queue must be blocked)... "
 TMPQ=$(mktemp)
 cp "$ROOT/brain/queue.json" "$TMPQ"
 
@@ -100,9 +136,9 @@ if python3 -c "import json,sys; sys.exit(0 if json.load(open('brain/queue.json')
 import json, re, datetime, pathlib
 
 FILES = ["brain/queue.json", "dashboard/data/projects.json",
-         "dashboard/data/life-data.json", "dashboard/data/morning-brief.json"]
+         "dashboard/data/life-data.json"]
 # No trailing \b: it would fail on "2026-01-15T07:00:00Z", because the boundary between
-# "5" and "T" doesn't exist and morning-brief's generated_at would never be restamped.
+# "5" and "T" doesn't exist and a full timestamp would never be restamped.
 DATE = re.compile(r"(?<![\d-])(\d{4})-(\d{2})-(\d{2})")
 
 # Anchor on the QUEUE's newest date, not the newest across every file. Anchoring on the max
@@ -146,17 +182,14 @@ fi
 # --- 5. what's next --------------------------------------------------------------------------
 cat <<'NEXT'
 
-  Done. Two things left:
+  Done. Next:
 
     1.  claude        then type  /setup
         It interviews you and writes your goals, facts, working style, and first queue rows.
 
     2.  python3 serve.py
-        The dashboard, at http://127.0.0.1:8000 — localhost only, no dependencies.
+        The dashboard, at http://127.0.0.1:8000 (localhost only, no dependencies).
 
   The guard now runs on every commit in this repo. To see the rest of what's enforced:
   docs/how-it-works.md
-
-  If this ends up being useful, a star is the only thing I'd ask for:
-  https://github.com/gutowskid777/northstar-os
 NEXT

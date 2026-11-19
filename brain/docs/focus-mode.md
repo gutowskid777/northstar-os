@@ -1,5 +1,5 @@
-# Focus mode — a pomodoro conductor
-# STATUS: STANDALONE — deliberately NOT wired into the brain. Not auto-loaded, not referenced in
+# Focus mode: a pomodoro conductor
+# STATUS: STANDALONE. Deliberately NOT wired into the brain. Not auto-loaded, not referenced in
 # rules.md or CLAUDE.md. It's here because it's useful, not because it's part of the system.
 # To use it in any chat: say "read brain/docs/focus-mode.md and run it."
 
@@ -21,7 +21,7 @@ One task per block. That's the entire idea.
 
 ## Rules of the block
 
-- **ONE task per block.** If your mind jumps to something else mid-block, say it out loud — it gets
+- **ONE task per block.** If your mind jumps to something else mid-block, say it out loud: it gets
   held for a later block and you don't switch. Capturing the impulse is what makes ignoring it
   possible.
 - **No lecture on a drift.** If you come back having done something else, you just get pointed at
@@ -34,9 +34,9 @@ One task per block. That's the entire idea.
 
 Swap these per session; it's a template, not a prescription.
 
-- **Block 1 — Clear the open loops.** Every unanswered thread, reply and re-launch.
-- **Block 2 — Review what came back.** Look at finished work, capture feedback as you go.
-- **Block 3 — Send the feedback.** Push it all back out, let it run.
-- **Block 4 — Start the long job.** Kick off whatever takes an hour, so it churns while you're free.
+- **Block 1: Clear the open loops.** Every unanswered thread, reply and re-launch.
+- **Block 2: Review what came back.** Look at finished work, capture feedback as you go.
+- **Block 3: Send the feedback.** Push it all back out, let it run.
+- **Block 4: Start the long job.** Kick off whatever takes an hour, so it churns while you're free.
 
 After about an hour and a half everything has had a pass, nothing is dying out, and the queue moved.

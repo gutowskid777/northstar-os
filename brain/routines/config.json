@@ -1,7 +1,31 @@
 {
   "_meta": {
     "what": "Watermarks and cadences for the recurring routines. This tiny file is what lets the system run rituals with NO cron and NO scheduler: the session-start read checks the dates here and nudges when something is due. A cloud cron would only ever see last-pushed state, so it would demand constant pushing, which is upkeep.",
-    "updated": "2026-01-15"
+    "updated": "2026-11-18"
+  },
+  "drift": {
+    "mode": "flag",
+    "tell_phrases": [
+      "just this one",
+      "real quick",
+      "quick thing",
+      "quick one",
+      "not a rabbit hole",
+      "not tryna",
+      "before i leave",
+      "before i go",
+      "one more thing",
+      "while i'm here",
+      "while im here",
+      "small thing",
+      "might as well",
+      "then i'll stop",
+      "just gonna",
+      "shouldn't take long",
+      "super quick",
+      "last thing"
+    ],
+    "note": "How strict the drift check is. flag (the default): one line, judged, then the user's pick, once per chat. gate: a SHIP / UPKEEP / RABBIT verdict before any work, and RABBIT waits for the user to type override. tell_phrases: the words people type while talking themselves into a detour. Add your own; the hook reads this list on every message."
   },
   "weekly_review": {
     "last_review": null,
@@ -14,5 +38,6 @@
     "last_ingested": null,
     "last_run_summary": null,
     "note": "Optional. Point 'source' at a file or doc you brain-dump into. The watermark stops the same notes being ingested twice."
-  }
+  },
+  "packs": {}
 }

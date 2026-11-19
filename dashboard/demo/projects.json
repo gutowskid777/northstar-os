@@ -1,0 +1,83 @@
+[
+ {
+  "id": "cafe-app",
+  "code": "CAFE",
+  "name": "Cafe shift-swap app",
+  "status": "active",
+  "phase": "build",
+  "priority": 1,
+  "stack": [
+   "Python"
+  ],
+  "collaborators": [],
+  "next_actions": [
+   "Ship the swap request screen",
+   "Ask two coworkers to try it"
+  ],
+  "notes": "",
+  "last_updated": "2026-11-17"
+ },
+ {
+  "id": "portfolio",
+  "code": "SITE",
+  "name": "Portfolio site",
+  "status": "active",
+  "phase": "polish",
+  "priority": 2,
+  "stack": [
+   "HTML"
+  ],
+  "collaborators": [],
+  "next_actions": [
+   "Write the cafe app case study"
+  ],
+  "notes": "",
+  "last_updated": "2026-11-14"
+ },
+ {
+  "id": "econ-model",
+  "code": "MODEL",
+  "name": "Rent price model",
+  "status": "queue",
+  "phase": "spec",
+  "priority": 3,
+  "stack": [
+   "Python"
+  ],
+  "collaborators": [],
+  "next_actions": [
+   "Pull last year's listings"
+  ],
+  "notes": "",
+  "last_updated": "2026-11-06"
+ },
+ {
+  "id": "climb-log",
+  "code": "CLIMB",
+  "name": "Climbing log",
+  "status": "paused",
+  "phase": "idea",
+  "priority": 4,
+  "stack": [],
+  "collaborators": [],
+  "next_actions": [
+   "Pick it back up after finals"
+  ],
+  "notes": "",
+  "last_updated": "2026-10-19"
+ },
+ {
+  "id": "old-blog",
+  "code": "BLOG",
+  "name": "First blog",
+  "status": "done",
+  "phase": "done",
+  "priority": 9,
+  "stack": [],
+  "collaborators": [],
+  "next_actions": [],
+  "notes": "",
+  "last_updated": "2026-07-21",
+  "archived": true
+ }
+]

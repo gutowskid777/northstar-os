@@ -1,0 +1,12 @@
+{
+ "name": "footprint",
+ "title": "Footprint pack (the knowledge brain)",
+ "summary": "A second brain built from your own digital footprint: people, projects, decisions, facts and a timeline, from your written files, Claude chats, Apple Notes, iMessage and connectors. Sources turn on one at a time, with a size estimate first. Runs on your Claude subscription, never an API key.",
+ "needs": ["claude-cli", "macos"],
+ "needs_note": "The claude command is needed for the extract step. macOS is needed only for the Notes and iMessage sources; written files and chats work anywhere.",
+ "jobs": [
+  {"id": "footprint-refresh", "label": "Footprint refresh", "cadence": "weekly", "routine": "packs/footprint/routines/footprint-refresh.md", "due_hours": 168},
+  {"id": "footprint-connectors", "label": "Footprint from connectors", "cadence": "manual", "routine": "packs/footprint/routines/footprint-connectors.md", "due_hours": 720}
+ ],
+ "tiles": ["status"]
+}

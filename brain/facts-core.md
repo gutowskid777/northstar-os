@@ -1,6 +1,6 @@
-# brain/facts-core.md — atomic facts, so they can never be invented
+# brain/facts-core.md: atomic facts, so they can never be invented
 # CAP: 50 content lines. Adding one means cutting one. That constraint is the whole point.
-# STATUS: PLACEHOLDER — run /setup.
+# STATUS: PLACEHOLDER. Run /setup.
 #
 # Rules for this file:
 #   - ONE atomic fact per line. If a line needs a comma-spliced second clause, it's two lines.

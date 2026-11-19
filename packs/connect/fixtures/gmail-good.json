@@ -1,0 +1,8 @@
+{"needs_you": [
+  {"id": "gm-1001", "who": "Dana Wells", "line": "Wants the signed lease back by Friday", "url": null, "at": "2026-11-18T07:40:00"},
+  {"who": "Leo Brandt", "line": "Asked if you can cover the Saturday shift", "at": "2026-11-17T19:02:00"}
+ ],
+ "school_news": [
+  {"class": "BIO", "kind": "grade", "line": "Problem Set 2 graded", "at": "2026-11-18T06:10:00", "url": null},
+  {"class": "BIO", "kind": "due-change", "line": "Lab report 3 now due Mon Nov 23, 11:59 PM", "at": "2026-11-17T16:00:00"}
+ ]}

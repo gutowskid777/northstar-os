@@ -1,0 +1,102 @@
+{
+ "source": "calendar",
+ "updated": "2026-11-18T08:03:00",
+ "calendar": [
+  {
+   "start": "2026-11-18T09:05:00",
+   "end": "2026-11-18T09:55:00",
+   "title": "BIO 110 lecture",
+   "where": "Hall 120"
+  },
+  {
+   "start": "2026-11-19T10:10:00",
+   "end": "2026-11-19T11:25:00",
+   "title": "ECON 210 lecture",
+   "where": "Rowe 200"
+  },
+  {
+   "start": "2026-11-19T12:20:00",
+   "end": "2026-11-19T13:35:00",
+   "title": "WRIT 105 seminar",
+   "where": "Library 3B"
+  },
+  {
+   "start": "2026-11-20T09:05:00",
+   "end": "2026-11-20T09:55:00",
+   "title": "BIO 110 lecture",
+   "where": "Hall 120"
+  },
+  {
+   "start": "2026-11-23T09:05:00",
+   "end": "2026-11-23T09:55:00",
+   "title": "BIO 110 lecture",
+   "where": "Hall 120"
+  },
+  {
+   "start": "2026-11-24T10:10:00",
+   "end": "2026-11-24T11:25:00",
+   "title": "ECON 210 lecture",
+   "where": "Rowe 200"
+  },
+  {
+   "start": "2026-11-24T12:20:00",
+   "end": "2026-11-24T13:35:00",
+   "title": "WRIT 105 seminar",
+   "where": "Library 3B"
+  },
+  {
+   "start": "2026-11-25T09:05:00",
+   "end": "2026-11-25T09:55:00",
+   "title": "BIO 110 lecture",
+   "where": "Hall 120"
+  },
+  {
+   "start": "2026-11-18T15:00:00",
+   "end": "2026-11-18T16:00:00",
+   "title": "Office hours, ECON",
+   "where": "Rowe 310"
+  },
+  {
+   "start": "2026-11-18T15:30:00",
+   "end": "2026-11-18T17:00:00",
+   "title": "Climbing club",
+   "where": "Rec center"
+  },
+  {
+   "start": "2026-11-19T18:00:00",
+   "end": "2026-11-19T19:30:00",
+   "title": "BIO study group",
+   "where": "Library 2"
+  },
+  {
+   "start": "2026-11-20T11:00:00",
+   "end": "2026-11-20T11:30:00",
+   "title": "Advisor check-in",
+   "where": "Zoom"
+  },
+  {
+   "start": "2026-11-21T20:00:00",
+   "end": "2026-11-21T22:00:00",
+   "title": "Shift at the cafe",
+   "where": "North cafe"
+  },
+  {
+   "start": "2026-11-23T13:00:00",
+   "end": "2026-11-23T15:00:00",
+   "title": "Pickup soccer",
+   "where": "South field"
+  },
+  {
+   "start": "2026-11-24T19:00:00",
+   "end": "2026-11-24T20:00:00",
+   "title": "ECON review session",
+   "where": "Rowe 200"
+  },
+  {
+   "start": "2026-11-24T19:30:00",
+   "end": "2026-11-24T21:00:00",
+   "title": "Midterm 2 (ECON)",
+   "where": "Rowe 100"
+  }
+ ]
+}

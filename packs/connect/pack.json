@@ -1,0 +1,14 @@
+{
+ "name": "connect",
+ "title": "Connect pack",
+ "summary": "Gmail, Google Calendar, Slack and any other connector you have: the threads where you are the blocker, the week ahead with clashes, school notices, and a voice profile from your own sent mail. Reads only; nothing is sent without your yes.",
+ "needs": ["connector:gmail", "connector:google-calendar", "connector:slack"],
+ "needs_note": "Any one connector is enough. Each job skips itself when its connector is not on in brain/connectors.md.",
+ "jobs": [
+  {"id": "inbox-scan", "autostart": true, "label": "Inbox scan", "cadence": "daily", "routine": "packs/connect/routines/inbox-scan.md", "due_hours": 20, "connector": "gmail"},
+  {"id": "calendar", "autostart": true, "label": "The week", "cadence": "daily", "routine": "packs/connect/routines/calendar.md", "due_hours": 20, "connector": "google-calendar"},
+  {"id": "slack-scan", "autostart": true, "label": "Slack scan", "cadence": "daily", "routine": "packs/connect/routines/slack-scan.md", "due_hours": 20, "connector": "slack"},
+  {"id": "voice", "label": "Voice profile", "cadence": "manual", "routine": "packs/connect/routines/voice.md", "due_hours": 720}
+ ],
+ "tiles": ["needs_you", "week", "school_news", "status"]
+}

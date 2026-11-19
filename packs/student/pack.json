@@ -1,0 +1,17 @@
+{
+  "name": "student",
+  "title": "Student pack",
+  "summary": "One scan of your school sites in your own signed-in Chrome files every class: files, announcements, a class overview, and every due date on the tracker. A daily sync keeps it current. Lecture transcripts from Voice Memos, exam prep, and your own study methods.",
+  "needs": ["claude-in-chrome"],
+  "optional": ["macos", "connector:gmail"],
+  "command": "/school",
+  "install": "python3 packs/student/install.py",
+  "jobs": [
+    {"id": "school-scan", "label": "School scan", "cadence": "manual", "routine": "packs/student/routines/school-scan.md", "due_hours": 1},
+    {"id": "school-sync", "starts_after": "school-scan", "label": "School sync", "cadence": "daily", "routine": "packs/student/routines/school-sync.md", "due_hours": 24},
+    {"id": "lectures", "label": "Lecture transcripts", "cadence": "manual", "routine": "packs/student/routines/lectures.md", "due_hours": 1},
+    {"id": "exam-prep", "label": "Exam prep", "cadence": "manual", "routine": "packs/student/routines/exam-prep.md", "due_hours": 1}
+  ],
+  "tiles": ["due", "school_news"],
+  "writes": ["school/**", "dashboard/data/tracker.json", "dashboard/data/today/school.json", "brain/routines/config.json (packs.student)"]
+}

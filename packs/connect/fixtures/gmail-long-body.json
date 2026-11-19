@@ -1,0 +1,4 @@
+{"needs_you": [
+  {"id": "gm-2002", "who": "Dana Wells", "line": "Hi there,\nI wanted to follow up on the lease. As we discussed last week, the landlord needs the signed copy, the deposit and the two forms back.\nThanks so much,\nDana", "at": "2026-11-18T07:40:00"},
+  {"id": "gm-2003", "who": "A sender with a very long display name that goes on and on past any sane limit for a name field", "line": "This single line is far too long because it keeps going with detail after detail that nobody needs on a dashboard tile, so the tool must cut it short at the cap.", "at": "2026-11-18T07:41:00"}
+ ]}

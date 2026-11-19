@@ -1,29 +1,33 @@
 # example/
 
-A fictional user's brain, fully populated. **Sam Rivera**, a freelance developer trying to turn a
-side project into something that pays rent.
+Filled-in files for fictional people, so you can see the texture before you write your own. Nothing
+here is real and nothing here is loaded by anything.
 
-Nothing here is real and nothing here is loaded by anything. It exists for one reason: a blank
-template teaches you the file names but not the texture, and the texture is where people get it
-wrong. Read `goals.md` and `queue.json` here before you write your own.
+**Sam Rivera** (`brain/`, `knowledge/`) is a freelance developer trying to turn a side project,
+Trailmark, into something that pays rent. **The student** (`school/`) is the same made-up student
+whose data fills the dashboard demo (`python3 serve.py --demo`).
 
 | File | Look at it for |
 |---|---|
-| `brain/goals.md` | How specific a top-3 has to be to actually break ties |
-| `brain/brain-state.md` | What a real state file looks like at 60 lines, not 150 |
-| `brain/facts-core.md` | How atomic "one fact per line" really means |
+| `brain/goals.md` | Two layers: a long-term goal you could tell had happened, the chain that feeds it, a top three that breaks ties |
+| `brain/your-move.md` | One move, why now, the next three, and a drift flag that is said out loud |
 | `brain/queue.json` | Row shape, and the ratio of parked ideas to live tasks |
-| `brain/rules.local.md` | The kind of correction that earns a line here |
+| `brain/facts-core.md` | How atomic "one fact per line" really is |
+| `brain/brain-state.md` | A real state file well under its 150-line cap |
+| `brain/rules.local.md` | The kind of correction that earns a line, and a short reply contract |
+| `school/context.md` | What the student pack leaves after the first scan (cut short) |
+| `school/fa26/econ/overview.md` | One class overview: grade weights, graded work with no date, policies, the lecture log |
+| `knowledge/INDEX.md` | The one file a chat loads from the knowledge brain, made by the footprint pack's own tests |
+| `knowledge/people/priya-shah.md` | A person file: every line ends with its source and date |
 
-## The three things worth copying
+## Three things worth copying
 
-**The goals are falsifiable.** "Grow the business" would be useless. "Fifteen paying users by
-March 1, so I can stop taking client work" makes every tie-break obvious, and that's the only job
-this file has.
+**The goals are falsifiable, and the chain is written down.** "Grow the business" would be useless.
+"Fifteen paying users by March 1" breaks every tie. The chain ("writing about what I build brings the
+conversations") is what lets the drift check see that a blog post is on-goal and the Go rewrite is not.
 
-**Most ideas are parked.** Sam's queue has more parked ideas than live tasks. That's correct and it
-is what the system is for. The parked ones are captured so they stop interrupting, not so they get
-built.
+**Most ideas are parked.** Sam's queue has more parked ideas than live tasks. That is the system
+working: the parked ones are captured so they stop interrupting, not so they get built.
 
-**`rules.local.md` is short and specific.** Five lines, each one a correction that had already
-happened twice. It isn't a personality description, and it shouldn't be.
+**Dates live in one place.** The class overview has no due dates. They are on the tracker only, so
+there is never a second copy to go stale.

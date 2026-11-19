@@ -1,0 +1,62 @@
+[
+ {
+  "id": "L-ERR",
+  "type": "section",
+  "text": "Errands",
+  "format": "checklist",
+  "collapsed": false,
+  "created": "2026-10-19",
+  "children": [
+   {
+    "id": "L-1",
+    "type": "item",
+    "text": "Pick up the package at the mail room",
+    "status": "todo",
+    "starred": true,
+    "created": "2026-11-15"
+   },
+   {
+    "id": "L-2",
+    "type": "item",
+    "text": "Refill the prescription",
+    "status": "todo",
+    "starred": false,
+    "created": "2026-11-15"
+   },
+   {
+    "id": "L-3",
+    "type": "item",
+    "text": "Return library books",
+    "status": "done",
+    "starred": false,
+    "created": "2026-11-15"
+   }
+  ]
+ },
+ {
+  "id": "L-HOME",
+  "type": "section",
+  "text": "Home for break",
+  "format": "checklist",
+  "collapsed": false,
+  "created": "2026-10-19",
+  "children": [
+   {
+    "id": "L-4",
+    "type": "item",
+    "text": "Book the bus home",
+    "status": "todo",
+    "starred": false,
+    "created": "2026-11-15"
+   },
+   {
+    "id": "L-5",
+    "type": "item",
+    "text": "Pack the winter coat",
+    "status": "todo",
+    "starred": false,
+    "created": "2026-11-15"
+   }
+  ]
+ }
+]

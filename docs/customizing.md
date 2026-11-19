@@ -1,61 +1,83 @@
 # Customizing
 # STATUS: ACTIVE
 
-Everything here is a file you own. Nothing is compiled, minified, or hidden behind a package.
-
----
+Everything here is a file you own. Nothing is compiled or hidden behind a package.
 
 ## Your working style
 
-`brain/rules.local.md`. This is the file to actually invest in.
+`brain/rules.local.md` is the file worth investing in. `rules.md` is generic and can be updated from
+upstream; `rules.local.md` is yours and is never overwritten. The best entries come from one habit:
+when you catch yourself giving the same correction twice, write it down there.
+`python3 brain/tools/chat-friction.py` finds those corrections for you in your recent chats.
 
-`rules.md` is generic and gets updated upstream; `rules.local.md` is yours and is never overwritten.
-`/setup` seeds it, and after that the best entries come from a single habit: **when you catch
-yourself giving the same correction twice, write it down here.** A correction you've given three
-times isn't a preference, it's a rule that was missing a home.
+## The reply contract
+
+The three or four lines between `<!-- reply-contract:start -->` and `<!-- reply-contract:end -->` in
+`brain/rules.local.md` ride on every message through the turn hook. Keep them short (the hook keeps
+about 500 characters) and soft. A hard limit like "three bullets maximum" clips exactly the answers
+that needed room. With nothing between the markers, the hook uses a plain default: lead with the
+answer, short by default.
+
+## Drift strictness
+
+`drift.mode` in `brain/routines/config.json`: `flag` (one line, once per chat, then your pick) or
+`gate` (a SHIP, UPKEEP or RABBIT verdict before any work; RABBIT waits for `override`).
+`drift.tell_phrases` is the list of detour phrases the hook listens for. Add your own.
+
+Turn the hook off: remove the `UserPromptSubmit` block from `.claude/settings.json`. The chat-start
+due check is the `SessionStart` block in the same file.
+
+## Goals
+
+Edit `brain/goals.md` any time, keeping the five headings as written:
+`## Where I'm going`, `## How it feeds itself`, `## This season (re-cut by YYYY-MM-DD)`,
+`## Maintain only`, `## Parked`. The hook and `queue-rank.py` find them by name. When the re-cut date
+passes, the hook reminds the assistant to propose a new season. It never applies one.
 
 ## Changing the caps
-
-Three places, and they must agree:
 
 | Cap | Set in |
 |---|---|
 | State: 150 lines / 12,000 bytes | `brain/tools/brain-guard.sh` check 2 |
-| Queue: 250 rows / 300,000 bytes | `brain/tools/brain-guard.sh` check 3b |
-| Facts: 50 content lines | `brain/facts-core.md` header, enforced by convention |
+| Queue: 250 rows / 300,000 bytes | `brain/tools/brain-guard.sh` check 3 |
+| Facts: 50 content lines | `brain/facts-core.md` header, by convention |
+| Knowledge index: 80 lines | `packs/footprint/tools/index.py` |
 
-Raising a cap is usually the wrong move. The caps exist because the read cost is paid at the start
-of every single session, and a bigger cap makes every future session more expensive. If the queue
-keeps hitting its limit on **open** rows, the answer is a kill pass at the weekly review, not a
-bigger number. That distinction is the whole discipline.
+Raising a cap is usually the wrong move. The read cost is paid at the start of every chat. If the
+queue keeps hitting its limit on open rows, the answer is a kill pass at the weekly review.
 
 ## Turning a guard off
 
-`brain/tools/brain-guard.sh` is a plain bash script. Delete the numbered block you don't want.
+`brain/tools/brain-guard.sh` is a plain bash script with numbered blocks; remove the one you do not
+want. The secret scan in check 4 is the one worth extending: add your own providers' key prefixes.
+Bypass once in a real emergency: `git commit --no-verify`, then fix what it caught.
 
-The secret-shape scan in check 4 is the one most worth **extending** rather than removing. Add your
-own providers' key prefixes to the regex.
+The pre-push guard is `.git/hooks/pre-push`, which calls `brain/tools/push-guard.sh`. Remove that
+hook file to turn it off.
 
-To bypass once, for a genuine emergency: `git commit --no-verify`. Then fix whatever it caught.
+## The folder law
+
+Never edit `brain/tree.json` by hand. Use the tool, so people and packs change it the same way:
+- `python3 brain/tools/tree-check.py add-root <name>`: a new top folder
+- `python3 brain/tools/tree-check.py allow-brain <name>`: a new file or folder directly in `brain/`
+- `python3 brain/tools/tree-check.py show`: the law in plain words
+
+Inside a project, add a line to its `context.md` `## Folders` list before you make the folder.
 
 ## Adding a routine
 
 Two files, and the split matters:
+1. The spec in `brain/routines/<name>.md`: trigger, steps, what it writes. All the logic lives here.
+   Step 1 is the due check and the last step is the log line, as in [packs.md](packs.md).
+2. The command in `.claude/commands/<name>.md`: front matter plus a few lines that point at the spec.
 
-1. **The spec** in `brain/routines/<name>.md`. All the logic lives here: trigger, steps, guardrails,
-   what it writes.
-2. **The command** in `.claude/commands/<name>.md`. Frontmatter plus about three lines that point at
-   the spec.
-
-Keeping the command thin means there's exactly one source of truth. A command that restates the
-routine will drift from it, and then you have two versions and no way to know which one ran.
-
-If the routine needs a cadence, add a block to `brain/routines/config.json` with a `last_run`
-watermark, and have the session-start read check it. That's the whole scheduling system.
+A command that restates its routine drifts from it, and then nobody knows which one ran. To give a core
+routine a cadence, add it as a pack job, or add it to `packs.<name>.extra_jobs` in
+`brain/routines/config.json` in the same shape as a `pack.json` job; `due.py` reads both.
 
 ## Adding a slash command
 
-Drop a markdown file in `.claude/commands/`. The filename is the command name.
+Drop a markdown file in `.claude/commands/`. The file name is the command name.
 
 ```markdown
 ---
@@ -68,40 +90,23 @@ argument-hint: (what arguments it takes)
 What you want done.
 ```
 
-## Changing the reply contract
-
-`brain/tools/reply-brevity.sh`. Edit the heredoc.
-
-Keep it a **soft** constraint with an escape hatch. A hard limit like "three bullets maximum" is
-worse than having no rule at all, because it clips exactly the answers that needed room, and then
-you stop trusting the output.
-
-To disable entirely: remove the `UserPromptSubmit` block from `.claude/settings.json`. One edit,
-reversible.
-
 ## The dashboard
 
-`dashboard/index.html` is a single file: vanilla HTML, CSS, and JS, no framework, no build step.
-Colors are CSS custom properties at the top; light and dark switch on `data-theme`.
+`/dashboard` writes `dashboard/data/layout.json`, the list of tiles in order. You can edit that file
+by hand too: the known tiles are `move`, `due`, `week`, `needs_you`, `school_news`, `queue`,
+`projects` and `status`. `dashboard/index.html` is one file, no framework, no build step.
+`serve.py` is Python standard library only. A new write route keeps the three guards the others use:
+the same-origin check, the `Content-Type` requirement, and the atomic save with a backup. Another
+port: `python3 serve.py --port 8123`.
 
-`serve.py` is Python standard library only. Add a route by adding a branch in `do_GET` or `do_POST`.
+## Updating from upstream
 
-If you add a write route, keep the three guards the existing ones use: the origin check, the
-`Content-Type` requirement, and `save_json` (which writes atomically and keeps a backup). Dropping
-any of those turns a local convenience into something any website you visit can drive.
+If you kept the original project as a remote named `upstream` (setup suggests this), you can pull its
+changes to the generic files: `git fetch upstream`, then merge the branch you want. Your own files
+(`goals.md`, `rules.local.md`, `queue.json`, `facts-core.md`) are placeholders upstream, so a merge
+conflict there means: keep yours.
 
-Change the port with `PORT=8123 python3 serve.py`.
+## Other agents
 
-## Using it with something other than Claude Code
-
-`AGENTS.md` is the same contract for anything that reads `AGENTS.md` (Codex, Cursor, and others).
-**If you edit one, edit both.** A drifted copy is worse than no copy.
-
-Two pieces are Claude Code specific and don't transfer: `.claude/commands/` and the
-`UserPromptSubmit` hook. Everything else is plain files, and the brain works fine when read by hand.
-
-## Making your fork public
-
-Read the Security section of the README first. Short version: blank `facts-core.md` and any real
-names, then check `git log -p` before pushing, because the guard only catches commits made after you
-installed it, and git history is forever.
+`AGENTS.md` is the same contract for anything that reads it (Codex, Cursor and others). If you edit
+one, edit both. The slash commands and the hooks are Claude Code only; everything else is plain files.

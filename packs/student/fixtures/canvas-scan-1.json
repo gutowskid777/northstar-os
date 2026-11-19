@@ -1,0 +1,661 @@
+{
+ "kind": "canvas-scan",
+ "version": 1,
+ "generated_at": "2026-11-17T14:00:00Z",
+ "origin": "https://canvas.example.edu",
+ "fixture": true,
+ "how_courses_were_found": "term dates",
+ "term": {
+  "id": 77,
+  "name": "Fall 2026",
+  "start_at": "2026-08-24T04:00:00Z",
+  "end_at": "2026-12-20T05:00:00Z"
+ },
+ "other_courses": [
+  {
+   "id": 900,
+   "code": "ORIENT",
+   "name": "New Student Orientation",
+   "term": "Default Term"
+  }
+ ],
+ "courses": [
+  {
+   "id": 1001,
+   "short": "BIO1010",
+   "course_code": "BIO 1010",
+   "name": "BIO 1010 Intro Biology",
+   "syllabus_text": "BIO 1010 Intro Biology, Fall. Instructor: Dr. Example. Grading: homework 30 percent, two exams 50 percent, participation 20 percent. Late homework loses 10 percent per day. Exam 1 covers cells and DNA.",
+   "url": "https://canvas.example.edu/courses/1001"
+  },
+  {
+   "id": 1002,
+   "short": "BIO2200",
+   "course_code": "BIO 2200",
+   "name": "BIO 2200 Genetics",
+   "syllabus_text": "",
+   "url": "https://canvas.example.edu/courses/1002"
+  },
+  {
+   "id": 1003,
+   "short": "HIST",
+   "course_code": "HIST 1500",
+   "name": "HIST 1500 Modern World History",
+   "syllabus_text": "",
+   "url": "https://canvas.example.edu/courses/1003"
+  }
+ ],
+ "groups": [
+  {
+   "cid": 1001,
+   "short": "BIO1010",
+   "id": 1,
+   "name": "Homework",
+   "weight": 30
+  },
+  {
+   "cid": 1001,
+   "short": "BIO1010",
+   "id": 2,
+   "name": "Exams",
+   "weight": 50
+  },
+  {
+   "cid": 1001,
+   "short": "BIO1010",
+   "id": 3,
+   "name": "Participation",
+   "weight": 20
+  },
+  {
+   "cid": 1002,
+   "short": "BIO2200",
+   "id": 4,
+   "name": "Problem Sets",
+   "weight": 40
+  },
+  {
+   "cid": 1002,
+   "short": "BIO2200",
+   "id": 5,
+   "name": "Labs",
+   "weight": 20
+  },
+  {
+   "cid": 1002,
+   "short": "BIO2200",
+   "id": 6,
+   "name": "Midterm",
+   "weight": 40
+  },
+  {
+   "cid": 1003,
+   "short": "HIST",
+   "id": 7,
+   "name": "Reading Responses",
+   "weight": 30
+  },
+  {
+   "cid": 1003,
+   "short": "HIST",
+   "id": 8,
+   "name": "Essays",
+   "weight": 40
+  },
+  {
+   "cid": 1003,
+   "short": "HIST",
+   "id": 9,
+   "name": "Final",
+   "weight": 30
+  }
+ ],
+ "assignments": [
+  {
+   "cid": 1001,
+   "short": "BIO1010",
+   "id": 5001,
+   "name": "Problem Set 1",
+   "group": "Homework",
+   "group_weight": 30,
+   "due_at": "2026-11-10T04:59:00Z",
+   "lock_at": null,
+   "types": [
+    "online_upload"
+   ],
+   "published": true,
+   "omit": false,
+   "url": "https://canvas.example.edu/courses/1001/assignments/5001",
+   "state": "graded",
+   "submitted": true,
+   "missing": false,
+   "late": false,
+   "excused": false
+  },
+  {
+   "cid": 1001,
+   "short": "BIO1010",
+   "id": 5002,
+   "name": "Problem Set 2",
+   "group": "Homework",
+   "group_weight": 30,
+   "due_at": "2026-11-20T04:59:00Z",
+   "lock_at": null,
+   "types": [
+    "online_upload"
+   ],
+   "published": true,
+   "omit": false,
+   "url": "https://canvas.example.edu/courses/1001/assignments/5002",
+   "state": "unsubmitted",
+   "submitted": false,
+   "missing": false,
+   "late": false,
+   "excused": false
+  },
+  {
+   "cid": 1001,
+   "short": "BIO1010",
+   "id": 5003,
+   "name": "Exam 1",
+   "group": "Exams",
+   "group_weight": 50,
+   "due_at": "2026-11-25T15:00:00Z",
+   "lock_at": null,
+   "types": [
+    "online_upload"
+   ],
+   "published": true,
+   "omit": false,
+   "url": "https://canvas.example.edu/courses/1001/assignments/5003",
+   "state": "unsubmitted",
+   "submitted": false,
+   "missing": false,
+   "late": false,
+   "excused": false
+  },
+  {
+   "cid": 1001,
+   "short": "BIO1010",
+   "id": 5004,
+   "name": "Problem Set 3 (draft)",
+   "group": "Homework",
+   "group_weight": 30,
+   "due_at": "2026-12-02T04:59:00Z",
+   "lock_at": null,
+   "types": [
+    "online_upload"
+   ],
+   "published": false,
+   "omit": false,
+   "url": "https://canvas.example.edu/courses/1001/assignments/5004",
+   "state": "unsubmitted",
+   "submitted": false,
+   "missing": false,
+   "late": false,
+   "excused": false
+  },
+  {
+   "cid": 1002,
+   "short": "BIO2200",
+   "id": 6001,
+   "name": "PS 1",
+   "group": "Problem Sets",
+   "group_weight": 40,
+   "due_at": "2026-11-12T04:59:00Z",
+   "lock_at": null,
+   "types": [
+    "online_upload"
+   ],
+   "published": true,
+   "omit": false,
+   "url": "https://canvas.example.edu/courses/1002/assignments/6001",
+   "state": "submitted",
+   "submitted": true,
+   "missing": false,
+   "late": false,
+   "excused": false
+  },
+  {
+   "cid": 1002,
+   "short": "BIO2200",
+   "id": 6002,
+   "name": "Lab 1",
+   "group": "Labs",
+   "group_weight": 20,
+   "due_at": null,
+   "lock_at": null,
+   "types": [
+    "online_upload"
+   ],
+   "published": true,
+   "omit": false,
+   "url": "https://canvas.example.edu/courses/1002/assignments/6002",
+   "state": "unsubmitted",
+   "submitted": false,
+   "missing": false,
+   "late": false,
+   "excused": false
+  },
+  {
+   "cid": 1002,
+   "short": "BIO2200",
+   "id": 6003,
+   "name": "Lab 2",
+   "group": "Labs",
+   "group_weight": 20,
+   "due_at": null,
+   "lock_at": null,
+   "types": [
+    "online_upload"
+   ],
+   "published": true,
+   "omit": false,
+   "url": "https://canvas.example.edu/courses/1002/assignments/6003",
+   "state": "unsubmitted",
+   "submitted": false,
+   "missing": false,
+   "late": false,
+   "excused": false
+  },
+  {
+   "cid": 1002,
+   "short": "BIO2200",
+   "id": 6004,
+   "name": "Midterm",
+   "group": "Midterm",
+   "group_weight": 40,
+   "due_at": "2026-12-01T14:00:00Z",
+   "lock_at": null,
+   "types": [
+    "online_upload"
+   ],
+   "published": true,
+   "omit": false,
+   "url": "https://canvas.example.edu/courses/1002/assignments/6004",
+   "state": "unsubmitted",
+   "submitted": false,
+   "missing": false,
+   "late": false,
+   "excused": false
+  },
+  {
+   "cid": 1002,
+   "short": "BIO2200",
+   "id": 6005,
+   "name": "PS 2",
+   "group": "Problem Sets",
+   "group_weight": 40,
+   "due_at": "2026-11-05T04:59:00Z",
+   "lock_at": null,
+   "types": [
+    "online_upload"
+   ],
+   "published": true,
+   "omit": false,
+   "url": "https://canvas.example.edu/courses/1002/assignments/6005",
+   "state": "unsubmitted",
+   "submitted": false,
+   "missing": true,
+   "late": false,
+   "excused": false
+  },
+  {
+   "cid": 1003,
+   "short": "HIST",
+   "id": 7001,
+   "name": "Reading Response 1",
+   "group": "Reading Responses",
+   "group_weight": 30,
+   "due_at": null,
+   "lock_at": null,
+   "types": [
+    "online_upload"
+   ],
+   "published": true,
+   "omit": false,
+   "url": "https://canvas.example.edu/courses/1003/assignments/7001",
+   "state": "unsubmitted",
+   "submitted": false,
+   "missing": false,
+   "late": false,
+   "excused": false
+  },
+  {
+   "cid": 1003,
+   "short": "HIST",
+   "id": 7002,
+   "name": "Essay 1",
+   "group": "Essays",
+   "group_weight": 40,
+   "due_at": "2026-11-21T04:59:00Z",
+   "lock_at": null,
+   "types": [
+    "online_upload"
+   ],
+   "published": true,
+   "omit": false,
+   "url": "https://canvas.example.edu/courses/1003/assignments/7002",
+   "state": "unsubmitted",
+   "submitted": false,
+   "missing": false,
+   "late": false,
+   "excused": false
+  },
+  {
+   "cid": 1003,
+   "short": "HIST",
+   "id": 7003,
+   "name": "Final Exam",
+   "group": "Final",
+   "group_weight": 30,
+   "due_at": "2026-12-15T14:00:00Z",
+   "lock_at": null,
+   "types": [
+    "online_upload"
+   ],
+   "published": true,
+   "omit": false,
+   "url": "https://canvas.example.edu/courses/1003/assignments/7003",
+   "state": "unsubmitted",
+   "submitted": false,
+   "missing": false,
+   "late": false,
+   "excused": false
+  }
+ ],
+ "files": [
+  {
+   "key": "c:9001",
+   "cid": 1001,
+   "short": "BIO1010",
+   "id": 9001,
+   "name": "Lecture 1 Cells.pdf",
+   "filename": "Lecture 1 Cells.pdf",
+   "size": 120000,
+   "updated_at": "2026-09-01T12:00:00Z",
+   "ctype": "application/pdf",
+   "locked": false,
+   "sources": [
+    {
+     "type": "module",
+     "where": "Week 1",
+     "label": "Lecture 1"
+    }
+   ],
+   "download_url": "https://canvas.example.edu/files/9001/public-fixture",
+   "fixture": true
+  },
+  {
+   "key": "c:9002",
+   "cid": 1001,
+   "short": "BIO1010",
+   "id": 9002,
+   "name": "Problem Set 2.pdf",
+   "filename": "Problem Set 2.pdf",
+   "size": 120000,
+   "updated_at": "2026-11-10T12:00:00Z",
+   "ctype": "application/pdf",
+   "locked": false,
+   "sources": [
+    {
+     "type": "assignment",
+     "where": "Problem Set 2",
+     "label": ""
+    }
+   ],
+   "download_url": "https://canvas.example.edu/files/9002/public-fixture",
+   "fixture": true
+  },
+  {
+   "key": "c:9003",
+   "cid": 1001,
+   "short": "BIO1010",
+   "id": 9003,
+   "name": "Exam 1 Practice.pdf",
+   "filename": "Exam 1 Practice.pdf",
+   "size": 120000,
+   "updated_at": "2026-11-11T12:00:00Z",
+   "ctype": "application/pdf",
+   "locked": false,
+   "sources": [
+    {
+     "type": "files",
+     "where": "course files/Exams"
+    }
+   ],
+   "download_url": "https://canvas.example.edu/files/9003/public-fixture",
+   "fixture": true
+  },
+  {
+   "key": "c:9004",
+   "cid": 1001,
+   "short": "BIO1010",
+   "id": 9004,
+   "name": "misc-0042.pdf",
+   "filename": "misc-0042.pdf",
+   "size": 120000,
+   "updated_at": "2026-11-11T12:00:00Z",
+   "ctype": "application/pdf",
+   "locked": false,
+   "sources": [
+    {
+     "type": "files",
+     "where": "course files"
+    }
+   ],
+   "download_url": "https://canvas.example.edu/files/9004/public-fixture",
+   "fixture": true
+  },
+  {
+   "key": "c:9005",
+   "cid": 1001,
+   "short": "BIO1010",
+   "id": 9005,
+   "name": "Lab safety rules.pdf",
+   "filename": "Lab safety rules.pdf",
+   "size": 120000,
+   "updated_at": "2026-11-16T12:00:00Z",
+   "ctype": "application/pdf",
+   "locked": false,
+   "sources": [
+    {
+     "type": "announcement",
+     "where": "Lab safety",
+     "label": "Lab safety rules.pdf"
+    }
+   ],
+   "download_url": "https://canvas.example.edu/files/9005/public-fixture",
+   "fixture": true
+  },
+  {
+   "key": "c:9101",
+   "cid": 1002,
+   "short": "BIO2200",
+   "id": 9101,
+   "name": "Genetics Syllabus Fall.pdf",
+   "filename": "Genetics Syllabus Fall.pdf",
+   "size": 120000,
+   "updated_at": "2026-08-20T12:00:00Z",
+   "ctype": "application/pdf",
+   "locked": false,
+   "sources": [
+    {
+     "type": "files",
+     "where": "course files"
+    }
+   ],
+   "download_url": "https://canvas.example.edu/files/9101/public-fixture",
+   "fixture": true
+  },
+  {
+   "key": "c:9102",
+   "cid": 1002,
+   "short": "BIO2200",
+   "id": 9102,
+   "name": "Chapter 3.pdf",
+   "filename": "Chapter 3.pdf",
+   "size": 120000,
+   "updated_at": "2026-10-01T12:00:00Z",
+   "ctype": "application/pdf",
+   "locked": false,
+   "sources": [
+    {
+     "type": "module",
+     "where": "Readings",
+     "label": "Chapter 3"
+    }
+   ],
+   "download_url": "https://canvas.example.edu/files/9102/public-fixture",
+   "fixture": true
+  },
+  {
+   "key": "c:9103",
+   "cid": 1002,
+   "short": "BIO2200",
+   "id": 9103,
+   "name": "Lecture recording.mp4",
+   "filename": "Lecture recording.mp4",
+   "size": 900000000,
+   "updated_at": "2026-10-02T12:00:00Z",
+   "ctype": "application/pdf",
+   "locked": false,
+   "sources": [
+    {
+     "type": "module",
+     "where": "Week 6"
+    }
+   ],
+   "download_url": "https://canvas.example.edu/files/9103/public-fixture",
+   "fixture": true
+  },
+  {
+   "key": "c:9201",
+   "cid": 1003,
+   "short": "HIST",
+   "id": 9201,
+   "name": "Week 2 slides.pptx",
+   "filename": "Week 2 slides.pptx",
+   "size": 120000,
+   "updated_at": "2026-09-08T12:00:00Z",
+   "ctype": "application/pdf",
+   "locked": false,
+   "sources": [
+    {
+     "type": "module",
+     "where": "Week 2",
+     "label": "Slides"
+    }
+   ],
+   "download_url": "https://canvas.example.edu/files/9201/public-fixture",
+   "fixture": true
+  },
+  {
+   "key": "c:9202",
+   "cid": 1003,
+   "short": "HIST",
+   "id": 9202,
+   "name": "Answer key.pdf",
+   "filename": "Answer key.pdf",
+   "size": 120000,
+   "updated_at": "2026-09-08T12:00:00Z",
+   "ctype": "application/pdf",
+   "locked": true,
+   "sources": [
+    {
+     "type": "module",
+     "where": "Week 2"
+    }
+   ],
+   "download_url": "https://canvas.example.edu/files/9202/public-fixture",
+   "fixture": true
+  }
+ ],
+ "externals": [
+  {
+   "key": "x:docs.google.com/document/d/abc",
+   "cid": 1001,
+   "short": "BIO1010",
+   "kind": "google",
+   "host": "docs.google.com",
+   "label": "Lab notebook template",
+   "url": "https://docs.google.com/document/d/abc",
+   "sources": [
+    {
+     "type": "module",
+     "where": "Week 1"
+    }
+   ]
+  },
+  {
+   "key": "x:www.youtube.com/watch",
+   "cid": 1003,
+   "short": "HIST",
+   "kind": "video",
+   "host": "www.youtube.com",
+   "label": "Documentary",
+   "url": "https://www.youtube.com/watch",
+   "sources": [
+    {
+     "type": "page",
+     "where": "Films"
+    }
+   ]
+  }
+ ],
+ "announcements": [
+  {
+   "cid": 1001,
+   "short": "BIO1010",
+   "id": 301,
+   "title": "Welcome to BIO 1010",
+   "posted_at": "2026-08-24T13:00:00Z",
+   "author": "Dr. Example",
+   "url": "https://canvas.example.edu/courses/1001/discussion_topics/301",
+   "text": "Welcome. The syllabus is on the Syllabus page.",
+   "attachments": []
+  },
+  {
+   "cid": 1001,
+   "short": "BIO1010",
+   "id": 302,
+   "title": "Lab safety",
+   "posted_at": "2026-11-16T13:00:00Z",
+   "author": "Dr. Example",
+   "url": "https://canvas.example.edu/courses/1001/discussion_topics/302",
+   "text": "Read the attached rules before lab.",
+   "attachments": [
+    "Lab safety rules.pdf"
+   ]
+  },
+  {
+   "cid": 1003,
+   "short": "HIST",
+   "id": 303,
+   "title": "Essay 1 prompt posted",
+   "posted_at": "2026-11-01T13:00:00Z",
+   "author": "Prof. Sample",
+   "url": "https://canvas.example.edu/courses/1003/discussion_topics/303",
+   "text": "The prompt is on the assignment page.",
+   "attachments": []
+  }
+ ],
+ "missing": [
+  {
+   "cid": 1002,
+   "short": "BIO2200",
+   "id": 6005,
+   "name": "PS 2",
+   "due_at": "2026-11-05T04:59:00Z",
+   "url": "https://canvas.example.edu/courses/1002/assignments/6005"
+  }
+ ],
+ "errors": [
+  {
+   "cid": 1003,
+   "short": "HIST",
+   "what": "files tab (often turned off for students, that is normal)",
+   "status": 403
+  }
+ ]
+}

@@ -1,6 +1,7 @@
-# brain/rules.local.md — your working style
-# EXAMPLE FILE — fictional. Yours lives at brain/rules.local.md.
+# brain/rules.local.md: your working style
+# EXAMPLE FILE, fictional. Yours lives at brain/rules.local.md.
 #
+# The lines between the reply-contract markers ride along with every message (brain/tools/turn-hook.sh).
 # Note how short this is. Every line here is a correction that had already been given twice.
 # That's the bar. It isn't a personality description.
 
@@ -8,9 +9,11 @@
 
 ## Communication
 
+<!-- reply-contract:start -->
 - Lead with the answer. I'll ask for the reasoning if I want it.
 - Short by default. If it's over a paragraph, it needs to earn that.
 - Don't tell me what you're about to do. Do it and tell me what changed.
+<!-- reply-contract:end -->
 - "I'm not sure" is a complete and acceptable answer. A confident guess costs me an hour later.
 
 ## Autonomy

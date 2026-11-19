@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "what": "EXAMPLE FILE — fictional. The real one is brain/queue.json. Note the ratio: more parked ideas than live tasks. That is the system working, not a backlog problem.",
+    "what": "EXAMPLE FILE, fictional. The real one is brain/queue.json. Note the ratio: more parked ideas than live tasks. That is the system working, not a backlog problem.",
     "updated": "2026-01-15",
     "how_to_add": "Every ask becomes a row IMMEDIATELY. Short human-slug ids, the user's own words in 'verbatim'.",
     "count": 12
@@ -114,7 +114,7 @@
       "status": "parked",
       "starred": false,
       "created": "2026-01-03",
-      "rationale": "Parked on purpose. Serves no top-3 goal and gets tempting whenever real work stalls. See the standing caution in brain-state.md."
+      "rationale": "Parked on purpose. Sits on no goal layer and gets tempting whenever real work stalls. See the standing caution in brain-state.md."
     },
     {
       "id": "idea-mobile-app",

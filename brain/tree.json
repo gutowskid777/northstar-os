@@ -1,0 +1,12 @@
+{
+  "_meta": {
+    "what": "The folder law as data. brain/tools/tree-check.py reads it; the pre-commit guard calls tree-check. Edit it with the tool (add-root, allow-brain), not by hand, so packs and people change it the same way.",
+    "how": "roots = the folders allowed at the top of the repo. root_files = the only loose files allowed there. brain_root = the closed list of files allowed directly in brain/. brain_dirs = the named subfolders of brain/. context_roots = where user files live: each match needs a context.md, and a `## Folders` list once it has subfolders. A pattern ending in /* means every folder inside is its own root (projects/<name>/)."
+  },
+  "roots": ["brain", "projects", "dashboard", "packs", "docs", "example", ".claude", ".github"],
+  "root_files": [".gitignore", "CLAUDE.md", "AGENTS.md", "README.md", "LICENSE", "serve.py"],
+  "brain_root": ["README.md", "brain-state.md", "goals.md", "rules.md", "rules.local.md", "facts-core.md",
+                 "queue.json", "your-move.md", "connectors.md", "tree.json", "doc-structure.md"],
+  "brain_dirs": ["docs", "history", "routines", "tools", "workflows"],
+  "context_roots": ["projects/*"]
+}

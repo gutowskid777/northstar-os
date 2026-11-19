@@ -19,7 +19,7 @@ window. Caps fix that.
 
 The second is regret. Deleting the overflow would fix the cost and create a worse problem: the
 reasoning behind a decision six weeks ago is exactly what you want when the same question comes
-back. So the cap pushes old content *sideways* rather than off a cliff. It stops loading
+back. So the cap pushes old content sideways rather than off a cliff. It stops loading
 automatically, and it's still there when something references it.
 
 ## The rotation contract
@@ -36,5 +36,5 @@ automatically, and it's still there when something references it.
 ## Long reasoning lives here too
 
 A queue row is a pointer, not an archive. When a decision needs paragraphs, they go in
-`decisions-YYYY-MM.md` and the row ends with `FULL REASONING: <path> §<date>`. That's what keeps
+`decisions-YYYY-MM.md` and the row ends with `FULL REASONING: <path>, <date>`. That's what keeps
 rows scannable while nothing gets lost.

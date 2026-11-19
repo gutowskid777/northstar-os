@@ -1,0 +1,13 @@
+{
+ "tiles": [
+  "move",
+  "due",
+  "week",
+  "needs_you",
+  "school_news",
+  "queue",
+  "projects",
+  "status"
+ ],
+ "updated": "2026-11-18T08:00:00"
+}

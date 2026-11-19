@@ -1,47 +1,54 @@
-# brain/goals.md — the ranked prioritization anchor
-# STATUS: PLACEHOLDER — run /setup, or fill this in by hand.
-# Everything else in this system is scored against this file. If it's wrong, every ranking is wrong.
+# brain/goals.md: what everything is ranked against
+# STATUS: PLACEHOLDER. Run /setup, or fill it in by hand.
+# Two layers on purpose. The long-term layer changes only when you say so. The season layer is re-cut
+# at a date you pick (the weekly review proposes a re-cut, you confirm). The drift check reads both.
+# Keep the five headings exactly as they are: the hook and queue-rank.py find them by name.
+
+## Where I'm going
+
+<!-- The long-term goal, in your own words. One or two sentences. Not a vibe: something you could
+     tell had happened. Example shape: "Real experience: work people use, that I can point to." -->
+
+Not set yet.
+
+## How it feeds itself
+
+<!-- The chain: which kinds of work feed the long-term goal, and how they feed each other.
+     One line each, as "A feeds B". Example shape:
+       - Projects give me things I built, which become the portfolio.
+       - The portfolio and the resume get me interviews; interviews get the job or internship.
+       - A job gives me better projects. The loop repeats.
+     Work that sits on this chain is on-goal even when it is not this season's #1. -->
+
+- Not set yet.
+
+## This season (re-cut by YYYY-MM-DD)
+
+<!-- Ranked 1 to 3. Three is the cap: a list of eight is not a ranking. Each line: the priority,
+     then how you would know it moved. Put the re-cut date in the heading above. -->
+
+1. Not set yet.
+2. Not set yet.
+3. Not set yet.
+
+## Maintain only
+
+<!-- Real, but not pushed this season. Keep it alive, no build rounds. Loses every tie. -->
+
+- Nothing yet.
+
+## Parked
+
+<!-- Deliberately not doing these now. Writing them down stops them leaking back in as "quick wins".
+     They move only when you pull them. -->
+
+- Nothing yet.
 
 ---
 
-## North Star
-
-<!-- One or two sentences. What are you actually trying to be true in 6-12 months?
-     Not a vibe. Something you could tell had happened. -->
-
-_Not set yet._
-
-## Top 3 right now
-
-<!-- Ranked, 1 to 3. Three is the cap on purpose: a list of eight isn't a ranking.
-     Each line: the goal, then how you'd know it moved. -->
-
-1. _Not set yet._
-2. _Not set yet._
-3. _Not set yet._
-
-## Ongoing / secondary
-
-<!-- Real, but not what this month is about. These lose every tie against the top 3. -->
-
-_Nothing yet._
-
-## Parked / paused
-
-<!-- Deliberately not doing these right now. Writing them down is what stops them from
-     leaking back in as "quick wins." -->
-
-_Nothing yet._
-
----
-
-## How to use this file
-
-- **Ties break downward.** When two things look equally urgent, the one attached to a higher-ranked
-  goal wins. If neither is attached to a top-3 goal, that's the answer: probably neither.
-- **Re-ranks get surfaced, never silent.** If the brain thinks the order is wrong, it says so and
-  the user decides. It does not quietly reorder this file.
-- **This is the rabbit-hole reference.** "Off a top-3 goal" means off THIS list. That's why the list
-  has to be honest rather than aspirational.
-- **Re-read it at the weekly review.** A goal list that hasn't changed in three months is either
-  very good or completely ignored, and it's worth knowing which.
+How this file is used:
+- A higher layer wins a conflict. A dated real-world obligation (an exam, a filing, a deadline) wins
+  the day it is due, whatever its rank.
+- On-goal means: serves the long-term goal directly, or through the chain, or a this-season
+  priority, or a dated obligation. Drift means none of those. That is the whole drift check.
+- Re-ranks are proposed, never applied. The brain says it thinks the order is wrong; you decide.

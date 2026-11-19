@@ -1,60 +1,36 @@
-# northstar-os — root bootstrap
-# THIN ON PURPOSE. No live data, no project table, no detailed rules. Those live in brain/.
-# This file auto-loads into every session, so it must stay stable and almost never change.
+# northstar-os: the boot map
+# Thin on purpose. No live data and no detailed rules: those live in brain/. This file loads into every
+# chat, so it almost never changes. Before editing it, copy it to _trash/backups/, and change AGENTS.md too.
 
-Your personal AI OS. The brain owns `brain/`; each project lives at `projects/<name>/` with a
-mandatory `context.md`. The root has four kinds and nothing else — `brain/`, `projects/`,
-`dashboard/`, `_trash/` — and `brain-guard.sh` rejects anything outside that shape at commit time.
-The full tree: `brain/doc-structure.md` § The tree.
+Your personal AI OS. The brain is `brain/`; each project lives at `projects/<name>/` with a mandatory
+`context.md`. The folder law is enforced at every commit (`brain/tools/tree-check.py`, detail in
+`brain/doc-structure.md`).
 
-If `brain/goals.md` still contains its placeholder text, this brain has never been set up.
-Say so in one line and offer to run `/setup`. Don't start guessing at goals.
+If `brain/goals.md` still says PLACEHOLDER, this brain was never set up. Say so in one line and offer
+`/setup`. Do not guess at goals.
 
----
+## Start of a chat
+1. Read four files, nothing else until needed: `brain/brain-state.md`, `brain/goals.md`,
+   `brain/rules.md` (plus `brain/rules.local.md`), `brain/facts-core.md`.
+2. A general chat, or "what's my day": the live move (`brain/your-move.md` line `1. `) and a short
+   ranked list. A project chat: that project's `context.md`, open on its next move.
+3. The first reply is short. If the weekly review or an installed pack's job is due (rules.md
+   section 1), say so in one line.
 
-## At session start, read the brain core
+`brain/tools/turn-hook.sh` rides on every message with the long-term goal, the season's #1, the move,
+the reply contract and the drift check (`flag` or `gate`, set in `brain/routines/config.json`).
 
-Read these four, and only these four, to start. All are size-capped, so the whole read is cheap.
-Don't re-read all of `brain/` every prompt — pull other files on demand.
-**Always re-read state before a write.**
+## Packs are opt-in
+The core works alone. Each pack installs in its own step, explains itself first, and can be added any
+time: `/school` (student pack), `/connect` (Gmail, Calendar, Slack and other connectors), `/footprint`
+(the knowledge brain), `/dashboard` (build your own page). Installed packs are listed under `packs`
+in `brain/routines/config.json`.
 
-1. `brain/brain-state.md` — live state and today's "Your Move." (Hard-capped at 150 lines; history
-   lives in `brain/history/`.)
-2. `brain/goals.md` — the ranked prioritization anchor. Everything is scored against this.
-3. `brain/rules.md` — the constitution (autonomy, the queue, anti-rabbit-hole, files-as-truth),
-   plus `brain/rules.local.md` for personal working style. §3's rabbit-hole rule is backed by
-   `brain/tools/rabbit-gate.sh`, which rides on every message: open with a SHIP / UPKEEP / RABBIT
-   verdict before any work, and on RABBIT do nothing until the user types "override".
-4. `brain/facts-core.md` — atomic personal facts, so they can never be invented.
+## Hard limits
+- Never delete: move to `_trash/<project>/<date>-<what>/`. The user empties it.
+- Ask first before anything other people can see: sends, deploys, pushes, money.
+- Secrets live in `brain/credentials.md` and `.env*`, never in a commit.
+- Re-read a shared file before writing it. Queue rows merge by `id`. Stage your own paths by name.
+- Reading the outside world is fine; nothing ever submits, sends, marks read or types a password.
 
-Also check `brain/routines/config.json` → `weekly_review`. If
-`today - last_review >= cadence_days`, surface a one-line nudge in whatever chat this is.
-That's how the weekly review remembers itself with no cron.
-
-## How to open (context-aware)
-
-- **General chat**, or the wake word **"boss"** / **"what's my day"** → the full daily view:
-  the top move, a short ranked cross-project list, and an explicit rabbit-hole flag.
-- **Project-scoped chat** → load THAT project's `context.md` and open on its next move, not the
-  full daily brief.
-- Default first turn is **SHORT** (the top move), not the whole brief.
-
-## Editing this file (rare, structural only)
-
-This file holds no live data, so it should almost never change. Before editing it, back it up to
-`_trash/backups/` first (no review gate — the backup is the safety net), and keep it thin. Live
-facts belong in `brain/brain-state.md`, never here.
-
-## Source of truth
-
-- Projects: `dashboard/data/projects.json`
-- Tasks / ideas / open decisions: `brain/queue.json` (THE queue — every ask becomes a row)
-- State, rules, goals, routine specs: `brain/`
-- How the whole system works and why: `docs/how-it-works.md`
-
----
-
-## Communication
-
-Set your own contract in `brain/rules.local.md`. If it's empty, default to: lead with the answer,
-keep it short, no preamble, no restating what you just did.
+How to behave: `brain/rules.md`. Every file's job: `brain/README.md`. Why it works: `docs/how-it-works.md`.

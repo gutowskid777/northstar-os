@@ -1,5 +1,5 @@
-# brain/brain-state.md — live state
-# EXAMPLE FILE — fictional. Yours lives at brain/brain-state.md.
+# brain/brain-state.md: live state
+# EXAMPLE FILE, fictional. Yours lives at brain/brain-state.md.
 # HARD CAP: 150 lines / 12,000 bytes. This one is ~60 lines, which is a healthy size.
 
 ---
@@ -10,7 +10,7 @@
 the current message just says "Import failed." One afternoon of work sitting directly on top of
 goal #2.
 
-Why now: it's the only thing on the list that touches two top-3 goals at once, since people who
+Why now: it's the only thing on the list that touches two of this season's priorities at once, since people who
 finish onboarding are the people who convert.
 
 ## Project snapshot
@@ -24,14 +24,14 @@ finish onboarding are the people who convert.
 
 ## Timeline
 
-- **2026-01-14** — 4th paying user. Came from the Reddit comment, not the landing page. Worth
+- **2026-01-14**: 4th paying user. Came from the Reddit comment, not the landing page. Worth
   noticing: every single conversion so far has come from a conversation, none from the site.
-- **2026-01-12** — Rewrote pricing to two tiers. Bounce rate on /pricing dropped noticeably.
-- **2026-01-09** — Watched a trial user quit at the import step on a call. That's what put goal #2
+- **2026-01-12**: Rewrote pricing to two tiers. Bounce rate on /pricing dropped noticeably.
+- **2026-01-09**: Watched a trial user quit at the import step on a call. That's what put goal #2
   where it is.
-- **2026-01-06** — Raised the client rate to $110. Northgate didn't blink, which means it was
+- **2026-01-06**: Raised the client rate to $110. Northgate didn't blink, which means it was
   underpriced for a while.
-- **2026-01-02** — Set the Q1 target at 15 users. Picked because it's the number where dropping
+- **2026-01-02**: Set the Q1 target at 15 users. Picked because it's the number where dropping
   client days stops being scary.
 
 ## Standing cautions

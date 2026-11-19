@@ -1,0 +1,34 @@
+{
+ "source": "gmail",
+ "updated": "2026-11-18T08:02:00",
+ "needs_you": [
+  {
+   "id": "gm-1",
+   "who": "Prof. Quist",
+   "line": "Wants your Essay 2 topic by Friday",
+   "url": null,
+   "at": "2026-11-18T07:40:00"
+  },
+  {
+   "id": "gm-2",
+   "who": "Jordan (lab partner)",
+   "line": "Asked for the Lab 6 data sheet back",
+   "url": null,
+   "at": "2026-11-17T21:15:00"
+  },
+  {
+   "id": "gm-3",
+   "who": "Housing office",
+   "line": "Spring housing form closes Monday",
+   "url": null,
+   "at": "2026-11-17T10:02:00"
+  },
+  {
+   "id": "gm-4",
+   "who": "Cafe manager",
+   "line": "Can you swap your Thursday shift?",
+   "url": null,
+   "at": "2026-11-16T16:30:00"
+  }
+ ]
+}

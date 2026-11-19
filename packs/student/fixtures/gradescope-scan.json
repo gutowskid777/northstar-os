@@ -1,0 +1,67 @@
+{
+ "kind": "gradescope-scan",
+ "version": 1,
+ "generated_at": "2026-11-18T14:05:00Z",
+ "origin": "https://www.gradescope.com",
+ "fixture": true,
+ "term": "Fall 2026",
+ "terms_seen": [
+  "Fall 2026",
+  "Spring 2026"
+ ],
+ "errors": [],
+ "courses": [
+  {
+   "id": "4401",
+   "shortname": "BIO 2200",
+   "name": "Genetics",
+   "url": "/courses/4401",
+   "items": [
+    {
+     "id": "81",
+     "name": "PS 1",
+     "status": "graded",
+     "url": "/courses/4401/assignments/81",
+     "released": "2026-11-01 09:00:00 -0500",
+     "due": "2026-11-11 23:59:00 -0500",
+     "late_due": null
+    },
+    {
+     "id": "82",
+     "name": "Problem Set 3",
+     "status": "no submission",
+     "url": "/courses/4401/assignments/82",
+     "released": "2026-10-10 09:00:00 -0400",
+     "due": "2026-10-20 23:59:00 -0400",
+     "late_due": "2026-10-22 23:59:00 -0400"
+    },
+    {
+     "id": "83",
+     "name": "Problem Set 4",
+     "status": "no submission",
+     "url": "/courses/4401/assignments/83",
+     "released": "2026-11-15 09:00:00 -0500",
+     "due": "2027-01-10 23:59:00 -0500",
+     "late_due": null
+    }
+   ]
+  },
+  {
+   "id": "4402",
+   "shortname": "CHEM 1100",
+   "name": "Chemistry Lab",
+   "url": "/courses/4402",
+   "items": [
+    {
+     "id": "91",
+     "name": "Lab Report 1",
+     "status": "submitted",
+     "url": "/courses/4402/assignments/91",
+     "released": "2026-11-01 09:00:00 -0500",
+     "due": "2026-11-14 17:00:00 -0500",
+     "late_due": null
+    }
+   ]
+  }
+ ]
+}

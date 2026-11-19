@@ -1,0 +1,8 @@
+{"type":"user","timestamp":"2026-06-02T09:00:00Z","message":{"role":"user","content":"<system-reminder>injected text that must be skipped</system-reminder>"}}
+{"type":"user","timestamp":"2026-06-02T09:01:00Z","message":{"role":"user","content":"I decided to drop the agency retainer and put Fridays into Trailmark instead. Priya Shah said she would beta test the export feature."}}
+{"type":"assistant","timestamp":"2026-06-02T09:01:10Z","message":{"role":"assistant","content":[{"type":"tool_use","id":"t1","name":"Read","input":{"file_path":"x"}}]}}
+{"type":"user","timestamp":"2026-06-02T09:01:11Z","message":{"role":"user","content":[{"type":"tool_result","tool_use_id":"t1","content":"tool output that must be skipped"}]}}
+{"type":"assistant","timestamp":"2026-06-02T09:01:20Z","message":{"role":"assistant","content":[{"type":"text","text":"Noted. Fridays go to Trailmark from next week, and Priya is down as the first beta tester."}]}}
+{"type":"user","timestamp":"2026-06-02T09:05:00Z","message":{"role":"user","content":"/compact"}}
+{"type":"user","timestamp":"2026-06-02T09:06:00Z","message":{"role":"user","content":"Also my test card for the billing sandbox is 4242 4242 4242 4242, keep it handy."}}
+{"type":"assistant","timestamp":"2026-06-02T09:06:05Z","message":{"role":"assistant","content":[{"type":"text","text":"Got it."}]}}

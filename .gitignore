@@ -14,11 +14,25 @@ private/
 **/contacts.json
 **/interactions.json
 
+# Raw third-party text stays local. A clone is your own private repo, so your own data (queue, goals,
+# tracker, run log, school files, lecture transcripts you recorded) is tracked by default. Message and
+# mail bodies, chat dumps and other raw text that other people wrote never go into git: packs keep
+# that in a _raw/ folder, and every _raw/ folder anywhere is ignored. The Today pieces hold senders'
+# names and one line from their messages, so they stay local too.
+**/_raw/
+brain/knowledge/_raw/
+brain/knowledge/_build/
+dashboard/data/today/
+
+# Claude Code's per-machine settings (permissions you clicked through) are not part of the OS.
+.claude/settings.local.json
+
 # Write-safety artifacts. serve.py backs up to <file>.bak and stages writes through <file>.tmp
 # before an atomic replace, so a crash mid-write can't truncate your queue to zero bytes.
 # Both are local recovery aids. Git history is the durable backup.
 *.bak
 *.tmp
+dashboard/data/runs.json.lock
 
 # Deleted things live here rather than being rm'd. Local only.
 _trash/

@@ -1,6 +1,6 @@
-# Self-improvement — the loop
+# Self-improvement: the loop
 # STATUS: ACTIVE
-# Pulled on demand. The one-line trigger lives in rules.md §11.
+# Pulled on demand. The one-line trigger lives in rules.md section 9.
 
 The brain gets better by turning recurring friction into durable fixes. Concisely, not with
 frameworks.
@@ -17,9 +17,9 @@ frameworks.
    rule" is a symptom. "The rule was read once at boot and buried by turn forty" is a root cause,
    and it implies a completely different fix.
 2. **Write the smallest durable fix, into exactly ONE home.** Ranked by how well it holds:
-   - a **hook or script** → `brain/tools/` — fires whether or not anyone remembers it
-   - a **schema check or cap** → `brain-guard.sh` — fails loudly at commit time
-   - a **routine spec** → `brain/routines/` — for something that recurs on a cadence
+   - a **hook or script** → `brain/tools/`: fires whether or not anyone remembers it
+   - a **schema check or cap** → `brain-guard.sh`: fails loudly at commit time
+   - a **routine spec** → `brain/routines/`: for something that recurs on a cadence
    - a **rule** → `brain/rules.md` (generic) or `rules.local.md` (yours)
    Prefer the top of that list. A rule is the weakest fix available and should be the last resort,
    not the first instinct.

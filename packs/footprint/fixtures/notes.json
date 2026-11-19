@@ -1,0 +1,9 @@
+[
+ {"id": "x-note-1", "folder": "Notes", "title": "Trip plan", "locked": false, "modified": "2026-05-10T10:00:00Z",
+  "body": "Coast trip with Marcus Hale in August. Marcus books the cabin, I pay him back half, about 180 dollars. Bring the old tent."},
+ {"id": "x-note-2", "folder": "Work", "title": "Pricing ideas", "locked": false, "modified": "2026-04-03T10:00:00Z",
+  "body": "Trailmark pricing: keep the 12 dollar plan, add a 29 dollar team plan once five people ask. Decided against a free tier because support time is the real cost."},
+ {"id": "x-note-3", "folder": "Notes", "title": "Books", "locked": false, "modified": "2026-03-01T10:00:00Z",
+  "body": "Want to read: The Pragmatic Programmer again, Shape Up. Finished Deep Work in February."},
+ {"id": "x-note-4", "folder": "Private", "title": "Locked note", "locked": true, "modified": "2026-02-01T10:00:00Z"}
+]

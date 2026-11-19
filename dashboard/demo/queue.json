@@ -1,0 +1,101 @@
+{
+ "_meta": {
+  "what": "THE queue (demo)",
+  "updated": "2026-11-18",
+  "count": 8
+ },
+ "items": [
+  {
+   "id": "pick-essay-topic",
+   "code": "SCH-1",
+   "type": "task",
+   "status": "todo",
+   "starred": true,
+   "score": 9,
+   "text": "Send Essay 2 topic to the writing professor",
+   "created": "2026-11-17",
+   "due": "2026-11-20"
+  },
+  {
+   "id": "lab6-redo",
+   "code": "SCH-2",
+   "type": "task",
+   "status": "todo",
+   "starred": true,
+   "score": 8,
+   "text": "Get the Lab 6 data sheet back and submit the report late",
+   "created": "2026-11-15"
+  },
+  {
+   "id": "resume-v2",
+   "code": "JOB-1",
+   "type": "task",
+   "status": "doing",
+   "starred": false,
+   "score": 7,
+   "text": "Resume v2 with the cafe app on it",
+   "created": "2026-11-12",
+   "project_id": "cafe-app"
+  },
+  {
+   "id": "intern-list",
+   "code": "JOB-2",
+   "type": "task",
+   "status": "todo",
+   "starred": false,
+   "score": 6,
+   "text": "List ten summer internships and their deadlines",
+   "created": "2026-11-13"
+  },
+  {
+   "id": "housing-form",
+   "code": "LIFE-1",
+   "type": "task",
+   "status": "todo",
+   "starred": false,
+   "score": 5,
+   "text": "Fill the spring housing form",
+   "created": "2026-11-17",
+   "due": "2026-11-23"
+  },
+  {
+   "id": "decide-club-role",
+   "code": "LIFE-2",
+   "type": "decision",
+   "status": "open",
+   "starred": false,
+   "score": 4,
+   "text": "Run for climbing club treasurer or not",
+   "created": "2026-11-14"
+  },
+  {
+   "id": "bike-light",
+   "code": "LIFE-3",
+   "type": "task",
+   "status": "todo",
+   "starred": false,
+   "score": 2,
+   "text": "Buy a bike light",
+   "created": "2026-11-10"
+  },
+  {
+   "id": "podcast-idea",
+   "code": "IDEA-1",
+   "type": "idea",
+   "status": "parked",
+   "starred": false,
+   "text": "A campus food podcast",
+   "created": "2026-10-29"
+  },
+  {
+   "id": "old-done",
+   "code": "SCH-0",
+   "type": "task",
+   "status": "done",
+   "starred": false,
+   "text": "Register for spring classes",
+   "created": "2026-11-04",
+   "updated": "2026-11-08"
+  }
+ ]
+}

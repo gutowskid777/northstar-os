@@ -1,0 +1,34 @@
+{
+ "source": "school",
+ "updated": "2026-11-18T08:02:00",
+ "school_news": [
+  {
+   "class": "ECON",
+   "kind": "grade",
+   "line": "Quiz 4 graded",
+   "at": "2026-11-18T07:10:00",
+   "url": null
+  },
+  {
+   "class": "BIO",
+   "kind": "file",
+   "line": "New file: Lecture 21 slides",
+   "at": "2026-11-17T18:20:00",
+   "url": null
+  },
+  {
+   "class": "ECON",
+   "kind": "announcement",
+   "line": "Midterm 2 room is Rowe 100",
+   "at": "2026-11-17T12:00:00",
+   "url": null
+  },
+  {
+   "class": "WRIT",
+   "kind": "due-change",
+   "line": "Essay 2 final moved two days later",
+   "at": "2026-11-16T09:30:00",
+   "url": null
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{"_meta": {"term": "fa26", "updated": "2026-11-18T08:00:00"},
+ "classes": [{"code": "BIO", "name": "BIO 1010 Intro Biology", "color": 1}],
+ "items": [{"id": "bio-exam2", "class": "BIO", "title": "Exam 2", "type": "exam", "due": "2026-11-20", "due_time": "19:00",
+            "status": "todo", "starred": false, "source": "canvas", "url": null, "note": "", "user_touched": false}]}
