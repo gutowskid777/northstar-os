@@ -20,7 +20,9 @@
 - Types: `task`, `bug`, `idea` (parked by default; graduates only at the weekly review, or when tiny
   and unblocking now), `decision` (a call only the user can make), `reference` (a fact to keep).
 - Row: `id` (short slug, the only safe key), `type`, `status` required. Optional: `code`, `project_id`,
-  `text`, `created`, `updated`, `starred`, `verbatim`, `score`, `due`, `expires`, `next`, `verified_by`.
+  `text`, `created`, `updated`, `starred`, `verbatim`, `goal`, `score`, `due`, `expires`, `next`, `verified_by`.
+- Set `goal` when you file a row: `season:1`, `season:2`, `season:3`, `long-term`, `chain`, `maintain` or
+  `parked`. You know which goal a row serves; the ranking tool can only match words. Leave it out if none.
 - `python3 brain/tools/queue-rank.py` scores open rows 0 to 10 against the goals; the rubric is in
   that file. A row is a pointer: long reasoning goes in `brain/history/decisions-YYYY-MM.md`.
 

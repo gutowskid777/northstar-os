@@ -13,8 +13,9 @@ read why a row landed where it did. The weekly review and /move read this list; 
 THE RUBRIC (0 to 10, one integer per row):
   Base by type:   task 4, bug 5, decision 5, idea 2. A reference row is always 0: a fact to look up,
                   never an action, and never an archive candidate.
-  Goal attachment (the best one counts, they do not stack; a Parked match always wins). A row attaches to a goal line when it
-  shares two meaningful words with it, or its project_id appears in it:
+  Goal attachment (the best one counts, they do not stack; a Parked match always wins). A row's own `goal` field
+  wins when it is set (season:1, season:2, season:3, long-term, chain, maintain, parked). Otherwise a row attaches
+  to a goal line when it shares two meaningful words with it, or its project (the words of project_id) appears in it:
                   this season #1 +4, #2 +3, #3 +2; the long-term goal or its chain +2;
                   Maintain only +0; Parked -2.
   Starred:        +2 (the user said this one matters).
@@ -48,7 +49,28 @@ def stem(w):
 
 
 def words(s):
-    return {stem(w) for w in re.findall(r"[a-z0-9][a-z0-9'+-]{2,}", (s or "").lower()) if w not in STOP}
+    out = set()
+    for w in re.findall(r"[a-z0-9][a-z0-9'+-]{2,}", (s or "").lower()):
+        for part in [w] + (w.split("-") if "-" in w else []):   # "shift-swap" also counts as shift, swap
+            if len(part) >= 3 and part not in STOP:
+                out.add(stem(part))
+    return out
+
+
+GOAL_FIELD = re.compile(r"^(season)[: #]*([123])$|^(long-term|chain|maintain|parked)$")
+
+
+def stated_goal(row):
+    """The row's own `goal` field, set by whoever filed it: season:1, season:2, season:3, long-term,
+    chain, maintain or parked. A person or a model knows which goal a row serves; word matching
+    can only guess. When the field is there it wins."""
+    m = GOAL_FIELD.match(str(row.get("goal") or "").strip().lower())
+    if not m:
+        return None
+    if m.group(1):
+        return ("season #" + m.group(2), {"1": 4, "2": 3, "3": 2}[m.group(2)])
+    return {"long-term": ("long-term goal", 2), "chain": ("the chain", 2),
+            "maintain": ("maintain only", 0), "parked": ("parked", -2)}[m.group(3)]
 
 
 def section(text, head):
@@ -101,12 +123,18 @@ def score(row, goals, today):
     s, why = BASE.get(t, 3), [t]
     text = " ".join(str(row.get(k) or "") for k in ("text", "title", "verbatim", "next", "rationale"))
     rw, pid = words(text), (row.get("project_id") or "").lower()
+    pw = words(pid) - {"general"}          # a row inherits its project's goal: "cafe-swap" is cafe, swap
     best = None
-    for label, bonus, body in goals:
+    stated = stated_goal(row)
+    if stated:
+        best = (stated[0], stated[1], stated[0] == "parked")
+    for label, bonus, body in ([] if stated else goals):
         bl = body.lower()
-        shared = rw & words(body)
+        gw = words(body)
+        shared = rw & gw
         hit = len(shared) >= 2 or (pid and pid not in ("general", "") and
-                                   (pid in bl or pid.replace("-", " ") in bl))
+                                   (pid in bl or pid.replace("-", " ") in bl or
+                                    len(pw & gw) >= 2 or (pw & gw and shared)))
         if hit and label == "parked":
             best = (label, bonus, True)
         elif hit and (best is None or (not best[2] and bonus > best[1])):

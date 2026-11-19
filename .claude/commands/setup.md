@@ -116,8 +116,9 @@ lines ride on every message, so keep them under about 400 characters. The rest g
 3. Write `brain/queue.json`: remove every `example-` row, keep `_meta` but delete `_meta.seed`, set
    `_meta.updated` to today. Each row: a short slug `id`, `code` as `<PROJECTCODE>-N` (or `GEN-N`),
    `type`, `status`, `project_id`, `text`, `created` today, their own words in `verbatim` where they
-   said something worth keeping, and `starred: true` only on the two or three they call most
-   important. Set `_meta.count` to the real row count: the guard blocks the commit when it is wrong.
+   said something worth keeping, `goal` when the row serves one (`season:1`, `season:2`, `season:3`,
+   `long-term` or `chain`: you know which goal a row serves, the ranking tool can only match words),
+   and `starred: true` only on the two or three they call most important. Set `_meta.count` to the real row count: the guard blocks the commit when it is wrong.
 
 ### 2f. The move: `brain/your-move.md` and `brain/brain-state.md`
 Run `python3 brain/tools/queue-rank.py --top 5`. Pick the single best next action (usually the top row,
