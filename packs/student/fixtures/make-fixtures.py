@@ -16,9 +16,13 @@ import json
 import os
 import struct
 import sys
+from datetime import datetime, timedelta, timezone
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.abspath(__file__))
 O = 'https://canvas.example.edu'
+# The first scan only reports announcements posted in the last 3 days, so the fresh one is dated relative to
+# today. A fixed date here made the test fail once the calendar moved past it.
+RECENT = (datetime.now(timezone.utc) - timedelta(days=1)).strftime('%Y-%m-%dT13:00:00Z')
 
 
 def course(cid, short, code, name, syl):
@@ -91,7 +95,7 @@ scan1 = {
     'announcements': [
         {'cid': 1001, 'short': 'BIO1010', 'id': 301, 'title': 'Welcome to BIO 1010', 'posted_at': '2026-08-24T13:00:00Z',
          'author': 'Dr. Example', 'url': f"{O}/courses/1001/discussion_topics/301", 'text': 'Welcome. The syllabus is on the Syllabus page.', 'attachments': []},
-        {'cid': 1001, 'short': 'BIO1010', 'id': 302, 'title': 'Lab safety', 'posted_at': '2026-11-16T13:00:00Z',
+        {'cid': 1001, 'short': 'BIO1010', 'id': 302, 'title': 'Lab safety', 'posted_at': RECENT,
          'author': 'Dr. Example', 'url': f"{O}/courses/1001/discussion_topics/302", 'text': 'Read the attached rules before lab.', 'attachments': ['Lab safety rules.pdf']},
         {'cid': 1003, 'short': 'HIST', 'id': 303, 'title': 'Essay 1 prompt posted', 'posted_at': '2026-11-01T13:00:00Z',
          'author': 'Prof. Sample', 'url': f"{O}/courses/1003/discussion_topics/303", 'text': 'The prompt is on the assignment page.', 'attachments': []}],
