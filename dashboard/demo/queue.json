@@ -1,20 +1,20 @@
 {
  "_meta": {
   "what": "THE queue (demo)",
-  "updated": "2026-11-18",
-  "count": 8
+  "updated": "2026-11-29",
+  "count": 14
  },
  "items": [
   {
-   "id": "pick-essay-topic",
+   "id": "essay4-topic",
    "code": "SCH-1",
    "type": "task",
    "status": "todo",
    "starred": true,
    "score": 9,
-   "text": "Send Essay 2 topic to the writing professor",
-   "created": "2026-11-17",
-   "due": "2026-11-20"
+   "text": "Send the Essay 4 topic to Prof. Quist",
+   "created": "2026-11-26",
+   "due": "2026-11-29"
   },
   {
    "id": "lab6-redo",
@@ -24,7 +24,18 @@
    "starred": true,
    "score": 8,
    "text": "Get the Lab 6 data sheet back and submit the report late",
-   "created": "2026-11-15"
+   "created": "2026-11-24"
+  },
+  {
+   "id": "econ-prelim2-review",
+   "code": "SCH-3",
+   "type": "task",
+   "status": "todo",
+   "starred": false,
+   "score": 8,
+   "text": "ECON Prelim 2: two practice exams before Thursday",
+   "created": "2026-11-27",
+   "due": "2026-12-03"
   },
   {
    "id": "resume-v2",
@@ -44,8 +55,19 @@
    "status": "todo",
    "starred": false,
    "score": 6,
-   "text": "List ten summer internships and their deadlines",
+   "text": "Ten internship applications: four sent, six to go",
    "created": "2026-11-13"
+  },
+  {
+   "id": "cafe-swap-screen",
+   "code": "CAFE-4",
+   "type": "task",
+   "status": "todo",
+   "starred": false,
+   "score": 7,
+   "text": "Ship the swap request screen in the cafe app",
+   "created": "2026-11-20",
+   "project_id": "cafe-app"
   },
   {
    "id": "housing-form",
@@ -55,8 +77,8 @@
    "starred": false,
    "score": 5,
    "text": "Fill the spring housing form",
-   "created": "2026-11-17",
-   "due": "2026-11-23"
+   "created": "2026-11-25",
+   "due": "2026-12-02"
   },
   {
    "id": "decide-club-role",
@@ -65,8 +87,9 @@
    "status": "open",
    "starred": false,
    "score": 4,
-   "text": "Run for climbing club treasurer or not",
-   "created": "2026-11-14"
+   "text": "Run for climbing club treasurer next term?",
+   "short": "Treasurer next term: yes or no?",
+   "created": "2026-11-23"
   },
   {
    "id": "bike-light",
@@ -96,6 +119,37 @@
    "text": "Register for spring classes",
    "created": "2026-11-04",
    "updated": "2026-11-08"
+  },
+  {
+   "id": "portfolio-case",
+   "code": "SITE-2",
+   "type": "task",
+   "status": "done",
+   "starred": false,
+   "text": "Write the cafe app case study for the portfolio",
+   "created": "2026-11-17",
+   "updated": "2026-11-26",
+   "project_id": "portfolio"
+  },
+  {
+   "id": "stats-proposal",
+   "code": "SCH-4",
+   "type": "task",
+   "status": "done",
+   "starred": false,
+   "text": "STATS project proposal with the group",
+   "created": "2026-11-20",
+   "updated": "2026-11-25"
+  },
+  {
+   "id": "apply-northwind",
+   "code": "JOB-3",
+   "type": "task",
+   "status": "done",
+   "starred": false,
+   "text": "Apply to Northwind Labs product internship",
+   "created": "2026-11-19",
+   "updated": "2026-11-23"
   }
  ]
 }

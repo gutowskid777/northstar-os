@@ -1,0 +1,1645 @@
+{
+ "_what": "Demo Oracle data: made up. Your own weekly run writes dashboard/data/hq/oracle.json in this shape.",
+ "name": "Oracle",
+ "generated": "2026-11-29T19:36:34",
+ "scan_at": "2026-11-29T18:30:42",
+ "window_days": 7,
+ "headline": "Checking answers is becoming the scarce skill, which is good news for a student who builds small tools and tests them.",
+ "threads": [
+  {
+   "id": "SH-2026-11-22-1",
+   "kind": "shift",
+   "claim": "Small teams now ship apps that used to need twenty people, because agents write most of the first draft.",
+   "why_me": "Your cafe app is a one-person team. The bottleneck is no longer writing code; it is knowing what the cafe actually needs.",
+   "action": "Ask two coworkers which shift swap went wrong last month, before you build the next screen.",
+   "confidence": "likely",
+   "by": null,
+   "watch_for": "Two more examples of this show up in your sources by spring.",
+   "status": "open",
+   "born": "2026-11-22",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Small teams now ship apps that used to need twenty people, because agents write most of the first draft.",
+     "link": "https://en.wikipedia.org/wiki/Software_development",
+     "source": "Hacker News",
+     "date": "2026-11-22"
+    }
+   ],
+   "tags": [
+    "shift"
+   ],
+   "world_in_two_years": "By late 2028 this is ordinary, and the people who started early set the habits for everyone else.",
+   "two_year_opportunity": "Be the student who already practiced this, with one real example to show."
+  },
+  {
+   "id": "SH-2026-11-15-2",
+   "kind": "shift",
+   "claim": "Evaluation became the hard part of AI work: anyone can generate a thousand answers, few can say which five are right.",
+   "why_me": "Your STATS project is an evaluation problem in disguise: you are judging which model of rent is right.",
+   "action": "Write the three checks a good rent prediction must pass before you fit a single model.",
+   "confidence": "maybe",
+   "by": null,
+   "watch_for": "Two more examples of this show up in your sources by spring.",
+   "status": "open",
+   "born": "2026-11-15",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Evaluation became the hard part of AI work: anyone can generate a thousand answers, few can say which five are right.",
+     "link": "https://en.wikipedia.org/wiki/Evaluation",
+     "source": "arXiv cs.AI",
+     "date": "2026-11-15"
+    }
+   ],
+   "tags": [
+    "shift"
+   ],
+   "world_in_two_years": "By late 2028 this is ordinary, and the people who started early set the habits for everyone else.",
+   "two_year_opportunity": "Be the student who already practiced this, with one real example to show."
+  },
+  {
+   "id": "SH-2026-11-29-3",
+   "kind": "shift",
+   "claim": "Rents near new transit lines rise within two years, and the data to see it is now free and monthly.",
+   "why_me": "This is the exact question your rent price model asks, and the monthly series makes it a one-week project.",
+   "action": "Pull the monthly rent series for one city with a new line and plot the two years after it opened.",
+   "confidence": "likely",
+   "by": null,
+   "watch_for": "Two more examples of this show up in your sources by spring.",
+   "status": "open",
+   "born": "2026-11-29",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Rents near new transit lines rise within two years, and the data to see it is now free and monthly.",
+     "link": "https://en.wikipedia.org/wiki/Transit-oriented_development",
+     "source": "Housing economist",
+     "date": "2026-11-29"
+    }
+   ],
+   "tags": [
+    "shift"
+   ],
+   "world_in_two_years": "By late 2028 this is ordinary, and the people who started early set the habits for everyone else.",
+   "two_year_opportunity": "Be the student who already practiced this, with one real example to show."
+  },
+  {
+   "id": "SH-2026-11-22-4",
+   "kind": "shift",
+   "claim": "Entry-level work is shrinking first where tasks are easy to check, like data cleaning and first drafts.",
+   "why_me": "Internship roles will ask for judgment earlier. A portfolio that shows decisions beats one that shows output.",
+   "action": "Add one paragraph to the cafe app case study about a decision you made and why.",
+   "confidence": "maybe",
+   "by": null,
+   "watch_for": "Two more examples of this show up in your sources by spring.",
+   "status": "open",
+   "born": "2026-11-22",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Entry-level work is shrinking first where tasks are easy to check, like data cleaning and first drafts.",
+     "link": "https://en.wikipedia.org/wiki/Technological_unemployment",
+     "source": "Markets podcast",
+     "date": "2026-11-22"
+    }
+   ],
+   "tags": [
+    "shift"
+   ],
+   "world_in_two_years": "By late 2028 this is ordinary, and the people who started early set the habits for everyone else.",
+   "two_year_opportunity": "Be the student who already practiced this, with one real example to show."
+  },
+  {
+   "id": "SH-2026-11-15-5",
+   "kind": "shift",
+   "claim": "Notebook tools now write the first chart from raw data in one prompt.",
+   "why_me": "The STATS group project has a week of chart work in it that could take an afternoon.",
+   "action": "Try one notebook tool on the cafe shift data and keep the chart if it is right.",
+   "confidence": "likely",
+   "by": null,
+   "watch_for": "Two more examples of this show up in your sources by spring.",
+   "status": "open",
+   "born": "2026-11-15",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Notebook tools now write the first chart from raw data in one prompt.",
+     "link": "https://en.wikipedia.org/wiki/Notebook_interface",
+     "source": "Developer YouTube",
+     "date": "2026-11-15"
+    }
+   ],
+   "tags": [
+    "shift"
+   ],
+   "world_in_two_years": "By late 2028 this is ordinary, and the people who started early set the habits for everyone else.",
+   "two_year_opportunity": "Be the student who already practiced this, with one real example to show."
+  },
+  {
+   "id": "SH-2026-11-29-6",
+   "kind": "shift",
+   "claim": "Campus software is moving from big vendors to small student-built tools that spread by word of mouth.",
+   "why_me": "The dining menu bot reached 400 students in a month. The cafe app could do the same for student workers.",
+   "action": "Ask Theo how the menu bot got its first hundred users.",
+   "confidence": "maybe",
+   "by": null,
+   "watch_for": "Two more examples of this show up in your sources by spring.",
+   "status": "open",
+   "born": "2026-11-29",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Campus software is moving from big vendors to small student-built tools that spread by word of mouth.",
+     "link": "https://en.wikipedia.org/wiki/Word-of-mouth_marketing",
+     "source": "Campus newsletter",
+     "date": "2026-11-29"
+    }
+   ],
+   "tags": [
+    "shift"
+   ],
+   "world_in_two_years": "By late 2028 this is ordinary, and the people who started early set the habits for everyone else.",
+   "two_year_opportunity": "Be the student who already practiced this, with one real example to show."
+  },
+  {
+   "id": "SH-2026-11-22-7",
+   "kind": "shift",
+   "claim": "Interest rates staying high keeps first-time renters renting longer, which pushes demand for small units.",
+   "why_me": "A second input for the rent model: renters who would have bought are still in the market.",
+   "action": "Add one rate series to the model and see if it moves the fit.",
+   "confidence": "likely",
+   "by": null,
+   "watch_for": "Two more examples of this show up in your sources by spring.",
+   "status": "open",
+   "born": "2026-11-22",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Interest rates staying high keeps first-time renters renting longer, which pushes demand for small units.",
+     "link": "https://en.wikipedia.org/wiki/Interest_rate",
+     "source": "FRED economic data",
+     "date": "2026-11-22"
+    }
+   ],
+   "tags": [
+    "shift"
+   ],
+   "world_in_two_years": "By late 2028 this is ordinary, and the people who started early set the habits for everyone else.",
+   "two_year_opportunity": "Be the student who already practiced this, with one real example to show."
+  },
+  {
+   "id": "SH-2026-11-15-8",
+   "kind": "shift",
+   "claim": "Models are getting cheaper every few months, so the cost of trying an idea is close to zero.",
+   "why_me": "Your excuse for not testing an idea is no longer cost. It is only time and nerve.",
+   "action": "Pick one parked idea and give it a two-hour test this week.",
+   "confidence": "maybe",
+   "by": null,
+   "watch_for": "Two more examples of this show up in your sources by spring.",
+   "status": "open",
+   "born": "2026-11-15",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Models are getting cheaper every few months, so the cost of trying an idea is close to zero.",
+     "link": "https://en.wikipedia.org/wiki/Large_language_model",
+     "source": "An AI lab blog",
+     "date": "2026-11-15"
+    }
+   ],
+   "tags": [
+    "shift"
+   ],
+   "world_in_two_years": "By late 2028 this is ordinary, and the people who started early set the habits for everyone else.",
+   "two_year_opportunity": "Be the student who already practiced this, with one real example to show."
+  },
+  {
+   "id": "P-2026-11-22-1",
+   "kind": "forecast",
+   "claim": "By June 2027, most summer internship postings for analysts will ask for one AI-assisted project.",
+   "why_me": "If this happens, it changes what you build or apply to next term. Check it against your own plans.",
+   "action": "Write one line in your notes on what you would do if this came true.",
+   "confidence": "maybe",
+   "by": "2027-06",
+   "watch_for": "Internship postings that list an AI project as preferred.",
+   "status": "open",
+   "born": "2026-11-22",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "By June 2027, most summer internship postings for analysts will ask for one AI-assisted project.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "Hacker News",
+     "date": "2026-11-22"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "The trend in the last year points this way, and the cost of being wrong is small.",
+   "tests_shift": "SH-2026-11-15-2",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-15-2",
+   "kind": "forecast",
+   "claim": "By March 2027, a student-built scheduling app at a large university passes 5,000 users.",
+   "why_me": "If this happens, it changes what you build or apply to next term. Check it against your own plans.",
+   "action": "Write one line in your notes on what you would do if this came true.",
+   "confidence": "maybe",
+   "by": "2027-03",
+   "watch_for": "A campus newspaper story about a student app with thousands of users.",
+   "status": "open",
+   "born": "2026-11-15",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "By March 2027, a student-built scheduling app at a large university passes 5,000 users.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "Housing economist",
+     "date": "2026-11-15"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "The trend in the last year points this way, and the cost of being wrong is small.",
+   "tests_shift": "SH-2026-11-29-3",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-08-3",
+   "kind": "forecast",
+   "claim": "By fall 2027, intro statistics courses let students use notebook AI on graded projects.",
+   "why_me": "If this happens, it changes what you build or apply to next term. Check it against your own plans.",
+   "action": "Write one line in your notes on what you would do if this came true.",
+   "confidence": "likely",
+   "by": "2027-09",
+   "watch_for": "A syllabus that allows AI tools on the final project.",
+   "status": "open",
+   "born": "2026-11-08",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "By fall 2027, intro statistics courses let students use notebook AI on graded projects.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "An AI lab blog",
+     "date": "2026-11-08"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "The trend in the last year points this way, and the cost of being wrong is small.",
+   "tests_shift": "SH-2026-11-22-4",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-29-4",
+   "kind": "forecast",
+   "claim": "Rents within a mile of the newest transit lines rise faster than the city average through 2027.",
+   "why_me": "If this happens, it changes what you build or apply to next term. Check it against your own plans.",
+   "action": "Write one line in your notes on what you would do if this came true.",
+   "confidence": "likely",
+   "by": "2027-12",
+   "watch_for": "The monthly rent series for those areas pulls away from the average.",
+   "status": "open",
+   "born": "2026-11-29",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Rents within a mile of the newest transit lines rise faster than the city average through 2027.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "Markets podcast",
+     "date": "2026-11-29"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "The trend in the last year points this way, and the cost of being wrong is small.",
+   "tests_shift": "SH-2026-11-15-5",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-22-5",
+   "kind": "forecast",
+   "claim": "By mid 2027, a major model costs less than a dollar per million words read.",
+   "why_me": "If this happens, it changes what you build or apply to next term. Check it against your own plans.",
+   "action": "Write one line in your notes on what you would do if this came true.",
+   "confidence": "likely",
+   "by": "2027-06",
+   "watch_for": "A price page that shows it.",
+   "status": "open",
+   "born": "2026-11-22",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "By mid 2027, a major model costs less than a dollar per million words read.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "Hacker News",
+     "date": "2026-11-22"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "The trend in the last year points this way, and the cost of being wrong is small.",
+   "tests_shift": "SH-2026-11-29-6",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-15-6",
+   "kind": "forecast",
+   "claim": "By 2028, most new apps on campus are built by one or two people.",
+   "why_me": "If this happens, it changes what you build or apply to next term. Check it against your own plans.",
+   "action": "Write one line in your notes on what you would do if this came true.",
+   "confidence": "maybe",
+   "by": "2028-05",
+   "watch_for": "Club fairs where the apps are run by one student.",
+   "status": "open",
+   "born": "2026-11-15",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "By 2028, most new apps on campus are built by one or two people.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "Housing economist",
+     "date": "2026-11-15"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "The trend in the last year points this way, and the cost of being wrong is small.",
+   "tests_shift": "SH-2026-11-22-7",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-08-7",
+   "kind": "forecast",
+   "claim": "By summer 2027, coffee chains test shift-swap features in their own staff apps.",
+   "why_me": "If this happens, it changes what you build or apply to next term. Check it against your own plans.",
+   "action": "Write one line in your notes on what you would do if this came true.",
+   "confidence": "maybe",
+   "by": "2027-08",
+   "watch_for": "A chain announces swaps in its staff app.",
+   "status": "open",
+   "born": "2026-11-08",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "By summer 2027, coffee chains test shift-swap features in their own staff apps.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "An AI lab blog",
+     "date": "2026-11-08"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "The trend in the last year points this way, and the cost of being wrong is small.",
+   "tests_shift": "SH-2026-11-15-8",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-29-8",
+   "kind": "forecast",
+   "claim": "By 2027, entry-level data jobs ask for evaluation skills by name.",
+   "why_me": "If this happens, it changes what you build or apply to next term. Check it against your own plans.",
+   "action": "Write one line in your notes on what you would do if this came true.",
+   "confidence": "maybe",
+   "by": "2027-12",
+   "watch_for": "Job posts that say evaluation or testing models.",
+   "status": "open",
+   "born": "2026-11-29",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "By 2027, entry-level data jobs ask for evaluation skills by name.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "Markets podcast",
+     "date": "2026-11-29"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "The trend in the last year points this way, and the cost of being wrong is small.",
+   "tests_shift": "SH-2026-11-22-1",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-22-9",
+   "kind": "forecast",
+   "claim": "By spring 2027, two-sided student marketplaces grow faster than single-sided tools.",
+   "why_me": "If this happens, it changes what you build or apply to next term. Check it against your own plans.",
+   "action": "Write one line in your notes on what you would do if this came true.",
+   "confidence": "maybe",
+   "by": "2027-04",
+   "watch_for": "Campus app rankings or press.",
+   "status": "open",
+   "born": "2026-11-22",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "By spring 2027, two-sided student marketplaces grow faster than single-sided tools.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "Hacker News",
+     "date": "2026-11-22"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "The trend in the last year points this way, and the cost of being wrong is small.",
+   "tests_shift": "SH-2026-11-15-2",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-15-10",
+   "kind": "forecast",
+   "claim": "Rates fall by one point before the end of 2027, and first-time buying rises again.",
+   "why_me": "If this happens, it changes what you build or apply to next term. Check it against your own plans.",
+   "action": "Write one line in your notes on what you would do if this came true.",
+   "confidence": "maybe",
+   "by": "2027-12",
+   "watch_for": "The rate series and new mortgage numbers.",
+   "status": "open",
+   "born": "2026-11-15",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Rates fall by one point before the end of 2027, and first-time buying rises again.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "Housing economist",
+     "date": "2026-11-15"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "The trend in the last year points this way, and the cost of being wrong is small.",
+   "tests_shift": "SH-2026-11-29-3",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "I-2026-11-22-1",
+   "kind": "idea",
+   "claim": "Shift swap for every campus job",
+   "why_me": "It builds on something you already run or use, so the first ten users are people you know.",
+   "action": "Ask three people who would use it whether they would, this week.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-22",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [],
+   "tags": [
+    "build idea"
+   ],
+   "pitch": "Turn the cafe app into a swap board any campus employer can use.",
+   "kill_test": "Would three other campus employers try it for a month, free?"
+  },
+  {
+   "id": "I-2026-11-15-2",
+   "kind": "idea",
+   "claim": "Rent check for students",
+   "why_me": "It builds on something you already run or use, so the first ten users are people you know.",
+   "action": "Ask three people who would use it whether they would, this week.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-15",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [],
+   "tags": [
+    "build idea"
+   ],
+   "pitch": "Paste a listing, get a fair-rent range from the model, with the three nearest comparisons.",
+   "kill_test": "Would ten students paste a listing this month?"
+  },
+  {
+   "id": "I-2026-11-08-3",
+   "kind": "idea",
+   "claim": "Study group matcher",
+   "why_me": "It builds on something you already run or use, so the first ten users are people you know.",
+   "action": "Ask three people who would use it whether they would, this week.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-08",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [],
+   "tags": [
+    "build idea"
+   ],
+   "pitch": "Match students in the same class by the hours they are free.",
+   "kill_test": "Would one class of 200 sign up in a week?"
+  },
+  {
+   "id": "I-2026-11-01-4",
+   "kind": "idea",
+   "claim": "Club treasurer kit",
+   "why_me": "It builds on something you already run or use, so the first ten users are people you know.",
+   "action": "Ask three people who would use it whether they would, this week.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-01",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [],
+   "tags": [
+    "build idea"
+   ],
+   "pitch": "A simple budget sheet and reminders for small club treasurers.",
+   "kill_test": "Would five club treasurers use it for the spring?"
+  },
+  {
+   "id": "I-2026-11-29-5",
+   "kind": "idea",
+   "claim": "Lecture notes cleaner",
+   "why_me": "It builds on something you already run or use, so the first ten users are people you know.",
+   "action": "Ask three people who would use it whether they would, this week.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-29",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [],
+   "tags": [
+    "build idea"
+   ],
+   "pitch": "Turn rough notes into a one-page review sheet per week.",
+   "kill_test": "Would you use it yourself for every class for three weeks?"
+  },
+  {
+   "id": "I-2026-11-22-6",
+   "kind": "idea",
+   "claim": "Cafe inventory helper",
+   "why_me": "It builds on something you already run or use, so the first ten users are people you know.",
+   "action": "Ask three people who would use it whether they would, this week.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-22",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [],
+   "tags": [
+    "build idea"
+   ],
+   "pitch": "Predict which pastries sell out by noon from last month.",
+   "kill_test": "Would the cafe manager look at it every morning?"
+  },
+  {
+   "id": "I-2026-11-15-7",
+   "kind": "idea",
+   "claim": "Internship tracker",
+   "why_me": "It builds on something you already run or use, so the first ten users are people you know.",
+   "action": "Ask three people who would use it whether they would, this week.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-15",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [],
+   "tags": [
+    "build idea"
+   ],
+   "pitch": "Every application, its deadline and the follow-up date in one list.",
+   "kill_test": "Would three friends keep it up to date for a month?"
+  },
+  {
+   "id": "I-2026-11-08-8",
+   "kind": "idea",
+   "claim": "Climbing trip planner",
+   "why_me": "It builds on something you already run or use, so the first ten users are people you know.",
+   "action": "Ask three people who would use it whether they would, this week.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-08",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [],
+   "tags": [
+    "build idea"
+   ],
+   "pitch": "Weather, carpools and gear in one page for the club.",
+   "kill_test": "Would the club use it for the next trip?"
+  },
+  {
+   "id": "L-2026-11-29-1",
+   "kind": "use",
+   "claim": "Try a notebook AI on the STATS data before Tuesday office hours.",
+   "why_me": "It saves you hours this week on something already on your list.",
+   "action": "Try a notebook AI on the STATS data before Tuesday office hours.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-29",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Try a notebook AI on the STATS data before Tuesday office hours.",
+     "link": "https://en.wikipedia.org/wiki/Notebook_interface",
+     "source": "Developer YouTube",
+     "date": "2026-11-29"
+    }
+   ],
+   "tags": [
+    "use this week"
+   ],
+   "why": "Small and free, and it fits a task you already have.",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "L-2026-11-29-2",
+   "kind": "use",
+   "claim": "Use the free monthly rent series instead of scraping listings.",
+   "why_me": "It saves you hours this week on something already on your list.",
+   "action": "Use the free monthly rent series instead of scraping listings.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-29",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Use the free monthly rent series instead of scraping listings.",
+     "link": "https://en.wikipedia.org/wiki/Rent",
+     "source": "Developer YouTube",
+     "date": "2026-11-29"
+    }
+   ],
+   "tags": [
+    "use this week"
+   ],
+   "why": "Small and free, and it fits a task you already have.",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "L-2026-11-29-3",
+   "kind": "use",
+   "claim": "Turn on two-week reminders for every internship deadline in your calendar.",
+   "why_me": "It saves you hours this week on something already on your list.",
+   "action": "Turn on two-week reminders for every internship deadline in your calendar.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-29",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Turn on two-week reminders for every internship deadline in your calendar.",
+     "link": "https://en.wikipedia.org/wiki/Calendar",
+     "source": "Developer YouTube",
+     "date": "2026-11-29"
+    }
+   ],
+   "tags": [
+    "use this week"
+   ],
+   "why": "Small and free, and it fits a task you already have.",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "S-2026-11-28-1",
+   "kind": "signal",
+   "claim": "Agents managing agents: people are starting to direct groups of AI workers, not one chat.",
+   "why_me": "An early sign that touches your own plans for spring.",
+   "action": "Save one example when you see it again.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-28",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Agents managing agents: people are starting to direct groups of AI workers, not one chat.",
+     "link": "https://en.wikipedia.org/wiki/Intelligent_agent",
+     "source": "Tech podcast",
+     "date": "2026-11-28"
+    }
+   ],
+   "tags": [
+    "signal"
+   ],
+   "why": "Seen in two sources this week.",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "S-2026-11-28-2",
+   "kind": "signal",
+   "claim": "Student founders are shipping before they raise, and the ones who ship first get the meetings.",
+   "why_me": "An early sign that touches your own plans for spring.",
+   "action": "Save one example when you see it again.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-28",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Student founders are shipping before they raise, and the ones who ship first get the meetings.",
+     "link": "https://en.wikipedia.org/wiki/Startup_company",
+     "source": "Tech podcast",
+     "date": "2026-11-28"
+    }
+   ],
+   "tags": [
+    "signal"
+   ],
+   "why": "Seen in two sources this week.",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "S-2026-11-28-3",
+   "kind": "signal",
+   "claim": "Rent growth is slowing in big cities and speeding up in college towns.",
+   "why_me": "An early sign that touches your own plans for spring.",
+   "action": "Save one example when you see it again.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-28",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Rent growth is slowing in big cities and speeding up in college towns.",
+     "link": "https://en.wikipedia.org/wiki/Rent_control",
+     "source": "Tech podcast",
+     "date": "2026-11-28"
+    }
+   ],
+   "tags": [
+    "signal"
+   ],
+   "why": "Seen in two sources this week.",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "SEED-1",
+   "kind": "seed",
+   "claim": "a campus marketplace for used climbing gear",
+   "why_me": "Your own half thought from earlier this month.",
+   "action": "Ask five people in the club or the cafe if they would use it.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-10",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "a campus marketplace for used climbing gear",
+     "link": "",
+     "source": "You, 2026-11-10",
+     "date": "2026-11-10"
+    }
+   ],
+   "tags": [
+    "your seed"
+   ],
+   "seed_text": "- Trigger: Half the club buys used gear from strangers online. A campus board would be safer and cheaper.",
+   "now": "Write down three moments this week where this would have helped someone you know.",
+   "opportunities": [
+    {
+     "what": "A campus board that clubs already trust",
+     "by": "2027-09",
+     "signal": "Another club asks for the same thing."
+    },
+    {
+     "what": "Being the student who already built it",
+     "by": "2027-05",
+     "signal": "A similar app appears on another campus."
+    }
+   ],
+   "brainstorm": [
+    "A shared list in the club chat first, before any app. Pressure test: if nobody posts, no app will fix it.",
+    "A board inside the cafe app, for coworkers. Pressure test: small audience, but they already use the app.",
+    "A weekend swap meet. Pressure test: easy to try once, hard to repeat."
+   ],
+   "world": "In two years most student trades happen inside small trusted groups, not big public sites.",
+   "keywords": [
+    "marketplace",
+    "swap"
+   ],
+   "related": [],
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "SEED-2",
+   "kind": "seed",
+   "claim": "an app that tells student workers when a shift is worth swapping",
+   "why_me": "Your own half thought from earlier this month.",
+   "action": "Ask five people in the club or the cafe if they would use it.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-11",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "an app that tells student workers when a shift is worth swapping",
+     "link": "",
+     "source": "You, 2026-11-11",
+     "date": "2026-11-11"
+    }
+   ],
+   "tags": [
+    "your seed"
+   ],
+   "seed_text": "- Trigger: Some shifts pay more because of tips. The cafe app could show which swaps are fair.",
+   "now": "Write down three moments this week where this would have helped someone you know.",
+   "opportunities": [
+    {
+     "what": "A campus board that clubs already trust",
+     "by": "2027-09",
+     "signal": "Another club asks for the same thing."
+    },
+    {
+     "what": "Being the student who already built it",
+     "by": "2027-05",
+     "signal": "A similar app appears on another campus."
+    }
+   ],
+   "brainstorm": [
+    "A shared list in the club chat first, before any app. Pressure test: if nobody posts, no app will fix it.",
+    "A board inside the cafe app, for coworkers. Pressure test: small audience, but they already use the app.",
+    "A weekend swap meet. Pressure test: easy to try once, hard to repeat."
+   ],
+   "world": "In two years most student trades happen inside small trusted groups, not big public sites.",
+   "keywords": [
+    "marketplace",
+    "swap"
+   ],
+   "related": [],
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "D-2026-11-27-1",
+   "kind": "dropin",
+   "claim": "A video on running three AI agents at once",
+   "why_me": "You saved it, so it stuck with you. It connects to how you study and build.",
+   "action": "Write one paragraph on what you would change this week because of it.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-27",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "A video on running three AI agents at once",
+     "link": "dropin:2026-11-27.md",
+     "source": "Your drop-in",
+     "date": "2026-11-27"
+    }
+   ],
+   "tags": [
+    "drop-in"
+   ],
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "D-2026-11-27-2",
+   "kind": "dropin",
+   "claim": "An essay on being bored on purpose",
+   "why_me": "You saved it, so it stuck with you. It connects to how you study and build.",
+   "action": "Write one paragraph on what you would change this week because of it.",
+   "confidence": null,
+   "by": null,
+   "watch_for": null,
+   "status": "open",
+   "born": "2026-11-27",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "An essay on being bored on purpose",
+     "link": "dropin:2026-11-27.md",
+     "source": "Your drop-in",
+     "date": "2026-11-27"
+    }
+   ],
+   "tags": [
+    "drop-in"
+   ],
+   "enriched": "2026-11-29"
+  }
+ ],
+ "people": [
+  {
+   "name": "Tech podcast",
+   "why": "AI tools and the people building them, weekly",
+   "kind": "youtube",
+   "on": true
+  },
+  {
+   "name": "Markets podcast",
+   "why": "Rates, housing and what moves prices",
+   "kind": "youtube",
+   "on": true
+  },
+  {
+   "name": "A founder newsletter",
+   "why": "Small teams shipping fast; the cafe app reads like their case studies",
+   "kind": "person",
+   "on": true
+  },
+  {
+   "name": "Housing economist",
+   "why": "Rent and transit, for the rent price model",
+   "kind": "person",
+   "on": true
+  },
+  {
+   "name": "Developer YouTube",
+   "why": "Short build videos in Python",
+   "kind": "youtube",
+   "on": true
+  },
+  {
+   "name": "Hacker News",
+   "why": "The top 30 each morning",
+   "kind": "search",
+   "on": true
+  },
+  {
+   "name": "arXiv cs.AI",
+   "why": "New agent and evaluation papers",
+   "kind": "search",
+   "on": true
+  },
+  {
+   "name": "Our World in Data",
+   "why": "Charts for the STATS project",
+   "kind": "search",
+   "on": true
+  },
+  {
+   "name": "FRED economic data",
+   "why": "Rent and wage series",
+   "kind": "search",
+   "on": true
+  },
+  {
+   "name": "An AI lab blog",
+   "why": "Model releases and what they change",
+   "kind": "person",
+   "on": true
+  }
+ ],
+ "network": {
+  "nodes": [
+   {
+    "id": "s:hacker-news",
+    "kind": "source",
+    "label": "Hacker News"
+   },
+   {
+    "id": "s:arxiv-cs-ai",
+    "kind": "source",
+    "label": "arXiv cs.AI"
+   },
+   {
+    "id": "s:our-world-in-data",
+    "kind": "source",
+    "label": "Our World in Data"
+   },
+   {
+    "id": "s:fred-economic-data",
+    "kind": "source",
+    "label": "FRED economic data"
+   },
+   {
+    "id": "s:campus-newsletter",
+    "kind": "source",
+    "label": "Campus newsletter"
+   },
+   {
+    "id": "s:your-drop-in",
+    "kind": "source",
+    "label": "Your drop-in"
+   },
+   {
+    "id": "p:tech-podcast",
+    "kind": "person",
+    "label": "Tech podcast",
+    "on": true
+   },
+   {
+    "id": "p:markets-podcast",
+    "kind": "person",
+    "label": "Markets podcast",
+    "on": true
+   },
+   {
+    "id": "s:an-ai-lab-blog",
+    "kind": "source",
+    "label": "An AI lab blog"
+   },
+   {
+    "id": "p:a-founder-newsletter",
+    "kind": "person",
+    "label": "A founder newsletter",
+    "on": true
+   },
+   {
+    "id": "p:housing-economist",
+    "kind": "person",
+    "label": "Housing economist",
+    "on": true
+   },
+   {
+    "id": "p:developer-youtube",
+    "kind": "person",
+    "label": "Developer YouTube",
+    "on": true
+   },
+   {
+    "id": "SH-2026-11-22-1",
+    "kind": "shift",
+    "label": "Small teams now ship apps that used to need twenty people, b",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "SH-2026-11-15-2",
+    "kind": "shift",
+    "label": "Evaluation became the hard part of AI work: anyone can gener",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "SH-2026-11-29-3",
+    "kind": "shift",
+    "label": "Rents near new transit lines rise within two years, and the ",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "SH-2026-11-22-4",
+    "kind": "shift",
+    "label": "Entry-level work is shrinking first where tasks are easy to ",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "SH-2026-11-15-5",
+    "kind": "shift",
+    "label": "Notebook tools now write the first chart from raw data in on",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "SH-2026-11-29-6",
+    "kind": "shift",
+    "label": "Campus software is moving from big vendors to small student-",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "SH-2026-11-22-7",
+    "kind": "shift",
+    "label": "Interest rates staying high keeps first-time renters renting",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "SH-2026-11-15-8",
+    "kind": "shift",
+    "label": "Models are getting cheaper every few months, so the cost of ",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-22-1",
+    "kind": "forecast",
+    "label": "By June 2027, most summer internship postings for analysts w",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-15-2",
+    "kind": "forecast",
+    "label": "By March 2027, a student-built scheduling app at a large uni",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-08-3",
+    "kind": "forecast",
+    "label": "By fall 2027, intro statistics courses let students use note",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-29-4",
+    "kind": "forecast",
+    "label": "Rents within a mile of the newest transit lines rise faster ",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-22-5",
+    "kind": "forecast",
+    "label": "By mid 2027, a major model costs less than a dollar per mill",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-15-6",
+    "kind": "forecast",
+    "label": "By 2028, most new apps on campus are built by one or two peo",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-08-7",
+    "kind": "forecast",
+    "label": "By summer 2027, coffee chains test shift-swap features in th",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-29-8",
+    "kind": "forecast",
+    "label": "By 2027, entry-level data jobs ask for evaluation skills by ",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-22-9",
+    "kind": "forecast",
+    "label": "By spring 2027, two-sided student marketplaces grow faster t",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-15-10",
+    "kind": "forecast",
+    "label": "Rates fall by one point before the end of 2027, and first-ti",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "I-2026-11-22-1",
+    "kind": "idea",
+    "label": "Shift swap for every campus job",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "I-2026-11-15-2",
+    "kind": "idea",
+    "label": "Rent check for students",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "I-2026-11-08-3",
+    "kind": "idea",
+    "label": "Study group matcher",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "I-2026-11-01-4",
+    "kind": "idea",
+    "label": "Club treasurer kit",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "I-2026-11-29-5",
+    "kind": "idea",
+    "label": "Lecture notes cleaner",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "I-2026-11-22-6",
+    "kind": "idea",
+    "label": "Cafe inventory helper",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "I-2026-11-15-7",
+    "kind": "idea",
+    "label": "Internship tracker",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "I-2026-11-08-8",
+    "kind": "idea",
+    "label": "Climbing trip planner",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "L-2026-11-29-1",
+    "kind": "use",
+    "label": "Try a notebook AI on the STATS data before Tuesday office ho",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "L-2026-11-29-2",
+    "kind": "use",
+    "label": "Use the free monthly rent series instead of scraping listing",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "L-2026-11-29-3",
+    "kind": "use",
+    "label": "Turn on two-week reminders for every internship deadline in ",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "S-2026-11-28-1",
+    "kind": "signal",
+    "label": "Agents managing agents: people are starting to direct groups",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "S-2026-11-28-2",
+    "kind": "signal",
+    "label": "Student founders are shipping before they raise, and the one",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "S-2026-11-28-3",
+    "kind": "signal",
+    "label": "Rent growth is slowing in big cities and speeding up in coll",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "SEED-1",
+    "kind": "seed",
+    "label": "a campus marketplace for used climbing gear",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "SEED-2",
+    "kind": "seed",
+    "label": "an app that tells student workers when a shift is worth swap",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "D-2026-11-27-1",
+    "kind": "dropin",
+    "label": "A video on running three AI agents at once",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "D-2026-11-27-2",
+    "kind": "dropin",
+    "label": "An essay on being bored on purpose",
+    "status": "open",
+    "depth": 0
+   }
+  ],
+  "links": [
+   {
+    "a": "s:hacker-news",
+    "b": "SH-2026-11-22-1"
+   },
+   {
+    "a": "s:arxiv-cs-ai",
+    "b": "SH-2026-11-15-2"
+   },
+   {
+    "a": "p:housing-economist",
+    "b": "SH-2026-11-29-3"
+   },
+   {
+    "a": "p:markets-podcast",
+    "b": "SH-2026-11-22-4"
+   },
+   {
+    "a": "p:developer-youtube",
+    "b": "SH-2026-11-15-5"
+   },
+   {
+    "a": "s:campus-newsletter",
+    "b": "SH-2026-11-29-6"
+   },
+   {
+    "a": "s:fred-economic-data",
+    "b": "SH-2026-11-22-7"
+   },
+   {
+    "a": "s:an-ai-lab-blog",
+    "b": "SH-2026-11-15-8"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "P-2026-11-22-1"
+   },
+   {
+    "a": "p:housing-economist",
+    "b": "P-2026-11-15-2"
+   },
+   {
+    "a": "s:an-ai-lab-blog",
+    "b": "P-2026-11-08-3"
+   },
+   {
+    "a": "p:markets-podcast",
+    "b": "P-2026-11-29-4"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "P-2026-11-22-5"
+   },
+   {
+    "a": "p:housing-economist",
+    "b": "P-2026-11-15-6"
+   },
+   {
+    "a": "s:an-ai-lab-blog",
+    "b": "P-2026-11-08-7"
+   },
+   {
+    "a": "p:markets-podcast",
+    "b": "P-2026-11-29-8"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "P-2026-11-22-9"
+   },
+   {
+    "a": "p:housing-economist",
+    "b": "P-2026-11-15-10"
+   },
+   {
+    "a": "p:developer-youtube",
+    "b": "L-2026-11-29-1"
+   },
+   {
+    "a": "p:developer-youtube",
+    "b": "L-2026-11-29-2"
+   },
+   {
+    "a": "p:developer-youtube",
+    "b": "L-2026-11-29-3"
+   },
+   {
+    "a": "p:tech-podcast",
+    "b": "S-2026-11-28-1"
+   },
+   {
+    "a": "p:tech-podcast",
+    "b": "S-2026-11-28-2"
+   },
+   {
+    "a": "p:tech-podcast",
+    "b": "S-2026-11-28-3"
+   },
+   {
+    "a": "s:your-drop-in",
+    "b": "D-2026-11-27-1"
+   },
+   {
+    "a": "s:your-drop-in",
+    "b": "D-2026-11-27-2"
+   },
+   {
+    "a": "SH-2026-11-15-2",
+    "b": "P-2026-11-22-1"
+   },
+   {
+    "a": "SH-2026-11-29-3",
+    "b": "P-2026-11-15-2"
+   },
+   {
+    "a": "SH-2026-11-22-4",
+    "b": "P-2026-11-08-3"
+   },
+   {
+    "a": "SH-2026-11-15-5",
+    "b": "P-2026-11-29-4"
+   },
+   {
+    "a": "SH-2026-11-29-6",
+    "b": "P-2026-11-22-5"
+   },
+   {
+    "a": "SH-2026-11-22-7",
+    "b": "P-2026-11-15-6"
+   },
+   {
+    "a": "SH-2026-11-15-8",
+    "b": "P-2026-11-08-7"
+   },
+   {
+    "a": "SH-2026-11-22-1",
+    "b": "P-2026-11-29-8"
+   },
+   {
+    "a": "SH-2026-11-15-2",
+    "b": "P-2026-11-22-9"
+   },
+   {
+    "a": "SH-2026-11-29-3",
+    "b": "P-2026-11-15-10"
+   }
+  ]
+ },
+ "stats": {
+  "threads": 36,
+  "open": 36,
+  "kept": 0,
+  "dropped": 0,
+  "shifts": 8,
+  "seeds": 2,
+  "forecasts": 10,
+  "hits": 1,
+  "misses": 0,
+  "digs": 0,
+  "sources_ok": 10,
+  "sources_failed": 2,
+  "items_pulled": 71,
+  "hq_news_read": 120
+ },
+ "taps": {},
+ "next_run": "Sunday 6:30 PM",
+ "weekly": {
+  "current": {
+   "date": "2026-11-29",
+   "pulled_at": "2026-11-29T18:39:09",
+   "written_by": "one model call after the Sunday scan",
+   "reading_minutes": 4,
+   "edge": {
+    "title": "Grade your rent model before you build it",
+    "what": "Teams that build with AI now write the test first: a short list of what a right answer must get right, and a few examples graded by hand. Then they let the tool try a hundred versions and keep the ones that pass. It turns a vague project into one you can finish.",
+    "why_now": "Your STATS project and the rent price model are both stuck on the same question: which version is good enough. A test settles it in an afternoon.",
+    "try_this": "Write five rent listings you already know the fair price for. Any model you build must land within 10% on four of them. Start the model only after the five are written.",
+    "link": "https://en.wikipedia.org/wiki/Test-driven_development",
+    "source": "Hacker News"
+   },
+   "essay": {
+    "title": "When trying is free, knowing what is right is the job",
+    "hook": "A thousand attempts cost almost nothing now. The scarce thing is the person who can tell which five are right.",
+    "body": "## What changed\n\nA first draft of almost anything now costs cents. A chart, an essay outline, a pricing model, the first screen of an app: a tool will make ten versions while you get coffee. Teams that build with AI have noticed something odd about this. The making got cheap, but the work did not get much faster, because someone still has to decide which version is right.\n\nThe teams that move fastest write down what right looks like first. A short list of checks, and a handful of examples graded by a person. Then they let the tool try a hundred times and keep only the versions that pass.\n\n## Why the old way stops working\n\nWhen an attempt took a day, the attempt was the scarce thing. You thought hard before you started because starting was expensive. Now an attempt is nearly free, so people try far more of them. That sounds like pure gain, but a thousand attempts are worthless if nobody can say which five are good.\n\nSo the scarce thing moves. It moves from doing the work to knowing what good work looks like, written clearly enough that a person or a machine can check against it. Call it the **answer key**. When one input gets cheap, value moves to whatever it is paired with, and checking is the partner of doing.\n\n## What it means for a student\n\nClass projects are built the old way: you make one thing and hand it in. The habit worth building now is the reverse. Before you make anything, write the five checks it must pass. For a rent model, that means five listings whose fair price you already know. For an app, five things a real user must be able to do without help.\n\nThis is also what interviewers are starting to listen for. Anyone can say they used AI on a project. Fewer people can say how they knew the result was right.\n\n## The counter case\n\nModels are learning to check their own work in fields where answers are easy to verify, like code that either runs or does not. If that spreads to fuzzier work, the answer key gets cheaper too. Watch whether teams still pay people to grade answers a year from now. If they stop, the advice changes.\n\n## The question to sit with\n\nWhere in your own work can you tell a right answer from a confident wrong one faster than a model can? That is the part to get very good at.",
+    "actions": [
+     "Write five hand-graded examples for the STATS project before Tuesday.",
+     "Add a \"how I checked it\" line to the cafe app case study.",
+     "Ask Dana which mistakes she sees most in final projects; that list is a free test.",
+     "In the next coffee chat, ask how the team decides a result is right."
+    ],
+    "roots": [
+     "When attempts get nearly free, the scarce input becomes knowing which attempt is right.",
+     "When one thing gets cheap, value moves to its partner, and checking is the partner of doing.",
+     "A small set of hand-checked answers steers everything built on top of it."
+    ],
+    "second_order": [
+     "People who can write a clear test get pulled into projects earlier.",
+     "Class projects shift from making a thing to showing it works.",
+     "Small tools win when their makers can prove they are right."
+    ],
+    "counter_case": "Models may learn to check their own work in most fields, as they already do where answers check automatically. Watch whether teams keep paying people to grade answers a year from now.",
+    "for_him": "You already check things for a living at the cafe: which swap is fair, which order is wrong. That habit is the skill this essay is about.",
+    "question": "In what part of my work can I tell a right answer from a confident wrong one faster than a model can?",
+    "sources": [
+     {
+      "link": "https://en.wikipedia.org/wiki/Test-driven_development",
+      "source": "Hacker News",
+      "what": "Write the test first, then the code"
+     },
+     {
+      "link": "https://en.wikipedia.org/wiki/Evaluation",
+      "source": "arXiv cs.AI",
+      "what": "Why evaluation is the hard part"
+     },
+     {
+      "link": "https://en.wikipedia.org/wiki/Comparative_advantage",
+      "source": "Markets podcast",
+      "what": "When one input gets cheap, value moves to its partner"
+     }
+    ]
+   },
+   "unverified_links": []
+  },
+  "history": [
+   {
+    "date": "2026-11-22",
+    "title": "Small teams, big reach: why one-person apps spread on campus",
+    "edge": "Ask your first ten users in person, not by survey"
+   },
+   {
+    "date": "2026-11-15",
+    "title": "Rents follow trains, two years late",
+    "edge": "Pull the monthly rent series for one city"
+   },
+   {
+    "date": "2026-11-08",
+    "title": "The internship is the questions",
+    "edge": "Ask who reads it before you start"
+   },
+   {
+    "date": "2026-11-01",
+    "title": "Cheap models, expensive attention",
+    "edge": "Give one parked idea a two-hour test"
+   }
+  ]
+ }
+}

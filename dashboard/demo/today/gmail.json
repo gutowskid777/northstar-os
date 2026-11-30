@@ -1,34 +1,51 @@
 {
  "source": "gmail",
- "updated": "2026-11-18T08:02:00",
+ "updated": "2026-11-29T08:02:00",
  "needs_you": [
   {
    "id": "gm-1",
    "who": "Prof. Quist",
-   "line": "Wants your Essay 2 topic by Friday",
-   "url": null,
-   "at": "2026-11-18T07:40:00"
+   "line": "Wants your Essay 4 topic by noon today",
+   "short": "Send Essay 4 topic to Prof. Quist",
+   "fact": "She asked for one paragraph",
+   "due": "2026-11-29",
+   "verb": "reply",
+   "url": "https://mail.google.com/mail/u/0/#inbox",
+   "at": "2026-11-28T17:40:00"
   },
   {
    "id": "gm-2",
-   "who": "Jordan (lab partner)",
-   "line": "Asked for the Lab 6 data sheet back",
-   "url": null,
-   "at": "2026-11-17T21:15:00"
+   "who": "Maya Okafor",
+   "line": "Can you do Monday 3pm for the Northwind Labs coffee chat?",
+   "short": "Confirm Monday 3pm with Maya",
+   "fact": "Recruiter at Northwind Labs",
+   "due": "2026-11-30",
+   "verb": "reply",
+   "url": "https://mail.google.com/mail/u/0/#inbox",
+   "at": "2026-11-28T11:15:00"
   },
   {
    "id": "gm-3",
    "who": "Housing office",
-   "line": "Spring housing form closes Monday",
-   "url": null,
-   "at": "2026-11-17T10:02:00"
+   "line": "Spring housing form closes Wednesday",
+   "short": "Fill the spring housing form",
+   "fact": "Closes Wednesday 5pm",
+   "due": "2026-12-02",
+   "verb": "open",
+   "url": "https://example.com/housing",
+   "at": "2026-11-27T09:00:00"
   },
   {
    "id": "gm-4",
-   "who": "Cafe manager",
-   "line": "Can you swap your Thursday shift?",
-   "url": null,
-   "at": "2026-11-16T16:30:00"
+   "who": "Jordan Pike",
+   "line": "Asked for the Lab 6 data sheet back so you can both submit",
+   "short": "Send Jordan the Lab 6 sheet",
+   "fact": "Lab 6 is late until it is in",
+   "due": "",
+   "verb": "reply",
+   "url": "https://mail.google.com/mail/u/0/#inbox",
+   "at": "2026-11-28T21:15:00"
   }
- ]
+ ],
+ "school_news": []
 }

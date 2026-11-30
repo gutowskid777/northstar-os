@@ -1,13 +1,17 @@
 {
  "source": "slack",
- "updated": "2026-11-18T08:04:00",
+ "updated": "2026-11-28T20:04:00",
  "needs_you": [
   {
    "id": "sl-1",
    "who": "Climbing club",
    "line": "Your vote on the trip date is the last one missing",
-   "url": null,
-   "at": "2026-11-18T06:55:00"
+   "short": "Vote on the climbing trip date",
+   "fact": "Everyone else voted",
+   "due": "",
+   "verb": "done",
+   "url": "",
+   "at": "2026-11-28T18:55:00"
   }
  ]
 }

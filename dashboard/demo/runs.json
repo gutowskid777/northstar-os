@@ -10,461 +10,1575 @@
    "cadence": "daily",
    "runs": [
     {
-     "at": "2026-09-14T08:00:00",
+     "at": "2026-09-07T08:08:00",
      "status": "ok",
-     "note": "1 new due dates, 3 new files"
+     "note": "0 new due dates, 0 new files"
     },
     {
-     "at": "2026-09-16T08:08:00",
-     "status": "ok",
-     "note": "2 new due dates, 0 new files"
-    },
-    {
-     "at": "2026-09-17T08:06:00",
-     "status": "ok",
-     "note": "0 new due dates, 3 new files"
-    },
-    {
-     "at": "2026-09-21T08:09:00",
+     "at": "2026-09-08T08:02:00",
      "status": "ok",
      "note": "0 new due dates, 1 new files"
     },
     {
-     "at": "2026-09-22T08:00:00",
+     "at": "2026-09-09T08:06:00",
      "status": "ok",
-     "note": "4 new due dates, 3 new files"
+     "note": "1 new due dates, 0 new files"
     },
     {
-     "at": "2026-09-23T08:04:00",
+     "at": "2026-09-10T08:07:00",
      "status": "ok",
      "note": "0 new due dates, 1 new files"
     },
     {
-     "at": "2026-09-24T08:09:00",
-     "status": "ok",
-     "note": "4 new due dates, 0 new files"
-    },
-    {
-     "at": "2026-09-25T08:09:00",
-     "status": "ok",
-     "note": "1 new due dates, 0 new files"
-    },
-    {
-     "at": "2026-09-29T08:09:00",
-     "status": "ok",
-     "note": "4 new due dates, 0 new files"
-    },
-    {
-     "at": "2026-09-30T08:05:00",
+     "at": "2026-09-11T08:02:00",
      "status": "ok",
      "note": "4 new due dates, 3 new files"
     },
     {
-     "at": "2026-10-01T08:04:00",
+     "at": "2026-09-12T08:05:00",
      "status": "ok",
-     "note": "3 new due dates, 2 new files"
+     "note": "1 new due dates, 2 new files"
     },
     {
-     "at": "2026-10-02T08:01:00",
-     "status": "ok",
-     "note": "1 new due dates, 1 new files"
-    },
-    {
-     "at": "2026-10-05T08:09:00",
-     "status": "ok",
-     "note": "3 new due dates, 2 new files"
-    },
-    {
-     "at": "2026-10-06T08:02:00",
-     "status": "ok",
-     "note": "0 new due dates, 3 new files"
-    },
-    {
-     "at": "2026-10-07T08:06:00",
-     "status": "ok",
-     "note": "1 new due dates, 3 new files"
-    },
-    {
-     "at": "2026-10-09T08:05:00",
-     "status": "ok",
-     "note": "4 new due dates, 2 new files"
-    },
-    {
-     "at": "2026-10-10T08:01:00",
-     "status": "ok",
-     "note": "4 new due dates, 3 new files"
-    },
-    {
-     "at": "2026-10-11T08:00:00",
-     "status": "ok",
-     "note": "3 new due dates, 0 new files"
-    },
-    {
-     "at": "2026-10-12T08:04:00",
-     "status": "ok",
-     "note": "2 new due dates, 3 new files"
-    },
-    {
-     "at": "2026-10-13T08:07:00",
-     "status": "ok",
-     "note": "2 new due dates, 0 new files"
-    },
-    {
-     "at": "2026-10-14T08:07:00",
-     "status": "ok",
-     "note": "4 new due dates, 0 new files"
-    },
-    {
-     "at": "2026-10-16T08:06:00",
-     "status": "ok",
-     "note": "1 new due dates, 1 new files"
-    },
-    {
-     "at": "2026-10-19T08:02:00",
-     "status": "ok",
-     "note": "4 new due dates, 2 new files"
-    },
-    {
-     "at": "2026-10-20T08:06:00",
-     "status": "ok",
-     "note": "4 new due dates, 2 new files"
-    },
-    {
-     "at": "2026-10-21T08:02:00",
-     "status": "ok",
-     "note": "3 new due dates, 1 new files"
-    },
-    {
-     "at": "2026-10-23T08:07:00",
-     "status": "ok",
-     "note": "1 new due dates, 0 new files"
-    },
-    {
-     "at": "2026-10-24T08:02:00",
-     "status": "ok",
-     "note": "2 new due dates, 0 new files"
-    },
-    {
-     "at": "2026-10-26T08:02:00",
-     "status": "ok",
-     "note": "4 new due dates, 2 new files"
-    },
-    {
-     "at": "2026-10-27T08:07:00",
-     "status": "ok",
-     "note": "4 new due dates, 0 new files"
-    },
-    {
-     "at": "2026-10-28T08:06:00",
-     "status": "partial",
-     "note": "2 of 3 classes read; the writing class page timed out"
-    },
-    {
-     "at": "2026-10-29T08:06:00",
-     "status": "ok",
-     "note": "0 new due dates, 3 new files"
-    },
-    {
-     "at": "2026-11-02T08:01:00",
-     "status": "ok",
-     "note": "2 new due dates, 0 new files"
-    },
-    {
-     "at": "2026-11-04T08:09:00",
-     "status": "ok",
-     "note": "0 new due dates, 2 new files"
-    },
-    {
-     "at": "2026-11-06T08:02:00",
-     "status": "ok",
-     "note": "4 new due dates, 3 new files"
-    },
-    {
-     "at": "2026-11-07T08:07:00",
-     "status": "ok",
-     "note": "4 new due dates, 2 new files"
-    },
-    {
-     "at": "2026-11-09T08:07:00",
-     "status": "ok",
-     "note": "3 new due dates, 3 new files"
-    },
-    {
-     "at": "2026-11-10T08:05:00",
-     "status": "ok",
-     "note": "1 new due dates, 0 new files"
-    },
-    {
-     "at": "2026-11-11T08:08:00",
-     "status": "ok",
-     "note": "3 new due dates, 1 new files"
-    },
-    {
-     "at": "2026-11-13T08:02:00",
-     "status": "ok",
-     "note": "4 new due dates, 2 new files"
-    },
-    {
-     "at": "2026-11-14T08:01:00",
-     "status": "ok",
-     "note": "4 new due dates, 2 new files"
-    },
-    {
-     "at": "2026-11-15T08:05:00",
+     "at": "2026-09-13T08:02:00",
      "status": "ok",
      "note": "2 new due dates, 1 new files"
     },
     {
-     "at": "2026-11-16T08:03:00",
+     "at": "2026-09-14T08:06:00",
+     "status": "ok",
+     "note": "2 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-09-15T08:05:00",
+     "status": "ok",
+     "note": "4 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-09-16T08:06:00",
+     "status": "ok",
+     "note": "2 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-09-17T08:07:00",
+     "status": "ok",
+     "note": "1 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-09-18T08:04:00",
+     "status": "ok",
+     "note": "2 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-09-19T08:06:00",
+     "status": "ok",
+     "note": "0 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-09-20T08:05:00",
+     "status": "ok",
+     "note": "1 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-09-22T08:04:00",
      "status": "ok",
      "note": "4 new due dates, 2 new files"
     },
     {
-     "at": "2026-11-17T08:06:00",
-     "status": "failed",
-     "note": "no sign-in. Open the school site in Chrome and sign in"
+     "at": "2026-09-23T08:02:00",
+     "status": "ok",
+     "note": "4 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-09-24T08:02:00",
+     "status": "ok",
+     "note": "3 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-09-25T08:04:00",
+     "status": "ok",
+     "note": "4 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-09-26T08:05:00",
+     "status": "ok",
+     "note": "2 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-09-27T08:03:00",
+     "status": "ok",
+     "note": "3 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-09-28T08:05:00",
+     "status": "ok",
+     "note": "1 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-09-29T08:05:00",
+     "status": "ok",
+     "note": "1 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-09-30T08:07:00",
+     "status": "ok",
+     "note": "3 new due dates, 2 new files"
+    },
+    {
+     "at": "2026-10-01T08:03:00",
+     "status": "ok",
+     "note": "3 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-10-02T08:05:00",
+     "status": "ok",
+     "note": "1 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-10-03T08:03:00",
+     "status": "ok",
+     "note": "2 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-10-04T08:03:00",
+     "status": "ok",
+     "note": "4 new due dates, 2 new files"
+    },
+    {
+     "at": "2026-10-05T08:05:00",
+     "status": "ok",
+     "note": "4 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-10-06T08:05:00",
+     "status": "ok",
+     "note": "4 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-10-07T08:03:00",
+     "status": "ok",
+     "note": "3 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-10-08T08:04:00",
+     "status": "ok",
+     "note": "1 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-10-09T08:06:00",
+     "status": "ok",
+     "note": "4 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-10-10T08:08:00",
+     "status": "ok",
+     "note": "0 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-10-11T08:06:00",
+     "status": "ok",
+     "note": "2 new due dates, 2 new files"
+    },
+    {
+     "at": "2026-10-12T08:05:00",
+     "status": "ok",
+     "note": "3 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-10-13T08:07:00",
+     "status": "ok",
+     "note": "0 new due dates, 2 new files"
+    },
+    {
+     "at": "2026-10-14T08:03:00",
+     "status": "ok",
+     "note": "1 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-10-15T08:08:00",
+     "status": "ok",
+     "note": "1 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-10-16T08:03:00",
+     "status": "partial",
+     "note": "one class page did not load"
+    },
+    {
+     "at": "2026-10-17T08:07:00",
+     "status": "ok",
+     "note": "4 new due dates, 2 new files"
+    },
+    {
+     "at": "2026-10-18T08:08:00",
+     "status": "ok",
+     "note": "1 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-10-19T08:04:00",
+     "status": "ok",
+     "note": "1 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-10-20T08:03:00",
+     "status": "skipped",
+     "note": "nothing new since the last run"
+    },
+    {
+     "at": "2026-10-21T08:04:00",
+     "status": "ok",
+     "note": "3 new due dates, 2 new files"
+    },
+    {
+     "at": "2026-10-22T08:04:00",
+     "status": "ok",
+     "note": "3 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-10-23T08:05:00",
+     "status": "ok",
+     "note": "4 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-10-24T08:05:00",
+     "status": "ok",
+     "note": "0 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-10-25T08:05:00",
+     "status": "ok",
+     "note": "3 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-10-26T08:05:00",
+     "status": "ok",
+     "note": "3 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-10-27T08:03:00",
+     "status": "ok",
+     "note": "1 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-10-29T08:07:00",
+     "status": "ok",
+     "note": "1 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-10-30T08:02:00",
+     "status": "ok",
+     "note": "4 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-11-01T08:05:00",
+     "status": "ok",
+     "note": "4 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-11-02T08:04:00",
+     "status": "ok",
+     "note": "1 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-11-03T08:04:00",
+     "status": "ok",
+     "note": "4 new due dates, 2 new files"
+    },
+    {
+     "at": "2026-11-04T08:05:00",
+     "status": "ok",
+     "note": "0 new due dates, 2 new files"
+    },
+    {
+     "at": "2026-11-05T08:08:00",
+     "status": "ok",
+     "note": "4 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-11-06T08:06:00",
+     "status": "ok",
+     "note": "4 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-11-07T08:08:00",
+     "status": "ok",
+     "note": "1 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-11-08T08:06:00",
+     "status": "ok",
+     "note": "3 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-11-09T08:08:00",
+     "status": "ok",
+     "note": "4 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-11-10T08:03:00",
+     "status": "ok",
+     "note": "0 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-11-11T08:06:00",
+     "status": "ok",
+     "note": "4 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-11-13T08:07:00",
+     "status": "ok",
+     "note": "2 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-11-14T08:07:00",
+     "status": "ok",
+     "note": "3 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-11-15T08:08:00",
+     "status": "ok",
+     "note": "2 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-11-16T08:04:00",
+     "status": "ok",
+     "note": "3 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-11-17T08:07:00",
+     "status": "ok",
+     "note": "0 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-11-18T08:03:00",
+     "status": "ok",
+     "note": "1 new due dates, 2 new files"
+    },
+    {
+     "at": "2026-11-19T08:07:00",
+     "status": "ok",
+     "note": "3 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-11-20T08:07:00",
+     "status": "ok",
+     "note": "3 new due dates, 1 new files"
+    },
+    {
+     "at": "2026-11-21T08:04:00",
+     "status": "ok",
+     "note": "3 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-11-22T08:02:00",
+     "status": "ok",
+     "note": "0 new due dates, 2 new files"
+    },
+    {
+     "at": "2026-11-23T08:04:00",
+     "status": "ok",
+     "note": "0 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-11-24T08:08:00",
+     "status": "ok",
+     "note": "0 new due dates, 0 new files"
+    },
+    {
+     "at": "2026-11-25T08:04:00",
+     "status": "ok",
+     "note": "0 new due dates, 2 new files"
+    },
+    {
+     "at": "2026-11-27T08:08:00",
+     "status": "ok",
+     "note": "1 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-11-28T08:03:00",
+     "status": "ok",
+     "note": "2 new due dates, 3 new files"
+    },
+    {
+     "at": "2026-11-29T08:02:00",
+     "status": "ok",
+     "note": "3 new due dates, 2 new files"
     }
    ]
   },
   "inbox-scan": {
    "label": "Inbox scan",
    "pack": "connect",
-   "cadence": "on-open",
+   "cadence": "daily",
    "runs": [
     {
-     "at": "2026-09-14T07:43:00",
+     "at": "2026-09-07T08:01:00",
      "status": "ok",
-     "note": "1 thread need you"
+     "note": "1 need you, 3 school notes"
     },
     {
-     "at": "2026-09-15T07:11:00",
+     "at": "2026-09-08T08:01:00",
      "status": "ok",
-     "note": "5 threads need you"
+     "note": "0 need you, 2 school notes"
     },
     {
-     "at": "2026-09-16T08:22:00",
+     "at": "2026-09-09T08:04:00",
      "status": "ok",
-     "note": "3 threads need you"
+     "note": "2 need you, 0 school notes"
     },
     {
-     "at": "2026-09-17T08:56:00",
+     "at": "2026-09-11T08:01:00",
      "status": "ok",
-     "note": "2 threads need you"
+     "note": "2 need you, 1 school notes"
     },
     {
-     "at": "2026-09-18T07:24:00",
+     "at": "2026-09-12T08:03:00",
      "status": "ok",
-     "note": "2 threads need you"
+     "note": "0 need you, 1 school notes"
     },
     {
-     "at": "2026-09-20T07:40:00",
+     "at": "2026-09-14T08:03:00",
      "status": "ok",
-     "note": "2 threads need you"
+     "note": "2 need you, 1 school notes"
     },
     {
-     "at": "2026-09-21T07:40:00",
+     "at": "2026-09-15T08:07:00",
      "status": "ok",
-     "note": "4 threads need you"
+     "note": "2 need you, 2 school notes"
     },
     {
-     "at": "2026-09-22T09:15:00",
+     "at": "2026-09-17T08:05:00",
      "status": "ok",
-     "note": "2 threads need you"
+     "note": "4 need you, 1 school notes"
     },
     {
-     "at": "2026-09-23T08:55:00",
+     "at": "2026-09-18T08:06:00",
      "status": "ok",
-     "note": "0 threads need you"
+     "note": "0 need you, 3 school notes"
     },
     {
-     "at": "2026-09-24T07:37:00",
+     "at": "2026-09-19T08:06:00",
      "status": "ok",
-     "note": "3 threads need you"
+     "note": "3 need you, 2 school notes"
     },
     {
-     "at": "2026-09-25T07:56:00",
+     "at": "2026-09-20T08:04:00",
      "status": "ok",
-     "note": "2 threads need you"
+     "note": "1 need you, 1 school notes"
     },
     {
-     "at": "2026-09-26T09:15:00",
-     "status": "ok",
-     "note": "3 threads need you"
+     "at": "2026-09-21T08:06:00",
+     "status": "partial",
+     "note": "one class page did not load"
     },
     {
-     "at": "2026-09-27T07:11:00",
+     "at": "2026-09-22T08:01:00",
      "status": "ok",
-     "note": "1 thread need you"
+     "note": "1 need you, 0 school notes"
     },
     {
-     "at": "2026-09-29T07:49:00",
+     "at": "2026-09-23T08:05:00",
      "status": "ok",
-     "note": "5 threads need you"
+     "note": "4 need you, 2 school notes"
     },
     {
-     "at": "2026-09-30T09:32:00",
+     "at": "2026-09-24T08:02:00",
      "status": "ok",
-     "note": "3 threads need you"
+     "note": "3 need you, 1 school notes"
     },
     {
-     "at": "2026-10-02T07:56:00",
+     "at": "2026-09-25T08:05:00",
      "status": "ok",
-     "note": "0 threads need you"
+     "note": "2 need you, 2 school notes"
     },
     {
-     "at": "2026-10-03T09:18:00",
+     "at": "2026-09-26T08:03:00",
      "status": "ok",
-     "note": "4 threads need you"
+     "note": "2 need you, 1 school notes"
     },
     {
-     "at": "2026-10-04T07:11:00",
+     "at": "2026-09-27T08:03:00",
      "status": "ok",
-     "note": "1 thread need you"
+     "note": "0 need you, 3 school notes"
     },
     {
-     "at": "2026-10-08T09:36:00",
+     "at": "2026-09-28T08:01:00",
      "status": "ok",
-     "note": "2 threads need you"
+     "note": "4 need you, 0 school notes"
     },
     {
-     "at": "2026-10-09T09:32:00",
+     "at": "2026-09-29T08:04:00",
      "status": "ok",
-     "note": "0 threads need you"
+     "note": "3 need you, 0 school notes"
     },
     {
-     "at": "2026-10-10T09:43:00",
+     "at": "2026-10-01T08:06:00",
      "status": "ok",
-     "note": "5 threads need you"
+     "note": "4 need you, 1 school notes"
     },
     {
-     "at": "2026-10-11T07:44:00",
+     "at": "2026-10-02T08:07:00",
      "status": "ok",
-     "note": "4 threads need you"
+     "note": "4 need you, 3 school notes"
     },
     {
-     "at": "2026-10-13T07:48:00",
-     "status": "ok",
-     "note": "3 threads need you"
+     "at": "2026-10-03T08:01:00",
+     "status": "partial",
+     "note": "one class page did not load"
     },
     {
-     "at": "2026-10-15T07:40:00",
+     "at": "2026-10-04T08:06:00",
      "status": "ok",
-     "note": "1 thread need you"
+     "note": "4 need you, 3 school notes"
     },
     {
-     "at": "2026-10-16T09:13:00",
+     "at": "2026-10-05T08:07:00",
      "status": "ok",
-     "note": "0 threads need you"
+     "note": "4 need you, 0 school notes"
     },
     {
-     "at": "2026-10-18T08:59:00",
+     "at": "2026-10-06T08:01:00",
      "status": "ok",
-     "note": "4 threads need you"
+     "note": "1 need you, 0 school notes"
     },
     {
-     "at": "2026-10-20T07:27:00",
+     "at": "2026-10-08T08:05:00",
      "status": "ok",
-     "note": "1 thread need you"
+     "note": "3 need you, 3 school notes"
     },
     {
-     "at": "2026-10-23T07:38:00",
+     "at": "2026-10-11T08:04:00",
      "status": "ok",
-     "note": "0 threads need you"
+     "note": "2 need you, 0 school notes"
     },
     {
-     "at": "2026-10-25T09:22:00",
+     "at": "2026-10-12T08:06:00",
      "status": "ok",
-     "note": "4 threads need you"
+     "note": "4 need you, 0 school notes"
     },
     {
-     "at": "2026-10-26T09:44:00",
+     "at": "2026-10-13T08:07:00",
      "status": "ok",
-     "note": "3 threads need you"
+     "note": "3 need you, 2 school notes"
     },
     {
-     "at": "2026-10-27T07:54:00",
+     "at": "2026-10-14T08:06:00",
      "status": "ok",
-     "note": "4 threads need you"
+     "note": "1 need you, 1 school notes"
     },
     {
-     "at": "2026-10-28T09:22:00",
+     "at": "2026-10-15T08:04:00",
      "status": "ok",
-     "note": "2 threads need you"
+     "note": "3 need you, 0 school notes"
     },
     {
-     "at": "2026-10-29T08:17:00",
+     "at": "2026-10-16T08:01:00",
      "status": "ok",
-     "note": "1 thread need you"
+     "note": "0 need you, 1 school notes"
     },
     {
-     "at": "2026-10-30T07:52:00",
+     "at": "2026-10-17T08:01:00",
      "status": "ok",
-     "note": "2 threads need you"
+     "note": "2 need you, 1 school notes"
     },
     {
-     "at": "2026-11-02T07:55:00",
+     "at": "2026-10-18T08:06:00",
      "status": "ok",
-     "note": "0 threads need you"
+     "note": "0 need you, 1 school notes"
     },
     {
-     "at": "2026-11-03T07:26:00",
+     "at": "2026-10-19T08:04:00",
      "status": "ok",
-     "note": "2 threads need you"
+     "note": "2 need you, 3 school notes"
     },
     {
-     "at": "2026-11-04T07:57:00",
+     "at": "2026-10-20T08:03:00",
      "status": "ok",
-     "note": "3 threads need you"
+     "note": "4 need you, 1 school notes"
     },
     {
-     "at": "2026-11-05T08:20:00",
+     "at": "2026-10-21T08:04:00",
      "status": "ok",
-     "note": "3 threads need you"
+     "note": "0 need you, 2 school notes"
     },
     {
-     "at": "2026-11-06T07:55:00",
+     "at": "2026-10-22T08:04:00",
      "status": "ok",
-     "note": "1 thread need you"
+     "note": "3 need you, 2 school notes"
     },
     {
-     "at": "2026-11-07T08:31:00",
+     "at": "2026-10-23T08:05:00",
      "status": "ok",
-     "note": "4 threads need you"
+     "note": "1 need you, 0 school notes"
     },
     {
-     "at": "2026-11-08T08:15:00",
+     "at": "2026-10-24T08:02:00",
      "status": "ok",
-     "note": "2 threads need you"
+     "note": "2 need you, 2 school notes"
     },
     {
-     "at": "2026-11-09T08:45:00",
+     "at": "2026-10-25T08:06:00",
      "status": "ok",
-     "note": "0 threads need you"
+     "note": "2 need you, 0 school notes"
     },
     {
-     "at": "2026-11-10T07:34:00",
+     "at": "2026-10-26T08:01:00",
      "status": "ok",
-     "note": "5 threads need you"
+     "note": "3 need you, 3 school notes"
     },
     {
-     "at": "2026-11-12T07:17:00",
+     "at": "2026-10-27T08:03:00",
      "status": "ok",
-     "note": "4 threads need you"
+     "note": "3 need you, 3 school notes"
     },
     {
-     "at": "2026-11-13T07:15:00",
+     "at": "2026-10-28T08:01:00",
      "status": "ok",
-     "note": "1 thread need you"
+     "note": "3 need you, 2 school notes"
     },
     {
-     "at": "2026-11-16T07:37:00",
+     "at": "2026-10-29T08:01:00",
      "status": "ok",
-     "note": "2 threads need you"
+     "note": "2 need you, 3 school notes"
     },
     {
-     "at": "2026-11-18T08:02:00",
+     "at": "2026-10-30T08:03:00",
      "status": "ok",
-     "note": "4 threads need you"
+     "note": "0 need you, 2 school notes"
+    },
+    {
+     "at": "2026-10-31T08:03:00",
+     "status": "ok",
+     "note": "4 need you, 0 school notes"
+    },
+    {
+     "at": "2026-11-01T08:01:00",
+     "status": "ok",
+     "note": "0 need you, 2 school notes"
+    },
+    {
+     "at": "2026-11-03T08:03:00",
+     "status": "ok",
+     "note": "1 need you, 1 school notes"
+    },
+    {
+     "at": "2026-11-04T08:01:00",
+     "status": "ok",
+     "note": "2 need you, 3 school notes"
+    },
+    {
+     "at": "2026-11-05T08:06:00",
+     "status": "ok",
+     "note": "4 need you, 1 school notes"
+    },
+    {
+     "at": "2026-11-06T08:05:00",
+     "status": "ok",
+     "note": "3 need you, 3 school notes"
+    },
+    {
+     "at": "2026-11-07T08:01:00",
+     "status": "ok",
+     "note": "2 need you, 3 school notes"
+    },
+    {
+     "at": "2026-11-08T08:04:00",
+     "status": "ok",
+     "note": "1 need you, 3 school notes"
+    },
+    {
+     "at": "2026-11-09T08:06:00",
+     "status": "ok",
+     "note": "2 need you, 3 school notes"
+    },
+    {
+     "at": "2026-11-10T08:02:00",
+     "status": "ok",
+     "note": "3 need you, 0 school notes"
+    },
+    {
+     "at": "2026-11-11T08:05:00",
+     "status": "ok",
+     "note": "4 need you, 3 school notes"
+    },
+    {
+     "at": "2026-11-12T08:02:00",
+     "status": "ok",
+     "note": "3 need you, 3 school notes"
+    },
+    {
+     "at": "2026-11-13T08:05:00",
+     "status": "ok",
+     "note": "1 need you, 2 school notes"
+    },
+    {
+     "at": "2026-11-14T08:01:00",
+     "status": "ok",
+     "note": "2 need you, 1 school notes"
+    },
+    {
+     "at": "2026-11-15T08:04:00",
+     "status": "ok",
+     "note": "3 need you, 1 school notes"
+    },
+    {
+     "at": "2026-11-16T08:05:00",
+     "status": "ok",
+     "note": "3 need you, 2 school notes"
+    },
+    {
+     "at": "2026-11-17T08:01:00",
+     "status": "ok",
+     "note": "4 need you, 1 school notes"
+    },
+    {
+     "at": "2026-11-18T08:04:00",
+     "status": "ok",
+     "note": "3 need you, 3 school notes"
+    },
+    {
+     "at": "2026-11-19T08:01:00",
+     "status": "ok",
+     "note": "0 need you, 1 school notes"
+    },
+    {
+     "at": "2026-11-20T08:01:00",
+     "status": "ok",
+     "note": "3 need you, 3 school notes"
+    },
+    {
+     "at": "2026-11-21T08:04:00",
+     "status": "ok",
+     "note": "4 need you, 3 school notes"
+    },
+    {
+     "at": "2026-11-22T08:05:00",
+     "status": "ok",
+     "note": "1 need you, 1 school notes"
+    },
+    {
+     "at": "2026-11-23T08:05:00",
+     "status": "ok",
+     "note": "3 need you, 0 school notes"
+    },
+    {
+     "at": "2026-11-24T08:05:00",
+     "status": "ok",
+     "note": "1 need you, 1 school notes"
+    },
+    {
+     "at": "2026-11-25T08:06:00",
+     "status": "ok",
+     "note": "2 need you, 1 school notes"
+    },
+    {
+     "at": "2026-11-26T08:01:00",
+     "status": "ok",
+     "note": "0 need you, 0 school notes"
+    },
+    {
+     "at": "2026-11-27T08:03:00",
+     "status": "ok",
+     "note": "1 need you, 3 school notes"
+    },
+    {
+     "at": "2026-11-28T08:04:00",
+     "status": "ok",
+     "note": "0 need you, 2 school notes"
+    },
+    {
+     "at": "2026-11-29T08:05:00",
+     "status": "ok",
+     "note": "1 need you, 3 school notes"
+    }
+   ]
+  },
+  "calendar": {
+   "label": "The week",
+   "pack": "connect",
+   "cadence": "daily",
+   "runs": [
+    {
+     "at": "2026-09-07T08:03:00",
+     "status": "ok",
+     "note": "3 events, 2 clashes"
+    },
+    {
+     "at": "2026-09-09T08:05:00",
+     "status": "ok",
+     "note": "3 events, 0 clashes"
+    },
+    {
+     "at": "2026-09-10T08:06:00",
+     "status": "ok",
+     "note": "2 events, 1 clashes"
+    },
+    {
+     "at": "2026-09-12T08:03:00",
+     "status": "ok",
+     "note": "3 events, 1 clashes"
+    },
+    {
+     "at": "2026-09-13T08:04:00",
+     "status": "ok",
+     "note": "4 events, 0 clashes"
+    },
+    {
+     "at": "2026-09-14T08:06:00",
+     "status": "ok",
+     "note": "1 events, 1 clashes"
+    },
+    {
+     "at": "2026-09-15T08:07:00",
+     "status": "ok",
+     "note": "2 events, 0 clashes"
+    },
+    {
+     "at": "2026-09-16T08:06:00",
+     "status": "ok",
+     "note": "1 events, 3 clashes"
+    },
+    {
+     "at": "2026-09-17T08:06:00",
+     "status": "ok",
+     "note": "4 events, 1 clashes"
+    },
+    {
+     "at": "2026-09-20T08:06:00",
+     "status": "ok",
+     "note": "0 events, 1 clashes"
+    },
+    {
+     "at": "2026-09-21T08:03:00",
+     "status": "ok",
+     "note": "2 events, 0 clashes"
+    },
+    {
+     "at": "2026-09-22T08:03:00",
+     "status": "ok",
+     "note": "1 events, 3 clashes"
+    },
+    {
+     "at": "2026-09-23T08:06:00",
+     "status": "ok",
+     "note": "2 events, 2 clashes"
+    },
+    {
+     "at": "2026-09-24T08:05:00",
+     "status": "ok",
+     "note": "2 events, 0 clashes"
+    },
+    {
+     "at": "2026-09-25T08:06:00",
+     "status": "ok",
+     "note": "4 events, 1 clashes"
+    },
+    {
+     "at": "2026-09-26T08:03:00",
+     "status": "ok",
+     "note": "3 events, 0 clashes"
+    },
+    {
+     "at": "2026-09-27T08:04:00",
+     "status": "ok",
+     "note": "4 events, 3 clashes"
+    },
+    {
+     "at": "2026-09-28T08:08:00",
+     "status": "ok",
+     "note": "3 events, 0 clashes"
+    },
+    {
+     "at": "2026-09-29T08:06:00",
+     "status": "ok",
+     "note": "3 events, 0 clashes"
+    },
+    {
+     "at": "2026-10-01T08:08:00",
+     "status": "ok",
+     "note": "2 events, 1 clashes"
+    },
+    {
+     "at": "2026-10-02T08:05:00",
+     "status": "ok",
+     "note": "2 events, 2 clashes"
+    },
+    {
+     "at": "2026-10-03T08:05:00",
+     "status": "ok",
+     "note": "2 events, 2 clashes"
+    },
+    {
+     "at": "2026-10-04T08:03:00",
+     "status": "ok",
+     "note": "4 events, 0 clashes"
+    },
+    {
+     "at": "2026-10-05T08:09:00",
+     "status": "ok",
+     "note": "3 events, 3 clashes"
+    },
+    {
+     "at": "2026-10-06T08:06:00",
+     "status": "ok",
+     "note": "3 events, 1 clashes"
+    },
+    {
+     "at": "2026-10-07T08:07:00",
+     "status": "ok",
+     "note": "2 events, 1 clashes"
+    },
+    {
+     "at": "2026-10-08T08:09:00",
+     "status": "ok",
+     "note": "3 events, 2 clashes"
+    },
+    {
+     "at": "2026-10-09T08:09:00",
+     "status": "ok",
+     "note": "1 events, 3 clashes"
+    },
+    {
+     "at": "2026-10-10T08:07:00",
+     "status": "ok",
+     "note": "0 events, 3 clashes"
+    },
+    {
+     "at": "2026-10-11T08:03:00",
+     "status": "ok",
+     "note": "3 events, 0 clashes"
+    },
+    {
+     "at": "2026-10-12T08:06:00",
+     "status": "ok",
+     "note": "0 events, 3 clashes"
+    },
+    {
+     "at": "2026-10-13T08:04:00",
+     "status": "ok",
+     "note": "1 events, 1 clashes"
+    },
+    {
+     "at": "2026-10-14T08:09:00",
+     "status": "ok",
+     "note": "1 events, 0 clashes"
+    },
+    {
+     "at": "2026-10-15T08:05:00",
+     "status": "ok",
+     "note": "4 events, 2 clashes"
+    },
+    {
+     "at": "2026-10-16T08:04:00",
+     "status": "ok",
+     "note": "3 events, 1 clashes"
+    },
+    {
+     "at": "2026-10-17T08:05:00",
+     "status": "ok",
+     "note": "4 events, 1 clashes"
+    },
+    {
+     "at": "2026-10-18T08:08:00",
+     "status": "ok",
+     "note": "1 events, 1 clashes"
+    },
+    {
+     "at": "2026-10-19T08:03:00",
+     "status": "ok",
+     "note": "0 events, 0 clashes"
+    },
+    {
+     "at": "2026-10-20T08:03:00",
+     "status": "ok",
+     "note": "3 events, 2 clashes"
+    },
+    {
+     "at": "2026-10-21T08:07:00",
+     "status": "ok",
+     "note": "0 events, 1 clashes"
+    },
+    {
+     "at": "2026-10-22T08:07:00",
+     "status": "ok",
+     "note": "0 events, 2 clashes"
+    },
+    {
+     "at": "2026-10-23T08:03:00",
+     "status": "ok",
+     "note": "2 events, 0 clashes"
+    },
+    {
+     "at": "2026-10-24T08:03:00",
+     "status": "ok",
+     "note": "2 events, 1 clashes"
+    },
+    {
+     "at": "2026-10-25T08:03:00",
+     "status": "ok",
+     "note": "1 events, 2 clashes"
+    },
+    {
+     "at": "2026-10-26T08:09:00",
+     "status": "ok",
+     "note": "1 events, 0 clashes"
+    },
+    {
+     "at": "2026-10-27T08:03:00",
+     "status": "ok",
+     "note": "1 events, 2 clashes"
+    },
+    {
+     "at": "2026-10-28T08:03:00",
+     "status": "ok",
+     "note": "4 events, 3 clashes"
+    },
+    {
+     "at": "2026-10-29T08:08:00",
+     "status": "ok",
+     "note": "4 events, 1 clashes"
+    },
+    {
+     "at": "2026-10-30T08:06:00",
+     "status": "ok",
+     "note": "3 events, 2 clashes"
+    },
+    {
+     "at": "2026-10-31T08:05:00",
+     "status": "ok",
+     "note": "3 events, 0 clashes"
+    },
+    {
+     "at": "2026-11-01T08:03:00",
+     "status": "ok",
+     "note": "3 events, 3 clashes"
+    },
+    {
+     "at": "2026-11-02T08:08:00",
+     "status": "skipped",
+     "note": "nothing new since the last run"
+    },
+    {
+     "at": "2026-11-03T08:06:00",
+     "status": "ok",
+     "note": "3 events, 1 clashes"
+    },
+    {
+     "at": "2026-11-04T08:06:00",
+     "status": "ok",
+     "note": "4 events, 2 clashes"
+    },
+    {
+     "at": "2026-11-05T08:08:00",
+     "status": "ok",
+     "note": "0 events, 1 clashes"
+    },
+    {
+     "at": "2026-11-06T08:08:00",
+     "status": "ok",
+     "note": "4 events, 2 clashes"
+    },
+    {
+     "at": "2026-11-07T08:07:00",
+     "status": "ok",
+     "note": "2 events, 1 clashes"
+    },
+    {
+     "at": "2026-11-08T08:09:00",
+     "status": "ok",
+     "note": "3 events, 3 clashes"
+    },
+    {
+     "at": "2026-11-09T08:04:00",
+     "status": "ok",
+     "note": "1 events, 2 clashes"
+    },
+    {
+     "at": "2026-11-10T08:03:00",
+     "status": "ok",
+     "note": "3 events, 2 clashes"
+    },
+    {
+     "at": "2026-11-11T08:08:00",
+     "status": "ok",
+     "note": "0 events, 1 clashes"
+    },
+    {
+     "at": "2026-11-12T08:09:00",
+     "status": "ok",
+     "note": "3 events, 1 clashes"
+    },
+    {
+     "at": "2026-11-13T08:07:00",
+     "status": "ok",
+     "note": "0 events, 3 clashes"
+    },
+    {
+     "at": "2026-11-14T08:08:00",
+     "status": "ok",
+     "note": "1 events, 1 clashes"
+    },
+    {
+     "at": "2026-11-15T08:08:00",
+     "status": "ok",
+     "note": "4 events, 0 clashes"
+    },
+    {
+     "at": "2026-11-16T08:07:00",
+     "status": "ok",
+     "note": "4 events, 3 clashes"
+    },
+    {
+     "at": "2026-11-17T08:07:00",
+     "status": "ok",
+     "note": "3 events, 2 clashes"
+    },
+    {
+     "at": "2026-11-18T08:07:00",
+     "status": "ok",
+     "note": "2 events, 3 clashes"
+    },
+    {
+     "at": "2026-11-19T08:06:00",
+     "status": "ok",
+     "note": "4 events, 3 clashes"
+    },
+    {
+     "at": "2026-11-20T08:09:00",
+     "status": "ok",
+     "note": "3 events, 1 clashes"
+    },
+    {
+     "at": "2026-11-21T08:06:00",
+     "status": "ok",
+     "note": "1 events, 2 clashes"
+    },
+    {
+     "at": "2026-11-22T08:03:00",
+     "status": "ok",
+     "note": "4 events, 0 clashes"
+    },
+    {
+     "at": "2026-11-23T08:03:00",
+     "status": "ok",
+     "note": "2 events, 0 clashes"
+    },
+    {
+     "at": "2026-11-24T08:09:00",
+     "status": "ok",
+     "note": "1 events, 0 clashes"
+    },
+    {
+     "at": "2026-11-25T08:04:00",
+     "status": "ok",
+     "note": "0 events, 1 clashes"
+    },
+    {
+     "at": "2026-11-26T08:03:00",
+     "status": "ok",
+     "note": "1 events, 1 clashes"
+    },
+    {
+     "at": "2026-11-27T08:05:00",
+     "status": "ok",
+     "note": "2 events, 1 clashes"
+    },
+    {
+     "at": "2026-11-28T08:05:00",
+     "status": "ok",
+     "note": "3 events, 1 clashes"
+    },
+    {
+     "at": "2026-11-29T08:07:00",
+     "status": "ok",
+     "note": "1 events, 2 clashes"
+    }
+   ]
+  },
+  "slack-scan": {
+   "label": "Slack scan",
+   "pack": "connect",
+   "cadence": "daily",
+   "runs": [
+    {
+     "at": "2026-09-07T08:05:00",
+     "status": "ok",
+     "note": "0 need you, 1 threads read"
+    },
+    {
+     "at": "2026-09-08T08:07:00",
+     "status": "ok",
+     "note": "2 need you, 2 threads read"
+    },
+    {
+     "at": "2026-09-09T08:09:00",
+     "status": "ok",
+     "note": "0 need you, 0 threads read"
+    },
+    {
+     "at": "2026-09-10T08:06:00",
+     "status": "skipped",
+     "note": "nothing new since the last run"
+    },
+    {
+     "at": "2026-09-11T08:06:00",
+     "status": "ok",
+     "note": "3 need you, 2 threads read"
+    },
+    {
+     "at": "2026-09-12T08:06:00",
+     "status": "ok",
+     "note": "1 need you, 2 threads read"
+    },
+    {
+     "at": "2026-09-13T08:06:00",
+     "status": "ok",
+     "note": "1 need you, 0 threads read"
+    },
+    {
+     "at": "2026-09-14T08:09:00",
+     "status": "ok",
+     "note": "4 need you, 2 threads read"
+    },
+    {
+     "at": "2026-09-17T08:08:00",
+     "status": "ok",
+     "note": "3 need you, 3 threads read"
+    },
+    {
+     "at": "2026-09-18T08:08:00",
+     "status": "ok",
+     "note": "3 need you, 1 threads read"
+    },
+    {
+     "at": "2026-09-19T08:06:00",
+     "status": "ok",
+     "note": "0 need you, 2 threads read"
+    },
+    {
+     "at": "2026-09-20T08:08:00",
+     "status": "ok",
+     "note": "1 need you, 3 threads read"
+    },
+    {
+     "at": "2026-09-21T08:05:00",
+     "status": "ok",
+     "note": "2 need you, 3 threads read"
+    },
+    {
+     "at": "2026-09-22T08:04:00",
+     "status": "partial",
+     "note": "one class page did not load"
+    },
+    {
+     "at": "2026-09-23T08:10:00",
+     "status": "ok",
+     "note": "2 need you, 3 threads read"
+    },
+    {
+     "at": "2026-09-24T08:08:00",
+     "status": "ok",
+     "note": "4 need you, 2 threads read"
+    },
+    {
+     "at": "2026-09-25T08:05:00",
+     "status": "ok",
+     "note": "4 need you, 3 threads read"
+    },
+    {
+     "at": "2026-09-26T08:07:00",
+     "status": "ok",
+     "note": "0 need you, 0 threads read"
+    },
+    {
+     "at": "2026-09-27T08:08:00",
+     "status": "ok",
+     "note": "0 need you, 0 threads read"
+    },
+    {
+     "at": "2026-09-28T08:08:00",
+     "status": "partial",
+     "note": "one class page did not load"
+    },
+    {
+     "at": "2026-09-29T08:08:00",
+     "status": "ok",
+     "note": "3 need you, 1 threads read"
+    },
+    {
+     "at": "2026-09-30T08:09:00",
+     "status": "ok",
+     "note": "0 need you, 3 threads read"
+    },
+    {
+     "at": "2026-10-01T08:04:00",
+     "status": "ok",
+     "note": "3 need you, 3 threads read"
+    },
+    {
+     "at": "2026-10-02T08:06:00",
+     "status": "ok",
+     "note": "1 need you, 0 threads read"
+    },
+    {
+     "at": "2026-10-03T08:09:00",
+     "status": "ok",
+     "note": "2 need you, 2 threads read"
+    },
+    {
+     "at": "2026-10-05T08:06:00",
+     "status": "ok",
+     "note": "4 need you, 2 threads read"
+    },
+    {
+     "at": "2026-10-06T08:05:00",
+     "status": "partial",
+     "note": "one class page did not load"
+    },
+    {
+     "at": "2026-10-07T08:09:00",
+     "status": "ok",
+     "note": "1 need you, 1 threads read"
+    },
+    {
+     "at": "2026-10-08T08:08:00",
+     "status": "ok",
+     "note": "3 need you, 2 threads read"
+    },
+    {
+     "at": "2026-10-09T08:07:00",
+     "status": "failed",
+     "note": "the connector did not answer"
+    },
+    {
+     "at": "2026-10-10T08:09:00",
+     "status": "ok",
+     "note": "0 need you, 3 threads read"
+    },
+    {
+     "at": "2026-10-11T08:08:00",
+     "status": "ok",
+     "note": "1 need you, 3 threads read"
+    },
+    {
+     "at": "2026-10-12T08:04:00",
+     "status": "ok",
+     "note": "1 need you, 1 threads read"
+    },
+    {
+     "at": "2026-10-14T08:04:00",
+     "status": "skipped",
+     "note": "nothing new since the last run"
+    },
+    {
+     "at": "2026-10-16T08:04:00",
+     "status": "ok",
+     "note": "0 need you, 0 threads read"
+    },
+    {
+     "at": "2026-10-17T08:10:00",
+     "status": "ok",
+     "note": "1 need you, 0 threads read"
+    },
+    {
+     "at": "2026-10-18T08:05:00",
+     "status": "ok",
+     "note": "3 need you, 0 threads read"
+    },
+    {
+     "at": "2026-10-19T08:10:00",
+     "status": "ok",
+     "note": "0 need you, 0 threads read"
+    },
+    {
+     "at": "2026-10-20T08:05:00",
+     "status": "ok",
+     "note": "3 need you, 0 threads read"
+    },
+    {
+     "at": "2026-10-21T08:06:00",
+     "status": "ok",
+     "note": "1 need you, 2 threads read"
+    },
+    {
+     "at": "2026-10-22T08:06:00",
+     "status": "ok",
+     "note": "2 need you, 2 threads read"
+    },
+    {
+     "at": "2026-10-24T08:10:00",
+     "status": "failed",
+     "note": "the connector did not answer"
+    },
+    {
+     "at": "2026-10-25T08:07:00",
+     "status": "ok",
+     "note": "3 need you, 0 threads read"
+    },
+    {
+     "at": "2026-10-26T08:08:00",
+     "status": "ok",
+     "note": "3 need you, 0 threads read"
+    },
+    {
+     "at": "2026-10-27T08:05:00",
+     "status": "ok",
+     "note": "0 need you, 2 threads read"
+    },
+    {
+     "at": "2026-10-28T08:04:00",
+     "status": "ok",
+     "note": "2 need you, 0 threads read"
+    },
+    {
+     "at": "2026-10-29T08:08:00",
+     "status": "ok",
+     "note": "1 need you, 3 threads read"
+    },
+    {
+     "at": "2026-10-30T08:06:00",
+     "status": "ok",
+     "note": "2 need you, 1 threads read"
+    },
+    {
+     "at": "2026-10-31T08:04:00",
+     "status": "partial",
+     "note": "one class page did not load"
+    },
+    {
+     "at": "2026-11-01T08:09:00",
+     "status": "ok",
+     "note": "3 need you, 0 threads read"
+    },
+    {
+     "at": "2026-11-02T08:07:00",
+     "status": "ok",
+     "note": "3 need you, 0 threads read"
+    },
+    {
+     "at": "2026-11-03T08:06:00",
+     "status": "ok",
+     "note": "1 need you, 2 threads read"
+    },
+    {
+     "at": "2026-11-04T08:09:00",
+     "status": "ok",
+     "note": "1 need you, 3 threads read"
+    },
+    {
+     "at": "2026-11-05T08:06:00",
+     "status": "ok",
+     "note": "4 need you, 0 threads read"
+    },
+    {
+     "at": "2026-11-06T08:05:00",
+     "status": "ok",
+     "note": "3 need you, 2 threads read"
+    },
+    {
+     "at": "2026-11-07T08:05:00",
+     "status": "ok",
+     "note": "2 need you, 1 threads read"
+    },
+    {
+     "at": "2026-11-08T08:06:00",
+     "status": "ok",
+     "note": "1 need you, 1 threads read"
+    },
+    {
+     "at": "2026-11-09T08:09:00",
+     "status": "ok",
+     "note": "4 need you, 1 threads read"
+    },
+    {
+     "at": "2026-11-10T08:05:00",
+     "status": "ok",
+     "note": "2 need you, 2 threads read"
+    },
+    {
+     "at": "2026-11-11T08:09:00",
+     "status": "skipped",
+     "note": "nothing new since the last run"
+    },
+    {
+     "at": "2026-11-12T08:09:00",
+     "status": "ok",
+     "note": "1 need you, 2 threads read"
+    },
+    {
+     "at": "2026-11-13T08:06:00",
+     "status": "ok",
+     "note": "0 need you, 0 threads read"
+    },
+    {
+     "at": "2026-11-14T08:07:00",
+     "status": "ok",
+     "note": "0 need you, 0 threads read"
+    },
+    {
+     "at": "2026-11-15T08:07:00",
+     "status": "ok",
+     "note": "1 need you, 2 threads read"
+    },
+    {
+     "at": "2026-11-17T08:10:00",
+     "status": "ok",
+     "note": "0 need you, 1 threads read"
+    },
+    {
+     "at": "2026-11-18T08:09:00",
+     "status": "ok",
+     "note": "3 need you, 1 threads read"
+    },
+    {
+     "at": "2026-11-19T08:09:00",
+     "status": "ok",
+     "note": "4 need you, 1 threads read"
+    },
+    {
+     "at": "2026-11-20T08:06:00",
+     "status": "ok",
+     "note": "3 need you, 2 threads read"
+    },
+    {
+     "at": "2026-11-21T08:10:00",
+     "status": "ok",
+     "note": "3 need you, 1 threads read"
+    },
+    {
+     "at": "2026-11-22T08:10:00",
+     "status": "ok",
+     "note": "1 need you, 2 threads read"
+    },
+    {
+     "at": "2026-11-23T08:08:00",
+     "status": "ok",
+     "note": "4 need you, 3 threads read"
+    },
+    {
+     "at": "2026-11-24T08:07:00",
+     "status": "partial",
+     "note": "one class page did not load"
+    },
+    {
+     "at": "2026-11-25T08:08:00",
+     "status": "partial",
+     "note": "one class page did not load"
+    },
+    {
+     "at": "2026-11-26T08:04:00",
+     "status": "ok",
+     "note": "1 need you, 2 threads read"
+    },
+    {
+     "at": "2026-11-27T08:08:00",
+     "status": "ok",
+     "note": "1 need you, 3 threads read"
+    },
+    {
+     "at": "2026-11-28T08:04:00",
+     "status": "failed",
+     "note": "Slack is signed out of the connector"
     }
    ]
   },
@@ -474,54 +1588,64 @@
    "cadence": "weekly",
    "runs": [
     {
-     "at": "2026-09-20T11:30:00",
+     "at": "2026-09-13T19:33:00",
      "status": "ok",
-     "note": "11 new facts, 4 people updated"
+     "note": "1 people, 1 decisions updated"
     },
     {
-     "at": "2026-09-27T11:30:00",
+     "at": "2026-09-20T19:35:00",
      "status": "ok",
-     "note": "10 new facts, 2 people updated"
+     "note": "0 people, 2 decisions updated"
     },
     {
-     "at": "2026-10-04T11:30:00",
+     "at": "2026-09-27T19:33:00",
      "status": "ok",
-     "note": "4 new facts, 2 people updated"
+     "note": "2 people, 3 decisions updated"
     },
     {
-     "at": "2026-10-11T11:30:00",
+     "at": "2026-10-04T19:33:00",
      "status": "ok",
-     "note": "3 new facts, 1 people updated"
+     "note": "0 people, 3 decisions updated"
     },
     {
-     "at": "2026-10-18T11:30:00",
+     "at": "2026-10-11T19:30:00",
      "status": "ok",
-     "note": "9 new facts, 0 people updated"
+     "note": "2 people, 2 decisions updated"
     },
     {
-     "at": "2026-10-22T21:10:00",
+     "at": "2026-10-18T19:36:00",
      "status": "ok",
-     "note": "Run again by hand after a big week of notes"
+     "note": "3 people, 1 decisions updated"
     },
     {
-     "at": "2026-10-25T11:30:00",
+     "at": "2026-10-25T19:31:00",
      "status": "ok",
-     "note": "7 new facts, 0 people updated"
+     "note": "3 people, 1 decisions updated"
     },
     {
-     "at": "2026-11-01T11:30:00",
+     "at": "2026-11-01T19:33:00",
      "status": "ok",
-     "note": "13 new facts, 0 people updated"
+     "note": "0 people, 1 decisions updated"
     },
     {
-     "at": "2026-11-08T11:30:00",
+     "at": "2026-11-08T19:32:00",
      "status": "ok",
-     "note": "7 new facts, 0 people updated"
+     "note": "1 people, 1 decisions updated"
     },
     {
-     "at": "2026-11-15T11:30:00",
+     "at": "2026-11-15T19:32:00",
      "status": "ok",
-     "note": "12 new facts, 1 people updated"
+     "note": "3 people, 3 decisions updated"
+    },
+    {
+     "at": "2026-11-22T19:32:00",
+     "status": "ok",
+     "note": "1 people, 3 decisions updated"
+    },
+    {
+     "at": "2026-11-29T19:35:00",
+     "status": "ok",
+     "note": "1 people, 2 decisions updated"
     }
    ]
   },
@@ -531,44 +1655,64 @@
    "cadence": "weekly",
    "runs": [
     {
-     "at": "2026-09-20T18:00:00",
+     "at": "2026-09-13T18:05:00",
      "status": "ok",
-     "note": "Season goals checked; move updated"
+     "note": "2 rows closed, 3 rule proposed"
     },
     {
-     "at": "2026-09-27T18:00:00",
+     "at": "2026-09-20T18:02:00",
      "status": "ok",
-     "note": "Season goals checked; move updated"
+     "note": "0 rows closed, 2 rule proposed"
     },
     {
-     "at": "2026-10-04T18:00:00",
+     "at": "2026-09-27T18:03:00",
      "status": "ok",
-     "note": "Season goals checked; move updated"
+     "note": "2 rows closed, 2 rule proposed"
     },
     {
-     "at": "2026-10-11T18:00:00",
+     "at": "2026-10-04T18:05:00",
      "status": "ok",
-     "note": "Season goals checked; move updated"
+     "note": "4 rows closed, 0 rule proposed"
     },
     {
-     "at": "2026-10-25T18:00:00",
+     "at": "2026-10-11T18:06:00",
      "status": "ok",
-     "note": "Season goals checked; move updated"
+     "note": "1 rows closed, 2 rule proposed"
+    },
+    {
+     "at": "2026-10-18T18:06:00",
+     "status": "ok",
+     "note": "0 rows closed, 2 rule proposed"
+    },
+    {
+     "at": "2026-10-25T18:05:00",
+     "status": "ok",
+     "note": "4 rows closed, 2 rule proposed"
     },
     {
      "at": "2026-11-01T18:00:00",
      "status": "ok",
-     "note": "Season goals checked; move updated"
+     "note": "0 rows closed, 1 rule proposed"
     },
     {
-     "at": "2026-11-08T18:00:00",
-     "status": "skipped",
-     "note": "Skipped: midterm week"
-    },
-    {
-     "at": "2026-11-15T18:00:00",
+     "at": "2026-11-08T18:04:00",
      "status": "ok",
-     "note": "Season goals checked; move updated"
+     "note": "2 rows closed, 0 rule proposed"
+    },
+    {
+     "at": "2026-11-15T18:06:00",
+     "status": "ok",
+     "note": "1 rows closed, 1 rule proposed"
+    },
+    {
+     "at": "2026-11-22T18:03:00",
+     "status": "ok",
+     "note": "1 rows closed, 1 rule proposed"
+    },
+    {
+     "at": "2026-11-29T18:05:00",
+     "status": "ok",
+     "note": "1 rows closed, 0 rule proposed"
     }
    ]
   },
@@ -578,19 +1722,91 @@
    "cadence": "manual",
    "runs": [
     {
-     "at": "2026-09-29T14:00:00",
+     "at": "2026-09-13T21:12:00",
      "status": "ok",
-     "note": "3 lectures filed"
+     "note": "0 lectures filed, 0 notes"
     },
     {
-     "at": "2026-10-22T16:20:00",
-     "status": "partial",
-     "note": "2 of 3 filed; one recording was empty"
+     "at": "2026-10-07T21:14:00",
+     "status": "ok",
+     "note": "2 lectures filed, 0 notes"
     },
     {
-     "at": "2026-11-13T13:05:00",
+     "at": "2026-10-14T21:16:00",
      "status": "ok",
-     "note": "4 lectures filed"
+     "note": "2 lectures filed, 3 notes"
+    },
+    {
+     "at": "2026-11-06T21:13:00",
+     "status": "ok",
+     "note": "3 lectures filed, 0 notes"
+    },
+    {
+     "at": "2026-11-08T21:16:00",
+     "status": "ok",
+     "note": "3 lectures filed, 0 notes"
+    },
+    {
+     "at": "2026-11-16T21:10:00",
+     "status": "ok",
+     "note": "3 lectures filed, 1 notes"
+    },
+    {
+     "at": "2026-11-20T21:16:00",
+     "status": "ok",
+     "note": "0 lectures filed, 2 notes"
+    }
+   ]
+  },
+  "exam-prep": {
+   "label": "Exam prep",
+   "pack": "student",
+   "cadence": "manual",
+   "runs": [
+    {
+     "at": "2026-09-08T20:06:00",
+     "status": "ok",
+     "note": "0 practice sets, 0 weak topics"
+    },
+    {
+     "at": "2026-09-13T20:03:00",
+     "status": "ok",
+     "note": "4 practice sets, 1 weak topics"
+    },
+    {
+     "at": "2026-09-16T20:03:00",
+     "status": "ok",
+     "note": "1 practice sets, 0 weak topics"
+    },
+    {
+     "at": "2026-09-17T20:01:00",
+     "status": "ok",
+     "note": "0 practice sets, 0 weak topics"
+    },
+    {
+     "at": "2026-09-20T20:05:00",
+     "status": "ok",
+     "note": "1 practice sets, 3 weak topics"
+    },
+    {
+     "at": "2026-10-04T20:05:00",
+     "status": "ok",
+     "note": "0 practice sets, 0 weak topics"
+    },
+    {
+     "at": "2026-10-19T20:03:00",
+     "status": "ok",
+     "note": "1 practice sets, 3 weak topics"
+    },
+    {
+     "at": "2026-10-26T20:06:00",
+     "status": "ok",
+     "note": "4 practice sets, 2 weak topics"
+    },
+    {
+     "at": "2026-11-09T20:04:00",
+     "status": "ok",
+     "note": "3 practice sets, 1 weak topics"
     }
    ]
   }

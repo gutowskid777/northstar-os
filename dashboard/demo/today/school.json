@@ -1,33 +1,60 @@
 {
  "source": "school",
- "updated": "2026-11-18T08:02:00",
+ "updated": "2026-11-29T08:02:00",
  "school_news": [
   {
    "class": "ECON",
    "kind": "grade",
-   "line": "Quiz 4 graded",
-   "at": "2026-11-18T07:10:00",
+   "line": "Homework 10 is 48 of 50",
+   "fact": "The class median was 44.",
+   "at": "2026-11-28T07:10:00",
+   "url": "https://example.com/econ/hw10"
+  },
+  {
+   "class": "STATS",
+   "kind": "grade",
+   "line": "Homework 5 is 46 of 46",
+   "fact": "",
+   "at": "2026-11-27T16:20:00",
+   "url": null
+  },
+  {
+   "class": "PSYCH",
+   "kind": "grade",
+   "line": "Quiz 9 is 9 of 10",
+   "fact": "",
+   "at": "2026-11-26T14:30:00",
+   "url": null
+  },
+  {
+   "class": "BIO",
+   "kind": "due-change",
+   "line": "Problem Set 12 moved to Tuesday",
+   "fact": "Was due Monday 11:59pm. The professor moved it after the lab mix-up.",
+   "at": "2026-11-28T12:00:00",
+   "url": "https://example.com/bio/ps12"
+  },
+  {
+   "class": "CS",
+   "kind": "announcement",
+   "line": "Final project demo slots are open",
+   "fact": "Pick a 10-minute slot for the week of Dec 7.",
+   "at": "2026-11-27T10:00:00",
+   "url": "https://example.com/cs/demos"
+  },
+  {
+   "class": "WRIT",
+   "kind": "announcement",
+   "line": "Conference sign-ups for Essay 4",
+   "fact": "Fifteen minutes with Prof. Quist, this week or next.",
+   "at": "2026-11-26T09:30:00",
    "url": null
   },
   {
    "class": "BIO",
    "kind": "file",
-   "line": "New file: Lecture 21 slides",
-   "at": "2026-11-17T18:20:00",
-   "url": null
-  },
-  {
-   "class": "ECON",
-   "kind": "announcement",
-   "line": "Midterm 2 room is Rowe 100",
-   "at": "2026-11-17T12:00:00",
-   "url": null
-  },
-  {
-   "class": "WRIT",
-   "kind": "due-change",
-   "line": "Essay 2 final moved two days later",
-   "at": "2026-11-16T09:30:00",
+   "line": "New file: Lecture 34 slides",
+   "at": "2026-11-27T18:20:00",
    "url": null
   }
  ]

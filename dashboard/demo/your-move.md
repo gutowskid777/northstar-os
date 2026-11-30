@@ -1,5 +1,5 @@
 # your-move.md (demo)
 
-1. Send the Essay 2 topic to the writing professor before lunch
+1. Send the Essay 4 topic to Prof. Quist before noon
 
-Why now: due Friday, and it unblocks the draft.
+Why now: she asked for it by noon today, and it unblocks the final draft due Sunday.

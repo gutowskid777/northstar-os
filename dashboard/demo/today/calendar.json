@@ -1,102 +1,475 @@
 {
  "source": "calendar",
- "updated": "2026-11-18T08:03:00",
+ "updated": "2026-11-29T08:03:00",
  "calendar": [
+  {
+   "start": "2026-11-16T09:05:00",
+   "end": "2026-11-16T09:55:00",
+   "title": "BIO 110 lecture",
+   "where": "Hall 120",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-16T11:15:00",
+   "end": "2026-11-16T12:05:00",
+   "title": "STATS 120 lecture",
+   "where": "Baker 200",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-16T14:30:00",
+   "end": "2026-11-16T15:45:00",
+   "title": "CS 111 lecture",
+   "where": "Upson B17",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-17T10:10:00",
+   "end": "2026-11-17T11:25:00",
+   "title": "ECON 210 lecture",
+   "where": "Rowe 200",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-17T12:20:00",
+   "end": "2026-11-17T13:35:00",
+   "title": "WRIT 105 seminar",
+   "where": "Library 3B",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-17T14:45:00",
+   "end": "2026-11-17T16:00:00",
+   "title": "PSYCH 101 lecture",
+   "where": "Kane Hall",
+   "kind": "class"
+  },
   {
    "start": "2026-11-18T09:05:00",
    "end": "2026-11-18T09:55:00",
    "title": "BIO 110 lecture",
-   "where": "Hall 120"
+   "where": "Hall 120",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-18T11:15:00",
+   "end": "2026-11-18T12:05:00",
+   "title": "STATS 120 lecture",
+   "where": "Baker 200",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-18T14:30:00",
+   "end": "2026-11-18T15:45:00",
+   "title": "CS 111 lecture",
+   "where": "Upson B17",
+   "kind": "class"
   },
   {
    "start": "2026-11-19T10:10:00",
    "end": "2026-11-19T11:25:00",
    "title": "ECON 210 lecture",
-   "where": "Rowe 200"
+   "where": "Rowe 200",
+   "kind": "class"
   },
   {
    "start": "2026-11-19T12:20:00",
    "end": "2026-11-19T13:35:00",
    "title": "WRIT 105 seminar",
-   "where": "Library 3B"
+   "where": "Library 3B",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-19T14:45:00",
+   "end": "2026-11-19T16:00:00",
+   "title": "PSYCH 101 lecture",
+   "where": "Kane Hall",
+   "kind": "class"
   },
   {
    "start": "2026-11-20T09:05:00",
    "end": "2026-11-20T09:55:00",
    "title": "BIO 110 lecture",
-   "where": "Hall 120"
+   "where": "Hall 120",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-20T13:25:00",
+   "end": "2026-11-20T16:20:00",
+   "title": "BIO 110 lab",
+   "where": "Bio Lab 4",
+   "kind": "class"
   },
   {
    "start": "2026-11-23T09:05:00",
    "end": "2026-11-23T09:55:00",
    "title": "BIO 110 lecture",
-   "where": "Hall 120"
+   "where": "Hall 120",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-23T11:15:00",
+   "end": "2026-11-23T12:05:00",
+   "title": "STATS 120 lecture",
+   "where": "Baker 200",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-23T14:30:00",
+   "end": "2026-11-23T15:45:00",
+   "title": "CS 111 lecture",
+   "where": "Upson B17",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-23T16:00:00",
+   "end": "2026-11-23T17:00:00",
+   "title": "Climbing club board meeting",
+   "where": "Gym loft",
+   "kind": "campus"
+  },
+  {
+   "start": "2026-11-23T18:00:00",
+   "end": "2026-11-23T22:00:00",
+   "title": "Cafe shift",
+   "where": "Common Grounds",
+   "kind": "personal"
   },
   {
    "start": "2026-11-24T10:10:00",
    "end": "2026-11-24T11:25:00",
    "title": "ECON 210 lecture",
-   "where": "Rowe 200"
+   "where": "Rowe 200",
+   "kind": "class"
   },
   {
    "start": "2026-11-24T12:20:00",
    "end": "2026-11-24T13:35:00",
    "title": "WRIT 105 seminar",
-   "where": "Library 3B"
+   "where": "Library 3B",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-24T14:45:00",
+   "end": "2026-11-24T16:00:00",
+   "title": "PSYCH 101 lecture",
+   "where": "Kane Hall",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-24T17:30:00",
+   "end": "2026-11-24T18:30:00",
+   "title": "Resume review, career office",
+   "where": "Career center 102",
+   "kind": "personal"
   },
   {
    "start": "2026-11-25T09:05:00",
    "end": "2026-11-25T09:55:00",
    "title": "BIO 110 lecture",
-   "where": "Hall 120"
+   "where": "Hall 120",
+   "kind": "class"
   },
   {
-   "start": "2026-11-18T15:00:00",
-   "end": "2026-11-18T16:00:00",
-   "title": "Office hours, ECON",
-   "where": "Rowe 310"
+   "start": "2026-11-25T11:15:00",
+   "end": "2026-11-25T12:05:00",
+   "title": "STATS 120 lecture",
+   "where": "Baker 200",
+   "kind": "class"
   },
   {
-   "start": "2026-11-18T15:30:00",
-   "end": "2026-11-18T17:00:00",
-   "title": "Climbing club",
-   "where": "Rec center"
+   "start": "2026-11-25T14:30:00",
+   "end": "2026-11-25T15:45:00",
+   "title": "CS 111 lecture",
+   "where": "Upson B17",
+   "kind": "class"
   },
   {
-   "start": "2026-11-19T18:00:00",
-   "end": "2026-11-19T19:30:00",
-   "title": "BIO study group",
-   "where": "Library 2"
+   "start": "2026-11-25T19:00:00",
+   "end": "2026-11-25T20:00:00",
+   "title": "ECON study group",
+   "where": "Library 2F",
+   "kind": "personal"
   },
   {
-   "start": "2026-11-20T11:00:00",
-   "end": "2026-11-20T11:30:00",
-   "title": "Advisor check-in",
-   "where": "Zoom"
+   "start": "2026-11-26T10:10:00",
+   "end": "2026-11-26T11:25:00",
+   "title": "ECON 210 lecture",
+   "where": "Rowe 200",
+   "kind": "class"
   },
   {
-   "start": "2026-11-21T20:00:00",
-   "end": "2026-11-21T22:00:00",
-   "title": "Shift at the cafe",
-   "where": "North cafe"
+   "start": "2026-11-26T12:20:00",
+   "end": "2026-11-26T13:35:00",
+   "title": "WRIT 105 seminar",
+   "where": "Library 3B",
+   "kind": "class"
   },
   {
-   "start": "2026-11-23T13:00:00",
-   "end": "2026-11-23T15:00:00",
-   "title": "Pickup soccer",
-   "where": "South field"
+   "start": "2026-11-26T14:45:00",
+   "end": "2026-11-26T16:00:00",
+   "title": "PSYCH 101 lecture",
+   "where": "Kane Hall",
+   "kind": "class"
   },
   {
-   "start": "2026-11-24T19:00:00",
-   "end": "2026-11-24T20:00:00",
+   "start": "2026-11-26T16:30:00",
+   "end": "2026-11-26T17:30:00",
+   "title": "Office hours, STATS",
+   "where": "Baker 340",
+   "kind": "personal"
+  },
+  {
+   "start": "2026-11-27T09:05:00",
+   "end": "2026-11-27T09:55:00",
+   "title": "BIO 110 lecture",
+   "where": "Hall 120",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-27T13:25:00",
+   "end": "2026-11-27T16:20:00",
+   "title": "BIO 110 lab",
+   "where": "Bio Lab 4",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-27T18:00:00",
+   "end": "2026-11-27T22:00:00",
+   "title": "Cafe shift",
+   "where": "Common Grounds",
+   "kind": "personal"
+  },
+  {
+   "start": "2026-11-28T10:00:00",
+   "end": "2026-11-28T15:00:00",
+   "title": "Climbing club trip",
+   "where": "Red Rock wall",
+   "kind": "campus"
+  },
+  {
+   "start": "2026-11-29T14:00:00",
+   "end": "2026-11-29T16:00:00",
+   "title": "Cafe app user test",
+   "where": "Common Grounds",
+   "kind": "personal"
+  },
+  {
+   "start": "2026-11-29T19:30:00",
+   "end": "2026-11-29T20:30:00",
+   "title": "Call home",
+   "where": "",
+   "kind": "personal"
+  },
+  {
+   "start": "2026-11-30T09:05:00",
+   "end": "2026-11-30T09:55:00",
+   "title": "BIO 110 lecture",
+   "where": "Hall 120",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-30T11:15:00",
+   "end": "2026-11-30T12:05:00",
+   "title": "STATS 120 lecture",
+   "where": "Baker 200",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-30T14:30:00",
+   "end": "2026-11-30T15:45:00",
+   "title": "CS 111 lecture",
+   "where": "Upson B17",
+   "kind": "class"
+  },
+  {
+   "start": "2026-11-30T15:00:00",
+   "end": "2026-11-30T15:30:00",
+   "title": "Coffee with Maya Okafor (Northwind Labs)",
+   "where": "Video call",
+   "kind": "personal"
+  },
+  {
+   "start": "2026-11-30T16:30:00",
+   "end": "2026-11-30T17:30:00",
+   "title": "Office hours, STATS",
+   "where": "Baker 340",
+   "kind": "personal"
+  },
+  {
+   "start": "2026-11-30T16:30:00",
+   "end": "2026-11-30T17:00:00",
+   "title": "Deadline 5:00 PM: Fernway Health summer analyst (apply)",
+   "where": "Online",
+   "kind": "personal"
+  },
+  {
+   "start": "2026-11-30T18:00:00",
+   "end": "2026-11-30T22:00:00",
+   "title": "Cafe shift",
+   "where": "Common Grounds",
+   "kind": "personal"
+  },
+  {
+   "start": "2026-12-01T10:10:00",
+   "end": "2026-12-01T11:25:00",
+   "title": "ECON 210 lecture",
+   "where": "Rowe 200",
+   "kind": "class"
+  },
+  {
+   "start": "2026-12-01T12:20:00",
+   "end": "2026-12-01T13:35:00",
+   "title": "WRIT 105 seminar",
+   "where": "Library 3B",
+   "kind": "class"
+  },
+  {
+   "start": "2026-12-01T14:45:00",
+   "end": "2026-12-01T16:00:00",
+   "title": "PSYCH 101 lecture",
+   "where": "Kane Hall",
+   "kind": "class"
+  },
+  {
+   "start": "2026-12-01T17:00:00",
+   "end": "2026-12-01T18:00:00",
+   "title": "Housing info session",
+   "where": "Student center",
+   "kind": "campus"
+  },
+  {
+   "start": "2026-12-02T09:05:00",
+   "end": "2026-12-02T09:55:00",
+   "title": "BIO 110 lecture",
+   "where": "Hall 120",
+   "kind": "class"
+  },
+  {
+   "start": "2026-12-02T11:15:00",
+   "end": "2026-12-02T12:05:00",
+   "title": "STATS 120 lecture",
+   "where": "Baker 200",
+   "kind": "class"
+  },
+  {
+   "start": "2026-12-02T14:30:00",
+   "end": "2026-12-02T15:45:00",
+   "title": "CS 111 lecture",
+   "where": "Upson B17",
+   "kind": "class"
+  },
+  {
+   "start": "2026-12-02T16:00:00",
+   "end": "2026-12-02T17:00:00",
+   "title": "Climbing club board meeting",
+   "where": "Gym loft",
+   "kind": "campus"
+  },
+  {
+   "start": "2026-12-02T19:00:00",
+   "end": "2026-12-02T20:30:00",
    "title": "ECON review session",
-   "where": "Rowe 200"
+   "where": "Rowe 200",
+   "kind": "campus"
   },
   {
-   "start": "2026-11-24T19:30:00",
-   "end": "2026-11-24T21:00:00",
-   "title": "Midterm 2 (ECON)",
-   "where": "Rowe 100"
+   "start": "2026-12-03T10:10:00",
+   "end": "2026-12-03T11:25:00",
+   "title": "ECON 210 lecture",
+   "where": "Rowe 200",
+   "kind": "class"
+  },
+  {
+   "start": "2026-12-03T12:00:00",
+   "end": "2026-12-03T13:00:00",
+   "title": "Lunch with Theo",
+   "where": "North dining",
+   "kind": "personal"
+  },
+  {
+   "start": "2026-12-03T12:20:00",
+   "end": "2026-12-03T13:35:00",
+   "title": "WRIT 105 seminar",
+   "where": "Library 3B",
+   "kind": "class"
+  },
+  {
+   "start": "2026-12-03T14:45:00",
+   "end": "2026-12-03T16:00:00",
+   "title": "PSYCH 101 lecture",
+   "where": "Kane Hall",
+   "kind": "class"
+  },
+  {
+   "start": "2026-12-03T17:30:00",
+   "end": "2026-12-03T18:00:00",
+   "title": "Deadline 6:00 PM: Bluegill Capital spring insight week (apply)",
+   "where": "Online",
+   "kind": "personal"
+  },
+  {
+   "start": "2026-12-04T09:05:00",
+   "end": "2026-12-04T09:55:00",
+   "title": "BIO 110 lecture",
+   "where": "Hall 120",
+   "kind": "class"
+  },
+  {
+   "start": "2026-12-04T13:25:00",
+   "end": "2026-12-04T16:20:00",
+   "title": "BIO 110 lab",
+   "where": "Bio Lab 4",
+   "kind": "class"
+  },
+  {
+   "start": "2026-12-04T18:00:00",
+   "end": "2026-12-04T22:00:00",
+   "title": "Cafe shift",
+   "where": "Common Grounds",
+   "kind": "personal"
+  },
+  {
+   "start": "2026-12-05T11:00:00",
+   "end": "2026-12-05T12:30:00",
+   "title": "Hack night: cafe app demo",
+   "where": "Makerspace",
+   "kind": "campus"
+  },
+  {
+   "start": "2026-12-06T14:00:00",
+   "end": "2026-12-06T15:00:00",
+   "title": "Study block: BIO final",
+   "where": "Library 3B",
+   "kind": "study"
+  },
+  {
+   "start": "2026-12-07T10:00:00",
+   "end": "2026-12-07T12:00:00",
+   "title": "Study block: STATS final",
+   "where": "Library 3B",
+   "kind": "study"
+  },
+  {
+   "start": "2026-12-07T18:00:00",
+   "end": "2026-12-07T22:00:00",
+   "title": "Cafe shift",
+   "where": "Common Grounds",
+   "kind": "personal"
+  },
+  {
+   "start": "2026-12-09T16:00:00",
+   "end": "2026-12-09T17:00:00",
+   "title": "Climbing club board meeting",
+   "where": "Gym loft",
+   "kind": "campus"
+  },
+  {
+   "start": "2026-12-11T19:00:00",
+   "end": "2026-12-11T21:00:00",
+   "title": "End of term dinner, climbing club",
+   "where": "Collegetown",
+   "kind": "campus"
   }
  ]
 }

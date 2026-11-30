@@ -1,0 +1,1986 @@
+{
+ "_what": "Demo extras: the widgets that a routine of your own fills (see dashboard/hq/build.py). Made up.",
+ "reachout": [
+  {
+   "id": "p-maya",
+   "name": "Maya Okafor",
+   "company": "Northwind Labs, campus recruiter",
+   "role": "",
+   "late": "19 days quiet",
+   "last": "19 days ago",
+   "reason": "Thank her for the referral form and confirm Monday 3pm before she books someone else.",
+   "channel": "email",
+   "url": "mailto:?subject=Monday%203pm",
+   "photo": null,
+   "priority": 90
+  },
+  {
+   "id": "p-theo",
+   "name": "Theo Lindqvist",
+   "company": "Junior, built the dining hall menu bot",
+   "role": "",
+   "late": "26 days quiet",
+   "last": "26 days ago",
+   "reason": "Ask how he got 400 people to use the menu bot in a month; the cafe app needs the same trick.",
+   "channel": "imessage",
+   "url": "sms:",
+   "photo": null,
+   "priority": 80
+  },
+  {
+   "id": "p-priya",
+   "name": "Priya Shah",
+   "company": "Alum, product at a fintech",
+   "role": "",
+   "late": "41 days quiet",
+   "last": "6 weeks ago",
+   "reason": "Send her the cafe app case study; she asked to see it when it shipped.",
+   "channel": "email",
+   "url": "mailto:",
+   "photo": null,
+   "priority": 70
+  },
+  {
+   "id": "p-dana",
+   "name": "Dana Whitfield",
+   "company": "TA, STATS 120",
+   "role": "",
+   "late": "12 days quiet",
+   "last": "12 days ago",
+   "reason": "Ask if the final project can use the cafe shift data.",
+   "channel": "email",
+   "url": "mailto:",
+   "photo": null,
+   "priority": 60
+  }
+ ],
+ "outreach": [
+  {
+   "id": "maya-okafor-northwind-labs",
+   "person": "Maya Okafor",
+   "company": "Northwind Labs",
+   "channel": "email",
+   "status": "sent",
+   "status_note": "",
+   "sent_date": "2026-11-25",
+   "next_step": "Wait for her Monday slot; reply the same day.",
+   "follow_up": "2026-12-02",
+   "draft_where": "Sent from your school mail.",
+   "why": "Product internship referral, met at the career fair."
+  },
+  {
+   "id": "owen-park-copperline",
+   "person": "Owen Park",
+   "company": "Copperline",
+   "channel": "email",
+   "status": "sent",
+   "status_note": "",
+   "sent_date": "2026-11-20",
+   "next_step": "Follow up with one new line: the cafe app shipped.",
+   "follow_up": "2026-11-27",
+   "draft_where": "Sent from your school mail.",
+   "why": "Alum on the data team; asked about summer roles."
+  },
+  {
+   "id": "lena-hart-fernway-health",
+   "person": "Lena Hart",
+   "company": "Fernway Health",
+   "channel": "linkedin",
+   "status": "sent",
+   "status_note": "",
+   "sent_date": "2026-11-27",
+   "next_step": "Nothing yet. She replies on weekdays.",
+   "follow_up": "2026-12-04",
+   "draft_where": "LinkedIn message.",
+   "why": "Analyst program lead; the application closes Monday."
+  },
+  {
+   "id": "arlo-menon-bluegill-capital",
+   "person": "Arlo Menon",
+   "company": "Bluegill Capital",
+   "channel": "email",
+   "status": "replied",
+   "status_note": "said send the resume",
+   "sent_date": "2026-11-23",
+   "next_step": "Send resume v2 when it is done.",
+   "follow_up": "",
+   "draft_where": "Thread in your school mail.",
+   "why": "Spring insight week."
+  },
+  {
+   "id": "sofia-reyes-harbor-robotics",
+   "person": "Sofia Reyes",
+   "company": "Harbor Robotics",
+   "channel": "email",
+   "status": "drafted",
+   "status_note": "ready in Gmail",
+   "sent_date": "",
+   "next_step": "Read it and send.",
+   "follow_up": "",
+   "draft_where": "Draft in your school mail.",
+   "why": "Asked her about the summer hardware internship."
+  },
+  {
+   "id": "marcus-bell-tidewater-bank",
+   "person": "Marcus Bell",
+   "company": "Tidewater Bank",
+   "channel": "email",
+   "status": "drafted",
+   "status_note": "ready in Gmail",
+   "sent_date": "",
+   "next_step": "Read it and send.",
+   "follow_up": "",
+   "draft_where": "Draft in your school mail.",
+   "why": "Alum from the climbing club."
+  },
+  {
+   "id": "mira-castell-juniper-studio",
+   "person": "Mira Castell",
+   "company": "Juniper Studio",
+   "channel": "email",
+   "status": "drafted",
+   "status_note": "needs an address",
+   "sent_date": "",
+   "next_step": "Find her address on the studio site.",
+   "follow_up": "",
+   "draft_where": "Draft saved in notes.",
+   "why": "Design internship, small team."
+  },
+  {
+   "id": "jude-brooks-lattice-ai",
+   "person": "Jude Brooks",
+   "company": "Lattice AI",
+   "channel": "email",
+   "status": "drafted",
+   "status_note": "needs an address",
+   "sent_date": "",
+   "next_step": "Ask Theo for an intro instead.",
+   "follow_up": "",
+   "draft_where": "Draft saved in notes.",
+   "why": "Theo interned there."
+  },
+  {
+   "id": "nora-quinn-city-food-bank",
+   "person": "Nora Quinn",
+   "company": "City food bank",
+   "channel": "imessage",
+   "status": "drafted",
+   "status_note": "text ready",
+   "sent_date": "",
+   "next_step": "Send the text about volunteering in January.",
+   "follow_up": "",
+   "draft_where": "Text ready in Messages.",
+   "why": "Volunteer shift lead."
+  },
+  {
+   "id": "rosa-ortiz-common-grounds",
+   "person": "Rosa Ortiz",
+   "company": "Common Grounds",
+   "channel": "imessage",
+   "status": "drafted",
+   "status_note": "text ready",
+   "sent_date": "",
+   "next_step": "Ask if two more coworkers can test the app.",
+   "follow_up": "",
+   "draft_where": "Text ready in Messages.",
+   "why": "Your manager at the cafe."
+  },
+  {
+   "id": "ivy-moreau-orchard-ventures",
+   "person": "Ivy Moreau",
+   "company": "Orchard Ventures",
+   "channel": "email",
+   "status": "drafted",
+   "status_note": "needs a person",
+   "sent_date": "",
+   "next_step": "Find who runs their student program.",
+   "follow_up": "",
+   "draft_where": "Draft saved in notes.",
+   "why": "Student scout program."
+  },
+  {
+   "id": "cal-adler-northwind-labs",
+   "person": "Cal Adler",
+   "company": "Northwind Labs",
+   "channel": "email",
+   "status": "no-reply",
+   "status_note": "",
+   "sent_date": "2026-11-09",
+   "next_step": "Leave it; Maya is the better path in.",
+   "follow_up": "",
+   "draft_where": "",
+   "why": "Engineer, cold email."
+  },
+  {
+   "id": "tess-varga-copperline",
+   "person": "Tess Varga",
+   "company": "Copperline",
+   "channel": "email",
+   "status": "skipped",
+   "status_note": "",
+   "sent_date": "",
+   "next_step": "",
+   "follow_up": "",
+   "draft_where": "",
+   "why": "Owen is the better contact."
+  }
+ ],
+ "learned": [
+  {
+   "id": "l1",
+   "src": "chats",
+   "target": "rules",
+   "card": "Lead with the answer, then stop.",
+   "rule": "Open every reply with the answer in one line; detail only if asked.",
+   "evidence": [
+    "just tell me which one",
+    "too long, what do i do"
+   ],
+   "at": "2026-11-26T07:15:00"
+  },
+  {
+   "id": "l2",
+   "src": "taps",
+   "target": "judge",
+   "card": "Club logistics are not a Do.",
+   "rule": "Climbing club scheduling stays off the Do list unless it is dated today.",
+   "evidence": [
+    "11-24 Not a Do: club gear list",
+    "11-26 Not a Do: club carpool"
+   ],
+   "at": "2026-11-27T07:15:00"
+  },
+  {
+   "id": "l3",
+   "src": "chats",
+   "target": "school",
+   "card": "Quizzes count as due, even the ungraded ones.",
+   "rule": "Treat practice quizzes as due items on the tracker.",
+   "evidence": [
+    "why wasnt the psych quiz on there"
+   ],
+   "at": "2026-11-28T07:15:00"
+  }
+ ],
+ "daily_read": {
+  "date": "2026-11-29",
+  "generated": "2026-11-29T05:48:00",
+  "topic": "first-internship-questions",
+  "article": {
+   "title": "The internship is not the job. It is the questions you learn to ask.",
+   "dek": "Why the students who get return offers are the ones who learn to ask a sharp question early, and how to practice it this week.",
+   "body": "## The part nobody tells you\n\nMost students walk into a first internship thinking the job is the work: the spreadsheet, the code, the slide deck. It is not. The work is mostly practice. What the people around you are really watching is whether you can find out what matters before you start, and whether you come back with a better question the second time [1].\n\nThat sounds soft, so here is the hard version. A manager hands an intern a task in about two minutes. The task is usually missing three things: who the result is for, what a good result looks like, and what it is allowed to cost. The intern who asks about all three in the first five minutes saves a week. The intern who guesses gets the week back as rework, and nobody says why.\n\n## Why questions beat effort early on\n\nEffort is easy to see and hard to judge. A manager cannot tell whether your eight hours were the right eight hours. A question, on the other hand, shows exactly how you think. \"Who reads this?\" tells them you know work has an audience. \"What did the last version get wrong?\" tells them you know work has a history. \"Is it fine if this takes until Thursday?\" tells them you know work has a budget.\n\nPeople who study how skill grows keep finding the same thing: you improve fastest when you get specific feedback on a narrow piece of the task, right away, and then try again [2]. A good question is a way to get that feedback before you have spent the effort, instead of after.\n\n## Three questions to practice this week\n\nYou do not need an internship to practice this. Classes and the cafe are full of small assignments with missing pieces.\n\n**Who is it for?** Before you start the STATS project, write one sentence about who will read it and what they will do with it. If the answer is \"the TA, to give a grade,\" ask what the TA looks for. That is a fair question, and almost nobody asks it.\n\n**What does good look like?** Ask for one example of a strong past answer. For the Essay 4 topic, ask Prof. Quist which topic from last year she still remembers, and why. You will learn more from her answer than from the rubric.\n\n**What is it allowed to cost?** Time is the budget you have most of. Before a task, say out loud how long it should take. When it runs over by half, stop and ask whether the extra time is worth it. Usually the answer is a smaller version.\n\n## The habit behind it\n\nThe old name for this is Socratic questioning: asking about assumptions, evidence and consequences instead of accepting the first framing of a problem [3]. You do not need to make it formal. One habit covers most of it. Before you start anything that will take more than an hour, write down the one question you would most like answered, and ask it.\n\nDo that for a month and two things happen. Your work gets shorter, because you stop building the parts nobody needed. And the people you work with start bringing you in earlier, because you are the person who catches the missing piece. That is what a return offer is actually made of.\n\n## Try it today\n\nPick one thing on your list for this week. Write the one question that would most change how you do it. Send it to the person who can answer it before you start. Then notice how much of the task changed.",
+   "words": 608,
+   "minutes": 4,
+   "sources": [
+    {
+     "title": "Internship (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Internship"
+    },
+    {
+     "title": "Deliberate practice (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Practice_(learning_method)"
+    },
+    {
+     "title": "Socratic questioning (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Socratic_questioning"
+    }
+   ]
+  },
+  "passage": {
+   "ref": "Meditations 2.1",
+   "translation": "George Long",
+   "text": "Begin the morning by saying to thyself, I shall meet with the busy-body, the ungrateful, arrogant, deceitful, envious, unsocial. All these things happen to them by reason of their ignorance of what is good and evil.",
+   "why": "A long Sunday of shifts and studying. Decide now how you will meet the people in it.",
+   "verse": {
+    "ref": "Meditations 2.1",
+    "text": "Begin the morning by saying to thyself, I shall meet with the busy-body, the ungrateful, arrogant, deceitful, envious, unsocial."
+   }
+  }
+ },
+ "grades_e": {
+  "pulled": "2026-11-29",
+  "classes": [
+   {
+    "code": "BIO 110",
+    "short": "BIO",
+    "now": 91.4,
+    "note": "The final (35%) is Dec 9. Lab 6 is missing until Jordan sends the sheet back.",
+    "url": "",
+    "bd": {
+     "short": "BIO",
+     "name": "BIO 110 Cells and Genes",
+     "calc": 91.4,
+     "graded_w": 65,
+     "canvas": null,
+     "canvas_why": "",
+     "cats": [
+      {
+       "name": "Problem sets",
+       "w": 25,
+       "pct": 95.2,
+       "rule": "Lowest one dropped",
+       "outside": false,
+       "items": [
+        {
+         "name": "Problem Set 1",
+         "url": "",
+         "st": "20 / 20",
+         "tone": "ok"
+        },
+        {
+         "name": "Problem Set 2",
+         "url": "",
+         "st": "19 / 20",
+         "tone": "ok"
+        },
+        {
+         "name": "Problem Set 3",
+         "url": "",
+         "st": "18 / 20",
+         "tone": "ok"
+        },
+        {
+         "name": "Problem Set 4",
+         "url": "",
+         "st": "20 / 20",
+         "tone": "ok"
+        },
+        {
+         "name": "Problem Set 5",
+         "url": "",
+         "st": "19 / 20",
+         "tone": "ok"
+        },
+        {
+         "name": "Problem Set 6",
+         "url": "",
+         "st": "20 / 20",
+         "tone": "ok"
+        },
+        {
+         "name": "Problem Set 7",
+         "url": "",
+         "st": "17 / 20",
+         "tone": "ok"
+        },
+        {
+         "name": "Problem Set 8",
+         "url": "",
+         "st": "19 / 20",
+         "tone": "ok"
+        },
+        {
+         "name": "Problem Set 9",
+         "url": "",
+         "st": "20 / 20",
+         "tone": "ok"
+        },
+        {
+         "name": "Problem Set 10",
+         "url": "",
+         "st": "19 / 20",
+         "tone": "ok"
+        },
+        {
+         "name": "Problem Set 11",
+         "url": "",
+         "st": "in, not graded",
+         "tone": "mute"
+        }
+       ]
+      },
+      {
+       "name": "Labs",
+       "w": 20,
+       "pct": 84.0,
+       "rule": "",
+       "outside": false,
+       "items": [
+        {
+         "name": "Lab 1 report",
+         "url": "",
+         "st": "9 / 10",
+         "tone": "ok"
+        },
+        {
+         "name": "Lab 2 report",
+         "url": "",
+         "st": "8.5 / 10",
+         "tone": "ok"
+        },
+        {
+         "name": "Lab 3 report",
+         "url": "",
+         "st": "9 / 10",
+         "tone": "ok"
+        },
+        {
+         "name": "Lab 4 report",
+         "url": "",
+         "st": "8 / 10",
+         "tone": "ok"
+        },
+        {
+         "name": "Lab 5 report",
+         "url": "",
+         "st": "in, not graded",
+         "tone": "mute"
+        },
+        {
+         "name": "Lab 6 report",
+         "url": "",
+         "st": "missing",
+         "tone": "bad"
+        }
+       ]
+      },
+      {
+       "name": "Prelims",
+       "w": 20,
+       "pct": 92.0,
+       "rule": "",
+       "outside": false,
+       "items": [
+        {
+         "name": "Prelim 1",
+         "url": "",
+         "st": "88 / 100",
+         "tone": "ok"
+        },
+        {
+         "name": "Prelim 2",
+         "url": "",
+         "st": "96 / 100",
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "name": "Final",
+       "w": 35,
+       "pct": null,
+       "rule": "",
+       "outside": false,
+       "items": []
+      }
+     ]
+    }
+   },
+   {
+    "code": "ECON 210",
+    "short": "ECON",
+    "now": 88.6,
+    "note": "Prelim 2 is Thursday 7:30pm in Rowe 200.",
+    "url": "",
+    "bd": {
+     "short": "ECON",
+     "name": "ECON 210 Markets and Prices",
+     "calc": 88.6,
+     "graded_w": 65,
+     "canvas": null,
+     "canvas_why": "",
+     "cats": [
+      {
+       "name": "Homework",
+       "w": 20,
+       "pct": 94.0,
+       "rule": "",
+       "outside": false,
+       "items": [
+        {
+         "name": "Homework 1",
+         "url": "",
+         "st": "47 / 50",
+         "tone": "ok"
+        },
+        {
+         "name": "Homework 2",
+         "url": "",
+         "st": "45 / 50",
+         "tone": "ok"
+        },
+        {
+         "name": "Homework 3",
+         "url": "",
+         "st": "50 / 50",
+         "tone": "ok"
+        },
+        {
+         "name": "Homework 4",
+         "url": "",
+         "st": "46 / 50",
+         "tone": "ok"
+        },
+        {
+         "name": "Homework 5",
+         "url": "",
+         "st": "44 / 50",
+         "tone": "ok"
+        },
+        {
+         "name": "Homework 6",
+         "url": "",
+         "st": "49 / 50",
+         "tone": "ok"
+        },
+        {
+         "name": "Homework 7",
+         "url": "",
+         "st": "48 / 50",
+         "tone": "ok"
+        },
+        {
+         "name": "Homework 8",
+         "url": "",
+         "st": "43 / 50",
+         "tone": "ok"
+        },
+        {
+         "name": "Homework 9",
+         "url": "",
+         "st": "46 / 50",
+         "tone": "ok"
+        },
+        {
+         "name": "Homework 10",
+         "url": "",
+         "st": "48 / 50",
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "name": "Quizzes",
+       "w": 15,
+       "pct": 86.7,
+       "rule": "",
+       "outside": false,
+       "items": [
+        {
+         "name": "Quiz 3",
+         "url": "",
+         "st": "8 / 10",
+         "tone": "ok"
+        },
+        {
+         "name": "Quiz 4",
+         "url": "",
+         "st": "9 / 10",
+         "tone": "ok"
+        },
+        {
+         "name": "Quiz 5",
+         "url": "",
+         "st": "9 / 10",
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "name": "Prelims",
+       "w": 30,
+       "pct": 84.0,
+       "rule": "",
+       "outside": false,
+       "items": [
+        {
+         "name": "Prelim 1",
+         "url": "",
+         "st": "84 / 100",
+         "tone": "ok"
+        },
+        {
+         "name": "Prelim 2",
+         "url": "",
+         "st": "Thursday",
+         "tone": "mute"
+        }
+       ]
+      },
+      {
+       "name": "Final",
+       "w": 35,
+       "pct": null,
+       "rule": "",
+       "outside": false,
+       "items": []
+      }
+     ]
+    }
+   },
+   {
+    "code": "STATS 120",
+    "short": "STATS",
+    "now": 96.8,
+    "note": "Group final project is due Dec 11.",
+    "url": "",
+    "bd": {
+     "short": "STATS",
+     "name": "STATS 120 Data and Chance",
+     "calc": 96.8,
+     "graded_w": 55,
+     "canvas": null,
+     "canvas_why": "",
+     "cats": [
+      {
+       "name": "Homework",
+       "w": 30,
+       "pct": 98.1,
+       "rule": "",
+       "outside": false,
+       "items": [
+        {
+         "name": "Homework 1",
+         "url": "",
+         "st": "34 / 34",
+         "tone": "ok"
+        },
+        {
+         "name": "Homework 2",
+         "url": "",
+         "st": "46 / 46",
+         "tone": "ok"
+        },
+        {
+         "name": "Homework 3",
+         "url": "",
+         "st": "47 / 48",
+         "tone": "ok"
+        },
+        {
+         "name": "Homework 4",
+         "url": "",
+         "st": "45 / 45",
+         "tone": "ok"
+        },
+        {
+         "name": "Homework 5",
+         "url": "",
+         "st": "46 / 46",
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "name": "Project",
+       "w": 25,
+       "pct": 100.0,
+       "rule": "",
+       "outside": false,
+       "items": [
+        {
+         "name": "Proposal",
+         "url": "",
+         "st": "10 / 10",
+         "tone": "ok"
+        },
+        {
+         "name": "Final project",
+         "url": "",
+         "st": "Dec 11",
+         "tone": "mute"
+        }
+       ]
+      },
+      {
+       "name": "Final",
+       "w": 45,
+       "pct": null,
+       "rule": "",
+       "outside": false,
+       "items": []
+      }
+     ]
+    }
+   },
+   {
+    "code": "CS 111",
+    "short": "CS",
+    "now": 93.2,
+    "note": "",
+    "url": "",
+    "bd": {
+     "short": "CS",
+     "name": "CS 111 Programming with Python",
+     "calc": 93.2,
+     "graded_w": 70,
+     "canvas": null,
+     "canvas_why": "",
+     "cats": [
+      {
+       "name": "Assignments",
+       "w": 50,
+       "pct": 93.2,
+       "rule": "",
+       "outside": false,
+       "items": [
+        {
+         "name": "Assignment 1",
+         "url": "",
+         "st": "100 / 100",
+         "tone": "ok"
+        },
+        {
+         "name": "Assignment 2",
+         "url": "",
+         "st": "95 / 100",
+         "tone": "ok"
+        },
+        {
+         "name": "Assignment 3",
+         "url": "",
+         "st": "98 / 100",
+         "tone": "ok"
+        },
+        {
+         "name": "Assignment 4",
+         "url": "",
+         "st": "88 / 100",
+         "tone": "ok"
+        },
+        {
+         "name": "Assignment 5",
+         "url": "",
+         "st": "92 / 100",
+         "tone": "ok"
+        },
+        {
+         "name": "Assignment 6",
+         "url": "",
+         "st": "100 / 100",
+         "tone": "ok"
+        },
+        {
+         "name": "Assignment 7",
+         "url": "",
+         "st": "76 / 100",
+         "tone": "warn"
+        },
+        {
+         "name": "Assignment 8",
+         "url": "",
+         "st": "95 / 100",
+         "tone": "ok"
+        },
+        {
+         "name": "Assignment 9",
+         "url": "",
+         "st": "97 / 100",
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "name": "Final project",
+       "w": 30,
+       "pct": null,
+       "rule": "",
+       "outside": false,
+       "items": [
+        {
+         "name": "A small web app",
+         "url": "",
+         "st": "Dec 7",
+         "tone": "mute"
+        }
+       ]
+      },
+      {
+       "name": "Participation",
+       "w": 20,
+       "pct": 100.0,
+       "rule": "",
+       "outside": false,
+       "items": [
+        {
+         "name": "Labs",
+         "url": "",
+         "st": "12 / 12",
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "code": "WRIT 105",
+    "short": "WRIT",
+    "now": 89.0,
+    "note": "Essay 4 topic due to Prof. Quist today at noon.",
+    "url": "",
+    "bd": {
+     "short": "WRIT",
+     "name": "WRIT 105 Writing About Place",
+     "calc": 89.0,
+     "graded_w": 100,
+     "canvas": null,
+     "canvas_why": "",
+     "cats": [
+      {
+       "name": "Essays",
+       "w": 70,
+       "pct": 88.0,
+       "rule": "",
+       "outside": false,
+       "items": [
+        {
+         "name": "Essay 1",
+         "url": "",
+         "st": "B+",
+         "tone": "ok"
+        },
+        {
+         "name": "Essay 2",
+         "url": "",
+         "st": "A-",
+         "tone": "ok"
+        },
+        {
+         "name": "Essay 3 draft",
+         "url": "",
+         "st": "in, not graded",
+         "tone": "mute"
+        }
+       ]
+      },
+      {
+       "name": "Participation",
+       "w": 30,
+       "pct": 92.0,
+       "rule": "",
+       "outside": false,
+       "items": [
+        {
+         "name": "Seminar",
+         "url": "",
+         "st": "92 / 100",
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "code": "PSYCH 101",
+    "short": "PSYCH",
+    "now": 71.5,
+    "note": "Quiz 10 shows missing. Two more misses drop the quiz average below 70.",
+    "url": "",
+    "bd": {
+     "short": "PSYCH",
+     "name": "PSYCH 101 Mind and Behavior",
+     "calc": 71.5,
+     "graded_w": 30,
+     "canvas": null,
+     "canvas_why": "",
+     "cats": [
+      {
+       "name": "Quizzes",
+       "w": 30,
+       "pct": 71.5,
+       "rule": "No drops",
+       "outside": false,
+       "items": [
+        {
+         "name": "Quiz 1",
+         "url": "",
+         "st": "8 / 10",
+         "tone": "ok"
+        },
+        {
+         "name": "Quiz 2",
+         "url": "",
+         "st": "7 / 10",
+         "tone": "ok"
+        },
+        {
+         "name": "Quiz 3",
+         "url": "",
+         "st": "9 / 10",
+         "tone": "ok"
+        },
+        {
+         "name": "Quiz 4",
+         "url": "",
+         "st": "6 / 10",
+         "tone": "warn"
+        },
+        {
+         "name": "Quiz 5",
+         "url": "",
+         "st": "8 / 10",
+         "tone": "ok"
+        },
+        {
+         "name": "Quiz 6",
+         "url": "",
+         "st": "7 / 10",
+         "tone": "ok"
+        },
+        {
+         "name": "Quiz 7",
+         "url": "",
+         "st": "5 / 10",
+         "tone": "warn"
+        },
+        {
+         "name": "Quiz 8",
+         "url": "",
+         "st": "9 / 10",
+         "tone": "ok"
+        },
+        {
+         "name": "Quiz 9",
+         "url": "",
+         "st": "9 / 10",
+         "tone": "ok"
+        },
+        {
+         "name": "Quiz 10",
+         "url": "",
+         "st": "missing",
+         "tone": "bad"
+        }
+       ]
+      },
+      {
+       "name": "Final",
+       "w": 50,
+       "pct": null,
+       "rule": "",
+       "outside": false,
+       "items": []
+      },
+      {
+       "name": "Study credits",
+       "w": 20,
+       "pct": null,
+       "rule": "",
+       "outside": false,
+       "items": [
+        {
+         "name": "Credits",
+         "url": "",
+         "st": "2 of 5",
+         "tone": "warn"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "news": [
+  {
+   "id": "n1",
+   "title": "Small teams are shipping with AI agents",
+   "why": "Three-person startups now ship what took twenty, and the bottleneck moved to knowing what to build. Worth ten minutes before your Monday coffee chat.",
+   "source": "Newsletter",
+   "url": "https://en.wikipedia.org/wiki/Intelligent_agent",
+   "image": ""
+  }
+ ],
+ "tenpoint_pick": {
+  "n": 3,
+  "head": "Why rents rise faster near new transit",
+  "line": "New train lines lift rents within a mile in the first two years, which is the exact question your rent price model asks.",
+  "url": "https://www.wsj.com/newsletters/the-10-point",
+  "date": "2026-11-29",
+  "today_url": "https://www.wsj.com/newsletters/the-10-point"
+ },
+ "edge_e": [
+  {
+   "id": "edge-1",
+   "line": "Try a notebook model for the STATS project: it writes the first chart from your data in one prompt.",
+   "url": "https://en.wikipedia.org/wiki/Notebook_interface"
+  }
+ ],
+ "digest_url": "?tab=oracle",
+ "scanners": [
+  {
+   "id": "fix-campus",
+   "label": "Campus events",
+   "status": "ok",
+   "last": "2026-11-28T21:00:00"
+  },
+  {
+   "id": "fix-jobs",
+   "label": "Job board",
+   "status": "ok",
+   "last": "2026-11-27T13:20:00"
+  },
+  {
+   "id": "fix-club",
+   "label": "Club calendar",
+   "status": "ok",
+   "last": "2026-11-26T09:00:00"
+  }
+ ],
+ "bot_lights": [
+  {
+   "id": "bot-inbox",
+   "label": "Inbox bot",
+   "status": "ok",
+   "last": "2026-11-29T08:01:00"
+  },
+  {
+   "id": "bot-files",
+   "label": "School files",
+   "status": "ok",
+   "last": "2026-11-29T08:02:00"
+  },
+  {
+   "id": "bot-events",
+   "label": "Events to calendar",
+   "status": "ok",
+   "last": "2026-11-28T21:00:00"
+  },
+  {
+   "id": "bot-tracker",
+   "label": "Tracker",
+   "status": "ok",
+   "last": "2026-11-29T08:02:00"
+  }
+ ],
+ "archive": {
+  "days": [
+   {
+    "day": "2026-11-29",
+    "items": [
+     {
+      "id": "arc-0-0",
+      "title": "Hack night sign-up",
+      "why": "",
+      "section": "do",
+      "source": "School sync",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-11-29T19:13:00",
+      "day": "2026-11-29"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-28",
+    "items": [
+     {
+      "id": "arc-1-0",
+      "title": "Hack night sign-up",
+      "why": "",
+      "section": "do",
+      "source": "School sync",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-11-28T16:05:00",
+      "day": "2026-11-28"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-27",
+    "items": [
+     {
+      "id": "arc-2-0",
+      "title": "Update the portfolio header",
+      "why": "",
+      "section": "events",
+      "source": "Gmail",
+      "url": "",
+      "status": "seen",
+      "at": "2026-11-27T14:37:00",
+      "day": "2026-11-27"
+     },
+     {
+      "id": "arc-2-1",
+      "title": "Library hold: river essays",
+      "why": "",
+      "section": "events",
+      "source": "Calendar",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-11-27T16:37:00",
+      "day": "2026-11-27"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-26",
+    "items": [
+     {
+      "id": "arc-3-0",
+      "title": "Book office hours, STATS",
+      "why": "",
+      "section": "school",
+      "source": "Slack",
+      "url": "",
+      "status": "done",
+      "at": "2026-11-26T10:51:00",
+      "day": "2026-11-26"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-25",
+    "items": [
+     {
+      "id": "arc-4-0",
+      "title": "Campus job fair",
+      "why": "",
+      "section": "events",
+      "source": "Calendar",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-11-25T20:33:00",
+      "day": "2026-11-25"
+     },
+     {
+      "id": "arc-4-1",
+      "title": "Group chat: STATS project roles",
+      "why": "",
+      "section": "school",
+      "source": "Slack",
+      "url": "",
+      "status": "done",
+      "at": "2026-11-25T15:23:00",
+      "day": "2026-11-25"
+     },
+     {
+      "id": "arc-4-2",
+      "title": "Group chat: STATS project roles",
+      "why": "",
+      "section": "do",
+      "source": "Calendar",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-11-25T20:05:00",
+      "day": "2026-11-25"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-24",
+    "items": [
+     {
+      "id": "arc-5-0",
+      "title": "Pay the club dues",
+      "why": "",
+      "section": "do",
+      "source": "Calendar",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-24T16:38:00",
+      "day": "2026-11-24"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-20",
+    "items": [
+     {
+      "id": "arc-9-0",
+      "title": "Group chat: STATS project roles",
+      "why": "",
+      "section": "needs",
+      "source": "Slack",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-20T20:17:00",
+      "day": "2026-11-20"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-19",
+    "items": [
+     {
+      "id": "arc-10-0",
+      "title": "Reply to the climbing club treasurer",
+      "why": "",
+      "section": "needs",
+      "source": "Slack",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-19T21:02:00",
+      "day": "2026-11-19"
+     },
+     {
+      "id": "arc-10-1",
+      "title": "Pay the club dues",
+      "why": "",
+      "section": "school",
+      "source": "Slack",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-11-19T09:01:00",
+      "day": "2026-11-19"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-16",
+    "items": [
+     {
+      "id": "arc-13-0",
+      "title": "Pay the club dues",
+      "why": "",
+      "section": "needs",
+      "source": "School sync",
+      "url": "",
+      "status": "done",
+      "at": "2026-11-16T21:38:00",
+      "day": "2026-11-16"
+     },
+     {
+      "id": "arc-13-1",
+      "title": "Coffee with Theo",
+      "why": "",
+      "section": "needs",
+      "source": "Gmail",
+      "url": "",
+      "status": "done",
+      "at": "2026-11-16T12:20:00",
+      "day": "2026-11-16"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-15",
+    "items": [
+     {
+      "id": "arc-14-0",
+      "title": "Book office hours, STATS",
+      "why": "",
+      "section": "do",
+      "source": "School sync",
+      "url": "",
+      "status": "seen",
+      "at": "2026-11-15T15:54:00",
+      "day": "2026-11-15"
+     },
+     {
+      "id": "arc-14-1",
+      "title": "BIO lab safety form",
+      "why": "",
+      "section": "events",
+      "source": "Slack",
+      "url": "",
+      "status": "seen",
+      "at": "2026-11-15T10:02:00",
+      "day": "2026-11-15"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-14",
+    "items": [
+     {
+      "id": "arc-15-0",
+      "title": "Pay the club dues",
+      "why": "",
+      "section": "do",
+      "source": "Gmail",
+      "url": "",
+      "status": "done",
+      "at": "2026-11-14T12:50:00",
+      "day": "2026-11-14"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-13",
+    "items": [
+     {
+      "id": "arc-16-0",
+      "title": "Cafe schedule for December",
+      "why": "",
+      "section": "needs",
+      "source": "Gmail",
+      "url": "",
+      "status": "done",
+      "at": "2026-11-13T10:20:00",
+      "day": "2026-11-13"
+     },
+     {
+      "id": "arc-16-1",
+      "title": "Update the portfolio header",
+      "why": "",
+      "section": "do",
+      "source": "Slack",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-13T17:37:00",
+      "day": "2026-11-13"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-12",
+    "items": [
+     {
+      "id": "arc-17-0",
+      "title": "Update the portfolio header",
+      "why": "",
+      "section": "do",
+      "source": "School sync",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-12T13:16:00",
+      "day": "2026-11-12"
+     },
+     {
+      "id": "arc-17-1",
+      "title": "Pick up the textbook",
+      "why": "",
+      "section": "do",
+      "source": "Calendar",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-11-12T14:10:00",
+      "day": "2026-11-12"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-11",
+    "items": [
+     {
+      "id": "arc-18-0",
+      "title": "Book office hours, STATS",
+      "why": "",
+      "section": "school",
+      "source": "Gmail",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-11-11T19:58:00",
+      "day": "2026-11-11"
+     },
+     {
+      "id": "arc-18-1",
+      "title": "Book office hours, STATS",
+      "why": "",
+      "section": "do",
+      "source": "Slack",
+      "url": "",
+      "status": "seen",
+      "at": "2026-11-11T09:59:00",
+      "day": "2026-11-11"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-10",
+    "items": [
+     {
+      "id": "arc-19-0",
+      "title": "Group chat: STATS project roles",
+      "why": "",
+      "section": "events",
+      "source": "Slack",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-11-10T09:59:00",
+      "day": "2026-11-10"
+     },
+     {
+      "id": "arc-19-1",
+      "title": "Pick up the textbook",
+      "why": "",
+      "section": "do",
+      "source": "Gmail",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-11-10T13:20:00",
+      "day": "2026-11-10"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-09",
+    "items": [
+     {
+      "id": "arc-20-0",
+      "title": "Book office hours, STATS",
+      "why": "",
+      "section": "needs",
+      "source": "Gmail",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-09T10:21:00",
+      "day": "2026-11-09"
+     },
+     {
+      "id": "arc-20-1",
+      "title": "Book office hours, STATS",
+      "why": "",
+      "section": "do",
+      "source": "Slack",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-11-09T16:56:00",
+      "day": "2026-11-09"
+     },
+     {
+      "id": "arc-20-2",
+      "title": "BIO lab safety form",
+      "why": "",
+      "section": "needs",
+      "source": "Slack",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-09T14:26:00",
+      "day": "2026-11-09"
+     },
+     {
+      "id": "arc-20-3",
+      "title": "Book office hours, STATS",
+      "why": "",
+      "section": "school",
+      "source": "Gmail",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-09T17:53:00",
+      "day": "2026-11-09"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-08",
+    "items": [
+     {
+      "id": "arc-21-0",
+      "title": "Pay the club dues",
+      "why": "",
+      "section": "school",
+      "source": "Calendar",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-11-08T09:20:00",
+      "day": "2026-11-08"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-07",
+    "items": [
+     {
+      "id": "arc-22-0",
+      "title": "ECON practice quiz",
+      "why": "",
+      "section": "do",
+      "source": "Slack",
+      "url": "",
+      "status": "done",
+      "at": "2026-11-07T18:57:00",
+      "day": "2026-11-07"
+     },
+     {
+      "id": "arc-22-1",
+      "title": "Update the portfolio header",
+      "why": "",
+      "section": "school",
+      "source": "School sync",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-07T09:16:00",
+      "day": "2026-11-07"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-06",
+    "items": [
+     {
+      "id": "arc-23-0",
+      "title": "Book office hours, STATS",
+      "why": "",
+      "section": "events",
+      "source": "School sync",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-06T11:59:00",
+      "day": "2026-11-06"
+     },
+     {
+      "id": "arc-23-1",
+      "title": "Book office hours, STATS",
+      "why": "",
+      "section": "do",
+      "source": "School sync",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-06T14:57:00",
+      "day": "2026-11-06"
+     },
+     {
+      "id": "arc-23-2",
+      "title": "BIO lab safety form",
+      "why": "",
+      "section": "do",
+      "source": "Calendar",
+      "url": "",
+      "status": "seen",
+      "at": "2026-11-06T18:01:00",
+      "day": "2026-11-06"
+     },
+     {
+      "id": "arc-23-3",
+      "title": "ECON practice quiz",
+      "why": "",
+      "section": "events",
+      "source": "Slack",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-11-06T08:50:00",
+      "day": "2026-11-06"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-05",
+    "items": [
+     {
+      "id": "arc-24-0",
+      "title": "Library hold: river essays",
+      "why": "",
+      "section": "events",
+      "source": "Slack",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-05T14:02:00",
+      "day": "2026-11-05"
+     },
+     {
+      "id": "arc-24-1",
+      "title": "Pick up the textbook",
+      "why": "",
+      "section": "school",
+      "source": "Calendar",
+      "url": "",
+      "status": "seen",
+      "at": "2026-11-05T10:53:00",
+      "day": "2026-11-05"
+     },
+     {
+      "id": "arc-24-2",
+      "title": "BIO lab safety form",
+      "why": "",
+      "section": "school",
+      "source": "Slack",
+      "url": "",
+      "status": "seen",
+      "at": "2026-11-05T17:05:00",
+      "day": "2026-11-05"
+     },
+     {
+      "id": "arc-24-3",
+      "title": "Group chat: STATS project roles",
+      "why": "",
+      "section": "do",
+      "source": "School sync",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-05T10:13:00",
+      "day": "2026-11-05"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-04",
+    "items": [
+     {
+      "id": "arc-25-0",
+      "title": "Hack night sign-up",
+      "why": "",
+      "section": "school",
+      "source": "Calendar",
+      "url": "",
+      "status": "seen",
+      "at": "2026-11-04T08:04:00",
+      "day": "2026-11-04"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-03",
+    "items": [
+     {
+      "id": "arc-26-0",
+      "title": "Cafe schedule for December",
+      "why": "",
+      "section": "needs",
+      "source": "Gmail",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-03T13:18:00",
+      "day": "2026-11-03"
+     },
+     {
+      "id": "arc-26-1",
+      "title": "Group chat: STATS project roles",
+      "why": "",
+      "section": "needs",
+      "source": "Gmail",
+      "url": "",
+      "status": "done",
+      "at": "2026-11-03T14:58:00",
+      "day": "2026-11-03"
+     },
+     {
+      "id": "arc-26-2",
+      "title": "Update the portfolio header",
+      "why": "",
+      "section": "needs",
+      "source": "Slack",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-03T11:11:00",
+      "day": "2026-11-03"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-02",
+    "items": [
+     {
+      "id": "arc-27-0",
+      "title": "Group chat: STATS project roles",
+      "why": "",
+      "section": "events",
+      "source": "Gmail",
+      "url": "",
+      "status": "seen",
+      "at": "2026-11-02T19:23:00",
+      "day": "2026-11-02"
+     },
+     {
+      "id": "arc-27-1",
+      "title": "Hack night sign-up",
+      "why": "",
+      "section": "do",
+      "source": "Calendar",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-11-02T16:04:00",
+      "day": "2026-11-02"
+     }
+    ]
+   },
+   {
+    "day": "2026-10-31",
+    "items": [
+     {
+      "id": "arc-29-0",
+      "title": "Cafe schedule for December",
+      "why": "",
+      "section": "school",
+      "source": "Calendar",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-10-31T17:48:00",
+      "day": "2026-10-31"
+     }
+    ]
+   }
+  ]
+ },
+ "activity_bots": [
+  {
+   "d": "2026-10-29",
+   "n": 0
+  },
+  {
+   "d": "2026-10-27",
+   "n": 12
+  },
+  {
+   "d": "2026-10-26",
+   "n": 18
+  },
+  {
+   "d": "2026-10-25",
+   "n": 0
+  },
+  {
+   "d": "2026-10-24",
+   "n": 0
+  },
+  {
+   "d": "2026-10-23",
+   "n": 3
+  },
+  {
+   "d": "2026-10-22",
+   "n": 6
+  },
+  {
+   "d": "2026-10-21",
+   "n": 18
+  },
+  {
+   "d": "2026-10-19",
+   "n": 15
+  },
+  {
+   "d": "2026-10-18",
+   "n": 6
+  },
+  {
+   "d": "2026-10-17",
+   "n": 12
+  },
+  {
+   "d": "2026-10-16",
+   "n": 9
+  },
+  {
+   "d": "2026-10-15",
+   "n": 15
+  },
+  {
+   "d": "2026-10-14",
+   "n": 6
+  },
+  {
+   "d": "2026-10-12",
+   "n": 0
+  },
+  {
+   "d": "2026-10-11",
+   "n": 9
+  },
+  {
+   "d": "2026-10-10",
+   "n": 12
+  },
+  {
+   "d": "2026-10-09",
+   "n": 0
+  },
+  {
+   "d": "2026-10-08",
+   "n": 9
+  },
+  {
+   "d": "2026-10-06",
+   "n": 3
+  },
+  {
+   "d": "2026-10-04",
+   "n": 12
+  },
+  {
+   "d": "2026-10-03",
+   "n": 9
+  },
+  {
+   "d": "2026-10-02",
+   "n": 18
+  },
+  {
+   "d": "2026-10-01",
+   "n": 15
+  },
+  {
+   "d": "2026-09-30",
+   "n": 9
+  },
+  {
+   "d": "2026-09-29",
+   "n": 12
+  },
+  {
+   "d": "2026-09-28",
+   "n": 9
+  },
+  {
+   "d": "2026-09-26",
+   "n": 6
+  },
+  {
+   "d": "2026-09-25",
+   "n": 3
+  },
+  {
+   "d": "2026-09-23",
+   "n": 18
+  },
+  {
+   "d": "2026-09-17",
+   "n": 12
+  },
+  {
+   "d": "2026-09-16",
+   "n": 15
+  },
+  {
+   "d": "2026-09-14",
+   "n": 9
+  },
+  {
+   "d": "2026-09-13",
+   "n": 0
+  },
+  {
+   "d": "2026-09-12",
+   "n": 12
+  },
+  {
+   "d": "2026-09-11",
+   "n": 6
+  },
+  {
+   "d": "2026-09-10",
+   "n": 12
+  },
+  {
+   "d": "2026-09-09",
+   "n": 3
+  },
+  {
+   "d": "2026-09-08",
+   "n": 9
+  },
+  {
+   "d": "2026-09-07",
+   "n": 9
+  },
+  {
+   "d": "2026-09-06",
+   "n": 18
+  },
+  {
+   "d": "2026-09-03",
+   "n": 18
+  },
+  {
+   "d": "2026-09-02",
+   "n": 6
+  },
+  {
+   "d": "2026-08-31",
+   "n": 15
+  },
+  {
+   "d": "2026-08-30",
+   "n": 0
+  },
+  {
+   "d": "2026-08-29",
+   "n": 6
+  },
+  {
+   "d": "2026-08-28",
+   "n": 0
+  },
+  {
+   "d": "2026-08-27",
+   "n": 0
+  },
+  {
+   "d": "2026-08-26",
+   "n": 6
+  },
+  {
+   "d": "2026-08-25",
+   "n": 3
+  },
+  {
+   "d": "2026-08-24",
+   "n": 12
+  },
+  {
+   "d": "2026-08-20",
+   "n": 12
+  },
+  {
+   "d": "2026-08-19",
+   "n": 3
+  },
+  {
+   "d": "2026-08-18",
+   "n": 12
+  },
+  {
+   "d": "2026-08-17",
+   "n": 6
+  },
+  {
+   "d": "2026-08-15",
+   "n": 6
+  },
+  {
+   "d": "2026-08-14",
+   "n": 0
+  },
+  {
+   "d": "2026-08-13",
+   "n": 6
+  },
+  {
+   "d": "2026-08-11",
+   "n": 12
+  },
+  {
+   "d": "2026-08-10",
+   "n": 9
+  },
+  {
+   "d": "2026-08-09",
+   "n": 15
+  },
+  {
+   "d": "2026-08-08",
+   "n": 12
+  },
+  {
+   "d": "2026-08-07",
+   "n": 9
+  },
+  {
+   "d": "2026-08-06",
+   "n": 6
+  },
+  {
+   "d": "2026-08-05",
+   "n": 6
+  },
+  {
+   "d": "2026-08-04",
+   "n": 12
+  },
+  {
+   "d": "2026-08-03",
+   "n": 12
+  },
+  {
+   "d": "2026-08-02",
+   "n": 6
+  },
+  {
+   "d": "2026-08-01",
+   "n": 3
+  },
+  {
+   "d": "2026-07-31",
+   "n": 6
+  },
+  {
+   "d": "2026-07-30",
+   "n": 6
+  },
+  {
+   "d": "2026-07-28",
+   "n": 0
+  },
+  {
+   "d": "2026-07-27",
+   "n": 3
+  }
+ ],
+ "week_heads_up": "Thursday's ECON Prelim 2 is in Rowe 200 at 7:30pm. Two practice exams before then, one tonight.",
+ "tomorrow_heads_up": "The Fernway application closes at 5pm, and STATS office hours start at 4:30. Submit before you walk over."
+}
