@@ -8,18 +8,20 @@ you are drifting.** For founders, students and operators who are not engineers.
 
 ![What Claude reads on every message, then the dashboard, in the demo](docs/img/demo.gif)
 
-## Why I built it
+## What I was looking for
 
-In summer 2026 I was building my first startup, and I pushed the launch back a week, every week, for
-months. Feature creep and rabbit holes: work that felt productive and would never get a single user.
+An AI that already knows me when a chat starts: my goals for this week and for the year, my projects,
+my school files, how I like to work. No pasting context, no re-explaining.
 
-I wanted an AI that knew my goals and my full context, so it could tell a bad detour from a good
-one. A plain goal checker gets this wrong. A quick side build for my fraternity, an alumni database,
-turned into databases for several Greek chapters at Cornell, a real tool people use. A checker that
-only compared tasks to my goal list would have flagged it as drift. Something that knew the whole
-picture would have seen it feed the goal.
+One that steers me back the moment I drift into a rabbit hole, and offers something better to do right
+then. But it has to know me well enough to tell a bad detour from a good one. A side build that looks
+like drift can be the best use of my week, and a plain goal checker can't see that.
 
-So I built that for myself in Claude Code, used it every day, and this is the version anyone can load.
+And zero upkeep. It files things itself, learns how I work as I use it, and tells me what I need to
+hear and no more.
+
+I built that for myself in Claude Code and use it every day. This is the version anyone can set up in
+five minutes. Everyone works differently, so it learns your style instead of forcing mine.
 
 ## Who it is for
 
