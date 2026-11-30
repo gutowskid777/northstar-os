@@ -6,7 +6,7 @@
 **A ready-made setup for Claude Code that knows your goals and your full context, and tells you when
 you are drifting.** For founders, students and operators who are not engineers.
 
-![What Claude reads on every message, then the dashboard, in the demo](docs/img/demo.gif)
+![A Claude Code chat that knows the day and flags a detour, then the HQ page, in the demo](docs/img/demo.gif)
 
 ## What I was looking for
 
@@ -71,6 +71,12 @@ both only read your files and print a few lines.
 **See it first, with made-up data:** `python3 serve.py --demo`, then open http://127.0.0.1:8000.
 Demo mode writes nothing.
 
+The dashboard is HQ, the page I open every morning, with the same code and a made-up student's week
+in place of mine: what to do now, the week, school, and a status bar for every job. Tabs for
+Oracle (one thing to look into each week) and the assignment tracker.
+
+![HQ, in the demo](docs/img/hq.png)
+
 ## Optional packs
 
 The core works alone. Each pack installs in its own step, says what it will read first, and can be
@@ -81,7 +87,7 @@ added any time.
 | Student | Reads your Canvas and Gradescope once, in your own signed-in Chrome, and files every class: lecture files, homework, readings, every due date on one tracker. Files your Voice Memos lecture recordings and their transcripts under the right class, with short notes, and helps you study for exams | `/school` |
 | Connect | Uses the Gmail, Google Calendar and Slack you already linked to Claude: who is waiting on you, your week with clashes, school notices, and an optional voice profile from your sent mail so drafts sound like you | `/connect` |
 | Footprint | A knowledge brain of people, projects, decisions and a timeline, built from your own files, Claude chats and, on a Mac, Notes and iMessage. Stays on your machine | `/footprint` |
-| Dashboard | Your own local page, built from the tiles you pick | `/dashboard` |
+| Dashboard | HQ, a local page with your day, your week, school and every job's status, plus the tracker. You pick what sits on top | `/dashboard` |
 
 Nothing ever submits, sends, clicks a submit button or types a password. Reading is the only standing
 permission. Exactly what each pack reads: [docs/privacy.md](docs/privacy.md).
@@ -101,7 +107,7 @@ brain/
   tools/              The hook, the guards, the folder check, the run log
 packs/                student, connect, footprint
 projects/<name>/      Your projects, each with a context.md
-dashboard/  serve.py  The local dashboard (one HTML file, one Python file)
+dashboard/  serve.py  HQ, the local dashboard (one page, filled from your files on each load)
 example/              A made-up user's filled-in brain, to see what good looks like
 ```
 

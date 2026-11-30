@@ -102,6 +102,10 @@ tab reads `dashboard/data/hq/oracle.json`; the demo's copies in `dashboard/demo/
 the same-origin check, the `Content-Type` requirement, and the atomic save with a backup. Another
 port: `python3 serve.py --port 8123`.
 
+![The Bots widget: one bar per job, 30 days](img/status.png)
+
+![The Oracle tab, in the demo](img/oracle.png)
+
 ## Updating from upstream
 
 If you kept the original project as a remote named `upstream` (setup suggests this), you can pull its
