@@ -11,7 +11,10 @@ no virtualenv. `python3 -m http.server` will not work in its place: it 501s on P
 every write from the dashboard would silently fail.
 
 WHAT IT SERVES
-  dashboard/            the only static root. index.html and nothing above it.
+  /  and /index.html    the HQ page: dashboard/hq/template.html filled with your data by
+                        dashboard/hq/build.py on every load (tabs HQ, Oracle, Tracker).
+                        ?now=2026-11-29T09:00 bakes it as if it were that moment.
+  dashboard/            the only static root, nothing above it.
   /api/*                explicit JSON routes. Most read and write dashboard/data/;
                         /api/queue reads and writes brain/queue.json, which is THE queue
                         for the whole system and must not be forked into a second copy.
@@ -24,8 +27,10 @@ WHAT IT SERVES
   POST /api/tracker     {"items": [rows to add or change], "classes": [optional]}.
                         Rows not sent are kept. Changed rows get user_touched: true.
   GET  /api/runs        dashboard/data/runs.json (written by brain/tools/runlog.py)
-  GET  /api/layout      dashboard/data/layout.json, or the default tile list
-  POST /api/layout      {"tiles": [...]} with known tile ids only
+  GET|POST /api/state/<a>/<b>   the page's own saved state, one JSON doc each: state/actions (taps),
+                        state/layout (widget order, pins, archived), state/oracle (Oracle taps)
+                        in dashboard/data/state/. tracker/state is the Tracker tab: it reads
+                        dashboard/data/tracker.json and saves its edits back into that file.
   GET|POST /api/queue, /api/projects, /api/life, /api/archive-project; GET /api/health
 
   brain/ is NOT a static root. `GET /brain/queue.json` 404s. It is reachable only
@@ -58,9 +63,11 @@ import shutil
 import sys
 from datetime import date, datetime, timedelta
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
 ROOT       = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(ROOT, 'dashboard', 'hq'))
+import build as hq_build  # noqa: E402  the HQ page's data (dashboard/hq/build.py)
 STATIC_DIR = os.path.join(ROOT, 'dashboard')
 DATA_DIR   = os.path.join(STATIC_DIR, 'data')
 DEMO_DIR   = os.path.join(STATIC_DIR, 'demo')
@@ -74,9 +81,9 @@ BLOCKED_NAMES    = {'credentials.md'}
 BLOCKED_DIRS     = {'_trash', 'node_modules'}
 BLOCKED_SUFFIXES = ('.bak', '.tmp')   # save_json's own artifacts are not public
 
-# The tiles the page knows how to draw (contract C6). layout.json may list only these.
-TILES = ('move', 'due', 'week', 'needs_you', 'school_news', 'queue', 'projects', 'status')
-DEFAULT_TILES = list(TILES)
+# The HQ page's saved docs (window.claude.use("db") in dashboard/hq/template.html). Anything else 404s.
+STATE_DOCS = {'state/actions', 'state/layout', 'state/oracle', 'tracker/state'}
+DEMO_STATE = {}   # demo mode keeps taps in memory only: a restart wipes them
 
 # Tracker rules (contract C4). No grades and no GPA, so no field for either.
 TRACKER_TYPES    = {'homework', 'exam', 'quiz', 'reading', 'project', 'other'}
@@ -101,7 +108,7 @@ class Paths:
         self.life      = os.path.join(base, 'life-data.json')
         self.tracker   = os.path.join(base, 'tracker.json')
         self.runs      = os.path.join(base, 'runs.json')
-        self.layout    = os.path.join(base, 'layout.json')
+        self.state     = os.path.join(DATA_DIR, 'state')
         self.today_dir = os.path.join(base, 'today')
 
 
@@ -151,12 +158,14 @@ def save_json(path, data):
 
 
 # ---- demo dates ---------------------------------------------------------------------------
-# The demo files are written as of one day (_anchor below). So the demo never goes stale, every
-# date in them is moved forward to today when served: by whole days for calendar, tracker and
-# news, and by whole weeks for the run log, so a weekly job keeps its weekday. Runs that would
-# land in the future are dropped, which is also what a real week looks like early on.
+# The demo files are written as of one week (DEMO_ANCHOR below). So the demo never goes stale, every
+# date in them is moved forward by whole weeks to the current week, so every weekday stays a
+# weekday and a Sunday stays a Sunday. Runs that would land in the future are dropped, which is
+# also what a real week looks like early on.
 
-DEMO_ANCHOR = date(2026, 11, 18)
+# The demo data is written for the week of Sunday 2026-11-29. It moves by whole weeks to the current
+# week, so a Tuesday in the data is still a Tuesday on your screen.
+DEMO_ANCHOR = date(2026, 11, 29)
 _DATE_PREFIX = re.compile(r'^(\d{4}-\d{2}-\d{2})(.*)$')
 
 
@@ -177,19 +186,19 @@ def _shift(value, days):
     return value
 
 
-def demo_shift(data, path):
+def demo_shift(data, path, now=None):
     if not P.demo:
         return data
-    today = date.today()
+    now = now or datetime.now()
+    today = now.date()
+    monday_anchor = DEMO_ANCHOR - timedelta(days=DEMO_ANCHOR.weekday())
+    monday_today = today - timedelta(days=today.weekday())
+    data = _shift(data, (monday_today - monday_anchor).days)
     if os.path.basename(path) == 'runs.json':
-        monday_anchor = DEMO_ANCHOR - timedelta(days=DEMO_ANCHOR.weekday())
-        monday_today = today - timedelta(days=today.weekday())
-        data = _shift(data, (monday_today - monday_anchor).days)
-        now = datetime.now().isoformat(timespec='seconds')
+        stamp = now.isoformat(timespec='seconds')
         for job in (data.get('jobs') or {}).values():
-            job['runs'] = [r for r in job.get('runs', []) if str(r.get('at', '')) <= now]
-        return data
-    return _shift(data, (today - DEMO_ANCHOR).days)
+            job['runs'] = [r for r in job.get('runs', []) if str(r.get('at', '')) <= stamp]
+    return data
 
 
 # ---- brain files read by /api/today --------------------------------------------------------
@@ -442,15 +451,10 @@ class Handler(SimpleHTTPRequestHandler):
     def do_GET(self):
         path = urlsplit(self.path).path
         try:
-            if path == '/':
-                # Directory listings are off, so '/' would 404. Send it to the dashboard,
-                # keeping any ?theme= so a link to the dark page stays dark.
-                query = urlsplit(self.path).query
-                self.send_response(302)
-                self.send_header('Location', '/index.html' + ('?' + query if query else ''))
-                self.send_header('Content-Length', '0')
-                self.end_headers()
-                return
+            if path in ('/', '/index.html'):
+                return self._send_page()
+            if path.startswith('/api/state/'):
+                return self._send_json(200, self._state_get(path[len('/api/state/'):]))
             if path == '/api/health':
                 return self._send_json(200, {'ok': True, 'demo': P.demo,
                                              'data_dir': 'dashboard/demo' if P.demo else 'dashboard/data',
@@ -461,12 +465,6 @@ class Handler(SimpleHTTPRequestHandler):
                 return self._send_json(200, load_json(P.tracker))
             if path == '/api/runs':
                 return self._send_json(200, load_json(P.runs))
-            if path == '/api/layout':
-                layout = load_json(P.layout, {'tiles': DEFAULT_TILES, 'default': True})
-                tiles = [t for t in layout.get('tiles', []) if t in TILES] if isinstance(layout, dict) else []
-                return self._send_json(200, {'tiles': tiles or DEFAULT_TILES, 'known': list(TILES),
-                                             'default': bool(layout.get('default')) if isinstance(layout, dict) else True,
-                                             'updated': layout.get('updated') if isinstance(layout, dict) else None})
             if path == '/api/projects':
                 return self._send_json(200, load_json(P.projects, []))
             if path == '/api/queue':
@@ -493,11 +491,12 @@ class Handler(SimpleHTTPRequestHandler):
             '/api/archive-project': self._handle_archive_project,
             '/api/life': self._handle_post_life,
             '/api/tracker': self._handle_write_tracker,
-            '/api/layout': self._handle_write_layout,
         }
         try:
             if path in routes:
                 routes[path]()
+            elif path.startswith('/api/state/'):
+                self._state_post(path[len('/api/state/'):])
             elif path.startswith('/api/life/'):
                 # Same as PATCH, for clients that cannot send one.
                 self._handle_patch_life(path[len('/api/life/'):])
@@ -587,21 +586,58 @@ class Handler(SimpleHTTPRequestHandler):
         save_json(P.tracker, doc)
         self._send_json(200, {'ok': True, 'added': added, 'changed': changed, 'count': len(doc['items'])})
 
-    def _handle_write_layout(self):
-        """POST /api/layout: body {"tiles": [...]} with known tile ids, no repeats."""
-        body = self._read_body()
-        if not isinstance(body, dict) or not isinstance(body.get('tiles'), list) or not body['tiles']:
-            raise BadRequest(400, 'expected {"tiles": [tile ids]} with at least one tile')
-        tiles = body['tiles']
-        unknown = [t for t in tiles if t not in TILES]
-        if unknown:
-            raise BadRequest(400, f'unknown tile(s) {unknown}; known tiles are {list(TILES)}')
-        if len(set(tiles)) != len(tiles):
-            raise BadRequest(400, 'each tile may appear once')
+    def _send_page(self):
+        """The HQ page, baked now from the current files (dashboard/hq/build.py)."""
+        q = parse_qs(urlsplit(self.path).query)
+        now = None
+        if q.get('now'):
+            try:
+                now = datetime.fromisoformat(q['now'][0])
+            except ValueError:
+                raise BadRequest(400, 'now must look like 2026-11-29T09:00')
+        acted = (self._state_get('state/actions') or {}).get('acted')
+        html = hq_build.bake(P, now=now, shift=lambda d, p: demo_shift(d, p, now), acted=acted).encode()
+        self.send_response(200)
+        self.send_header('Content-Type', 'text/html; charset=utf-8')
+        self.send_header('Content-Length', len(html))
+        self.send_header('Cache-Control', 'no-store')
+        self.end_headers()
+        self.wfile.write(html)
+
+    def _state_path(self, doc):
+        if doc not in STATE_DOCS:
+            raise BadRequest(404, 'Not found')
+        return os.path.join(P.state, doc.replace('/', '--') + '.json')
+
+    def _state_get(self, doc):
+        """GET /api/state/<doc>: the saved doc, or null before the first save."""
+        path = self._state_path(doc)
         if P.demo:
-            return self._demo_noop()
-        save_json(P.layout, {'tiles': tiles, 'updated': datetime.now().isoformat(timespec='seconds')})
-        self._send_json(200, {'ok': True, 'tiles': tiles})
+            return DEMO_STATE.get(doc)
+        if doc == 'tracker/state':
+            tracker = load_json(P.tracker, None) if os.path.exists(P.tracker) else None
+            return {'state': hq_build.tracker_to_e(tracker)} if tracker else None
+        return load_json(path, None) if os.path.exists(path) else None
+
+    def _state_post(self, doc):
+        """POST /api/state/<doc>: replace the doc. tracker/state is written into tracker.json, never dropping a row."""
+        path = self._state_path(doc)
+        body = self._read_body()
+        if not isinstance(body, dict):
+            raise BadRequest(400, 'expected a JSON object')
+        if P.demo:
+            DEMO_STATE[doc] = body
+            return self._send_json(200, {'ok': True, 'demo': True, 'saved': False})
+        if doc == 'tracker/state':
+            state = body.get('state')
+            if not isinstance(state, dict) or not isinstance(state.get('semesters'), list):
+                raise BadRequest(400, 'expected {"state": {"semesters": [...]}}')
+            tracker = load_json(P.tracker, None) if os.path.exists(P.tracker) else None
+            save_json(P.tracker, hq_build.e_to_tracker(state, tracker))
+            return self._send_json(200, {'ok': True})
+        os.makedirs(P.state, exist_ok=True)
+        save_json(path, body)
+        self._send_json(200, {'ok': True})
 
     def _handle_write_queue(self):
         """POST /api/queue: body is the full queue doc {_meta, items}, replacing queue.json.
