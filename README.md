@@ -8,25 +8,6 @@ you are drifting.** For founders, students and operators who are not engineers.
 
 ![A Claude Code chat that knows the day and flags a detour, then the HQ page, in the demo](docs/img/demo.gif)
 
-<table>
-<tr>
-<td width="50%" rowspan="2" valign="top"><img src="docs/img/gallery/hq-full.png" alt="The whole HQ page"><br><sub><b>HQ at a glance.</b> What to do now, who is waiting, the week, school, today's read and every job's status on one page.</sub></td>
-<td width="50%" valign="top"><img src="docs/img/gallery/bots.png" alt="The Bots widget"><br><sub><b>Bots.</b> One 30-day bar per job, the uptime, and a Retry for anything red.</sub></td>
-</tr>
-<tr>
-<td valign="top"><img src="docs/img/gallery/school.png" alt="The School widget"><br><sub><b>School.</b> A bar per class, then missing work, new grades and exams this week.</sub></td>
-</tr>
-<tr>
-<td valign="top"><img src="docs/img/gallery/oracle.png" alt="The Oracle tab"><br><sub><b>Oracle.</b> One thing to look into each week, and the network of what your sources say.</sub></td>
-<td valign="top"><img src="docs/img/gallery/tracker.png" alt="The Tracker tab"><br><sub><b>Tracker.</b> Every due date in one place, as a list or a month.</sub></td>
-</tr>
-<tr>
-<td colspan="2"><img src="docs/img/gallery/dark.png" alt="HQ in dark mode"><br><sub><b>Dark mode</b> follows your system setting.</sub></td>
-</tr>
-</table>
-
-All made-up data, from <code>python3 serve.py --demo</code>.
-
 ## What I was looking for
 
 An AI that already knows me when a chat starts: my goals for this week and for the year, my projects,
@@ -87,14 +68,14 @@ claude
 The first time, Claude Code asks you to approve this folder's two hooks (`.claude/settings.json`);
 both only read your files and print a few lines.
 
+![The /setup interview in Claude Code, for a made-up student](docs/img/setup.png)
+
 **See it first, with made-up data:** `python3 serve.py --demo`, then open http://127.0.0.1:8000.
 Demo mode writes nothing.
 
 The dashboard is HQ, the page I open every morning, with the same code and a made-up student's week
 in place of mine: what to do now, the week, school, and a status bar for every job. Tabs for
 Oracle (one thing to look into each week) and the assignment tracker.
-
-![HQ, in the demo](docs/img/hq.png)
 
 ## Optional packs
 
