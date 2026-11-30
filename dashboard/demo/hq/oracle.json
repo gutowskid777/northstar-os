@@ -534,7 +534,14 @@
    "parent": null,
    "depth": 0,
    "children": [],
-   "sources": [],
+   "sources": [
+    {
+     "what": "Shift swap for every campus job",
+     "link": "https://en.wikipedia.org/wiki/Startup_company",
+     "source": "Campus newsletter",
+     "date": "2026-11-22"
+    }
+   ],
    "tags": [
     "build idea"
    ],
@@ -555,7 +562,14 @@
    "parent": null,
    "depth": 0,
    "children": [],
-   "sources": [],
+   "sources": [
+    {
+     "what": "Rent check for students",
+     "link": "https://en.wikipedia.org/wiki/Startup_company",
+     "source": "Hacker News",
+     "date": "2026-11-15"
+    }
+   ],
    "tags": [
     "build idea"
    ],
@@ -576,7 +590,14 @@
    "parent": null,
    "depth": 0,
    "children": [],
-   "sources": [],
+   "sources": [
+    {
+     "what": "Study group matcher",
+     "link": "https://en.wikipedia.org/wiki/Startup_company",
+     "source": "Campus newsletter",
+     "date": "2026-11-08"
+    }
+   ],
    "tags": [
     "build idea"
    ],
@@ -597,7 +618,14 @@
    "parent": null,
    "depth": 0,
    "children": [],
-   "sources": [],
+   "sources": [
+    {
+     "what": "Club treasurer kit",
+     "link": "https://en.wikipedia.org/wiki/Startup_company",
+     "source": "A founder newsletter",
+     "date": "2026-11-01"
+    }
+   ],
    "tags": [
     "build idea"
    ],
@@ -618,7 +646,14 @@
    "parent": null,
    "depth": 0,
    "children": [],
-   "sources": [],
+   "sources": [
+    {
+     "what": "Lecture notes cleaner",
+     "link": "https://en.wikipedia.org/wiki/Startup_company",
+     "source": "A founder newsletter",
+     "date": "2026-11-29"
+    }
+   ],
    "tags": [
     "build idea"
    ],
@@ -639,7 +674,14 @@
    "parent": null,
    "depth": 0,
    "children": [],
-   "sources": [],
+   "sources": [
+    {
+     "what": "Cafe inventory helper",
+     "link": "https://en.wikipedia.org/wiki/Startup_company",
+     "source": "A founder newsletter",
+     "date": "2026-11-22"
+    }
+   ],
    "tags": [
     "build idea"
    ],
@@ -660,7 +702,14 @@
    "parent": null,
    "depth": 0,
    "children": [],
-   "sources": [],
+   "sources": [
+    {
+     "what": "Internship tracker",
+     "link": "https://en.wikipedia.org/wiki/Startup_company",
+     "source": "A founder newsletter",
+     "date": "2026-11-15"
+    }
+   ],
    "tags": [
     "build idea"
    ],
@@ -681,7 +730,14 @@
    "parent": null,
    "depth": 0,
    "children": [],
-   "sources": [],
+   "sources": [
+    {
+     "what": "Climbing trip planner",
+     "link": "https://en.wikipedia.org/wiki/Startup_company",
+     "source": "A founder newsletter",
+     "date": "2026-11-08"
+    }
+   ],
    "tags": [
     "build idea"
    ],
@@ -876,6 +932,12 @@
      "link": "",
      "source": "You, 2026-11-10",
      "date": "2026-11-10"
+    },
+    {
+     "what": "a campus marketplace for used climbing gear",
+     "link": "https://en.wikipedia.org/wiki/Startup_company",
+     "source": "Campus newsletter",
+     "date": "2026-11-10"
     }
    ],
    "tags": [
@@ -928,6 +990,12 @@
      "link": "",
      "source": "You, 2026-11-11",
      "date": "2026-11-11"
+    },
+    {
+     "what": "an app that tells student workers when a shift is worth swapping",
+     "link": "https://en.wikipedia.org/wiki/Startup_company",
+     "source": "Campus newsletter",
+     "date": "2026-11-11"
     }
    ],
    "tags": [
@@ -959,6 +1027,630 @@
    ],
    "related": [],
    "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-22-11",
+   "kind": "forecast",
+   "claim": "Campus dining moves to app ordering at every hall by fall 2027.",
+   "why_me": "If it happens, it changes what you build or apply to next term.",
+   "action": "Write one line on what you would do if this came true.",
+   "confidence": "maybe",
+   "by": "2027-12",
+   "watch_for": "A second source says the same thing.",
+   "status": "open",
+   "born": "2026-11-22",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Campus dining moves to app ordering at every hall by fall 2027.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "A founder newsletter",
+     "date": "2026-11-22"
+    },
+    {
+     "what": "Campus dining moves to app ordering at every hall by fall 2027.",
+     "link": "https://en.wikipedia.org/wiki/Trend_analysis",
+     "source": "Hacker News",
+     "date": "2026-11-22"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "Two sources point this way this month.",
+   "tests_shift": "SH-2026-11-22-4",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-15-12",
+   "kind": "forecast",
+   "claim": "A small-language-model runs fully on a phone for class notes by mid 2027.",
+   "why_me": "If it happens, it changes what you build or apply to next term.",
+   "action": "Write one line on what you would do if this came true.",
+   "confidence": "likely",
+   "by": "2027-01",
+   "watch_for": "A second source says the same thing.",
+   "status": "open",
+   "born": "2026-11-15",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "A small-language-model runs fully on a phone for class notes by mid 2027.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "Markets podcast",
+     "date": "2026-11-15"
+    },
+    {
+     "what": "A small-language-model runs fully on a phone for class notes by mid 2027.",
+     "link": "https://en.wikipedia.org/wiki/Trend_analysis",
+     "source": "Hacker News",
+     "date": "2026-11-15"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "Two sources point this way this month.",
+   "tests_shift": "SH-2026-11-15-5",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-08-13",
+   "kind": "forecast",
+   "claim": "Rents in college towns rise faster than the national average again in 2027.",
+   "why_me": "If it happens, it changes what you build or apply to next term.",
+   "action": "Write one line on what you would do if this came true.",
+   "confidence": "maybe",
+   "by": "2027-02",
+   "watch_for": "A second source says the same thing.",
+   "status": "open",
+   "born": "2026-11-08",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Rents in college towns rise faster than the national average again in 2027.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "Hacker News",
+     "date": "2026-11-08"
+    },
+    {
+     "what": "Rents in college towns rise faster than the national average again in 2027.",
+     "link": "https://en.wikipedia.org/wiki/Trend_analysis",
+     "source": "Hacker News",
+     "date": "2026-11-08"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "Two sources point this way this month.",
+   "tests_shift": "SH-2026-11-29-6",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-01-14",
+   "kind": "forecast",
+   "claim": "At least one big bank hires interns through a take-home AI project by 2027.",
+   "why_me": "If it happens, it changes what you build or apply to next term.",
+   "action": "Write one line on what you would do if this came true.",
+   "confidence": "likely",
+   "by": "2027-03",
+   "watch_for": "A second source says the same thing.",
+   "status": "open",
+   "born": "2026-11-01",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "At least one big bank hires interns through a take-home AI project by 2027.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "Housing economist",
+     "date": "2026-11-01"
+    },
+    {
+     "what": "At least one big bank hires interns through a take-home AI project by 2027.",
+     "link": "https://en.wikipedia.org/wiki/Trend_analysis",
+     "source": "Hacker News",
+     "date": "2026-11-01"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "Two sources point this way this month.",
+   "tests_shift": "SH-2026-11-22-7",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-29-15",
+   "kind": "forecast",
+   "claim": "Student founders raise more pre-seed rounds in 2027 than in 2025.",
+   "why_me": "If it happens, it changes what you build or apply to next term.",
+   "action": "Write one line on what you would do if this came true.",
+   "confidence": "maybe",
+   "by": "2027-04",
+   "watch_for": "A second source says the same thing.",
+   "status": "open",
+   "born": "2026-11-29",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Student founders raise more pre-seed rounds in 2027 than in 2025.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "An AI lab blog",
+     "date": "2026-11-29"
+    },
+    {
+     "what": "Student founders raise more pre-seed rounds in 2027 than in 2025.",
+     "link": "https://en.wikipedia.org/wiki/Trend_analysis",
+     "source": "Hacker News",
+     "date": "2026-11-29"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "Two sources point this way this month.",
+   "tests_shift": "SH-2026-11-15-8",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-22-16",
+   "kind": "forecast",
+   "claim": "Coding courses grade the test file, not only the code, by fall 2027.",
+   "why_me": "If it happens, it changes what you build or apply to next term.",
+   "action": "Write one line on what you would do if this came true.",
+   "confidence": "likely",
+   "by": "2027-05",
+   "watch_for": "A second source says the same thing.",
+   "status": "open",
+   "born": "2026-11-22",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Coding courses grade the test file, not only the code, by fall 2027.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "Tech podcast",
+     "date": "2026-11-22"
+    },
+    {
+     "what": "Coding courses grade the test file, not only the code, by fall 2027.",
+     "link": "https://en.wikipedia.org/wiki/Trend_analysis",
+     "source": "Hacker News",
+     "date": "2026-11-22"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "Two sources point this way this month.",
+   "tests_shift": "SH-2026-11-22-1",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-15-17",
+   "kind": "forecast",
+   "claim": "Two-person teams win most campus hackathons in 2027.",
+   "why_me": "If it happens, it changes what you build or apply to next term.",
+   "action": "Write one line on what you would do if this came true.",
+   "confidence": "maybe",
+   "by": "2027-06",
+   "watch_for": "A second source says the same thing.",
+   "status": "open",
+   "born": "2026-11-15",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Two-person teams win most campus hackathons in 2027.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "A founder newsletter",
+     "date": "2026-11-15"
+    },
+    {
+     "what": "Two-person teams win most campus hackathons in 2027.",
+     "link": "https://en.wikipedia.org/wiki/Trend_analysis",
+     "source": "Hacker News",
+     "date": "2026-11-15"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "Two sources point this way this month.",
+   "tests_shift": "SH-2026-11-15-2",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-08-18",
+   "kind": "forecast",
+   "claim": "Shift work apps add AI scheduling for small cafes by 2027.",
+   "why_me": "If it happens, it changes what you build or apply to next term.",
+   "action": "Write one line on what you would do if this came true.",
+   "confidence": "likely",
+   "by": "2027-07",
+   "watch_for": "A second source says the same thing.",
+   "status": "open",
+   "born": "2026-11-08",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Shift work apps add AI scheduling for small cafes by 2027.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "Markets podcast",
+     "date": "2026-11-08"
+    },
+    {
+     "what": "Shift work apps add AI scheduling for small cafes by 2027.",
+     "link": "https://en.wikipedia.org/wiki/Trend_analysis",
+     "source": "Hacker News",
+     "date": "2026-11-08"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "Two sources point this way this month.",
+   "tests_shift": "SH-2026-11-29-3",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-01-19",
+   "kind": "forecast",
+   "claim": "Open models match last year's best closed model by mid 2027.",
+   "why_me": "If it happens, it changes what you build or apply to next term.",
+   "action": "Write one line on what you would do if this came true.",
+   "confidence": "maybe",
+   "by": "2027-08",
+   "watch_for": "A second source says the same thing.",
+   "status": "open",
+   "born": "2026-11-01",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Open models match last year's best closed model by mid 2027.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "Hacker News",
+     "date": "2026-11-01"
+    },
+    {
+     "what": "Open models match last year's best closed model by mid 2027.",
+     "link": "https://en.wikipedia.org/wiki/Trend_analysis",
+     "source": "Hacker News",
+     "date": "2026-11-01"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "Two sources point this way this month.",
+   "tests_shift": "SH-2026-11-22-4",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-29-20",
+   "kind": "forecast",
+   "claim": "Most club budgets move to shared sheets with automatic reminders by 2028.",
+   "why_me": "If it happens, it changes what you build or apply to next term.",
+   "action": "Write one line on what you would do if this came true.",
+   "confidence": "likely",
+   "by": "2027-09",
+   "watch_for": "A second source says the same thing.",
+   "status": "open",
+   "born": "2026-11-29",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Most club budgets move to shared sheets with automatic reminders by 2028.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "Housing economist",
+     "date": "2026-11-29"
+    },
+    {
+     "what": "Most club budgets move to shared sheets with automatic reminders by 2028.",
+     "link": "https://en.wikipedia.org/wiki/Trend_analysis",
+     "source": "Hacker News",
+     "date": "2026-11-29"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "Two sources point this way this month.",
+   "tests_shift": "SH-2026-11-15-5",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-22-21",
+   "kind": "forecast",
+   "claim": "Internship interviews include one live AI task by summer 2027.",
+   "why_me": "If it happens, it changes what you build or apply to next term.",
+   "action": "Write one line on what you would do if this came true.",
+   "confidence": "maybe",
+   "by": "2027-10",
+   "watch_for": "A second source says the same thing.",
+   "status": "open",
+   "born": "2026-11-22",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Internship interviews include one live AI task by summer 2027.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "An AI lab blog",
+     "date": "2026-11-22"
+    },
+    {
+     "what": "Internship interviews include one live AI task by summer 2027.",
+     "link": "https://en.wikipedia.org/wiki/Trend_analysis",
+     "source": "Hacker News",
+     "date": "2026-11-22"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "Two sources point this way this month.",
+   "tests_shift": "SH-2026-11-29-6",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "P-2026-11-15-22",
+   "kind": "forecast",
+   "claim": "The price of a model answer falls by half again within a year.",
+   "why_me": "If it happens, it changes what you build or apply to next term.",
+   "action": "Write one line on what you would do if this came true.",
+   "confidence": "likely",
+   "by": "2027-11",
+   "watch_for": "A second source says the same thing.",
+   "status": "open",
+   "born": "2026-11-15",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "The price of a model answer falls by half again within a year.",
+     "link": "https://en.wikipedia.org/wiki/Forecasting",
+     "source": "Tech podcast",
+     "date": "2026-11-15"
+    },
+    {
+     "what": "The price of a model answer falls by half again within a year.",
+     "link": "https://en.wikipedia.org/wiki/Trend_analysis",
+     "source": "Hacker News",
+     "date": "2026-11-15"
+    }
+   ],
+   "tags": [
+    "forecast"
+   ],
+   "why": "Two sources point this way this month.",
+   "tests_shift": "SH-2026-11-22-7",
+   "enriched": "2026-11-29"
+  },
+  {
+   "id": "SH-2026-11-29-9",
+   "kind": "shift",
+   "claim": "Office hours are moving to short video replies.",
+   "why_me": "It touches the cafe app, the rent model or the internship search.",
+   "action": "Note one example this week.",
+   "confidence": "maybe",
+   "by": null,
+   "watch_for": "Two more examples by spring.",
+   "status": "open",
+   "born": "2026-11-29",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Office hours are moving to short video replies.",
+     "link": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+     "source": "Tech podcast",
+     "date": "2026-11-29"
+    },
+    {
+     "what": "Office hours are moving to short video replies.",
+     "link": "https://en.wikipedia.org/wiki/Social_change",
+     "source": "Hacker News",
+     "date": "2026-11-29"
+    }
+   ],
+   "tags": [
+    "shift"
+   ],
+   "world_in_two_years": "By 2028 it is ordinary.",
+   "two_year_opportunity": "Be early with one real example."
+  },
+  {
+   "id": "SH-2026-11-22-10",
+   "kind": "shift",
+   "claim": "Student jobs now list AI tools as a plus.",
+   "why_me": "It touches the cafe app, the rent model or the internship search.",
+   "action": "Note one example this week.",
+   "confidence": "maybe",
+   "by": null,
+   "watch_for": "Two more examples by spring.",
+   "status": "open",
+   "born": "2026-11-22",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Student jobs now list AI tools as a plus.",
+     "link": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+     "source": "A founder newsletter",
+     "date": "2026-11-22"
+    },
+    {
+     "what": "Student jobs now list AI tools as a plus.",
+     "link": "https://en.wikipedia.org/wiki/Social_change",
+     "source": "Hacker News",
+     "date": "2026-11-22"
+    }
+   ],
+   "tags": [
+    "shift"
+   ],
+   "world_in_two_years": "By 2028 it is ordinary.",
+   "two_year_opportunity": "Be early with one real example."
+  },
+  {
+   "id": "SH-2026-11-15-11",
+   "kind": "shift",
+   "claim": "Free compute for students is getting easier to get.",
+   "why_me": "It touches the cafe app, the rent model or the internship search.",
+   "action": "Note one example this week.",
+   "confidence": "maybe",
+   "by": null,
+   "watch_for": "Two more examples by spring.",
+   "status": "open",
+   "born": "2026-11-15",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Free compute for students is getting easier to get.",
+     "link": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+     "source": "Our World in Data",
+     "date": "2026-11-15"
+    },
+    {
+     "what": "Free compute for students is getting easier to get.",
+     "link": "https://en.wikipedia.org/wiki/Social_change",
+     "source": "Hacker News",
+     "date": "2026-11-15"
+    }
+   ],
+   "tags": [
+    "shift"
+   ],
+   "world_in_two_years": "By 2028 it is ordinary.",
+   "two_year_opportunity": "Be early with one real example."
+  },
+  {
+   "id": "SH-2026-11-29-12",
+   "kind": "shift",
+   "claim": "Landlords near campus are posting prices online earlier each year.",
+   "why_me": "It touches the cafe app, the rent model or the internship search.",
+   "action": "Note one example this week.",
+   "confidence": "maybe",
+   "by": null,
+   "watch_for": "Two more examples by spring.",
+   "status": "open",
+   "born": "2026-11-29",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Landlords near campus are posting prices online earlier each year.",
+     "link": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+     "source": "Campus newsletter",
+     "date": "2026-11-29"
+    },
+    {
+     "what": "Landlords near campus are posting prices online earlier each year.",
+     "link": "https://en.wikipedia.org/wiki/Social_change",
+     "source": "Hacker News",
+     "date": "2026-11-29"
+    }
+   ],
+   "tags": [
+    "shift"
+   ],
+   "world_in_two_years": "By 2028 it is ordinary.",
+   "two_year_opportunity": "Be early with one real example."
+  },
+  {
+   "id": "SH-2026-11-22-13",
+   "kind": "shift",
+   "claim": "Clubs are replacing group chats with small shared tools.",
+   "why_me": "It touches the cafe app, the rent model or the internship search.",
+   "action": "Note one example this week.",
+   "confidence": "maybe",
+   "by": null,
+   "watch_for": "Two more examples by spring.",
+   "status": "open",
+   "born": "2026-11-22",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Clubs are replacing group chats with small shared tools.",
+     "link": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+     "source": "Developer YouTube",
+     "date": "2026-11-22"
+    },
+    {
+     "what": "Clubs are replacing group chats with small shared tools.",
+     "link": "https://en.wikipedia.org/wiki/Social_change",
+     "source": "Hacker News",
+     "date": "2026-11-22"
+    }
+   ],
+   "tags": [
+    "shift"
+   ],
+   "world_in_two_years": "By 2028 it is ordinary.",
+   "two_year_opportunity": "Be early with one real example."
+  },
+  {
+   "id": "SH-2026-11-15-14",
+   "kind": "shift",
+   "claim": "Small apps are getting found through short videos, not stores.",
+   "why_me": "It touches the cafe app, the rent model or the internship search.",
+   "action": "Note one example this week.",
+   "confidence": "maybe",
+   "by": null,
+   "watch_for": "Two more examples by spring.",
+   "status": "open",
+   "born": "2026-11-15",
+   "parent": null,
+   "depth": 0,
+   "children": [],
+   "sources": [
+    {
+     "what": "Small apps are getting found through short videos, not stores.",
+     "link": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+     "source": "Housing economist",
+     "date": "2026-11-15"
+    },
+    {
+     "what": "Small apps are getting found through short videos, not stores.",
+     "link": "https://en.wikipedia.org/wiki/Social_change",
+     "source": "Hacker News",
+     "date": "2026-11-15"
+    }
+   ],
+   "tags": [
+    "shift"
+   ],
+   "world_in_two_years": "By 2028 it is ordinary.",
+   "two_year_opportunity": "Be early with one real example."
   },
   {
    "id": "D-2026-11-27-1",
@@ -1383,6 +2075,132 @@
     "depth": 0
    },
    {
+    "id": "P-2026-11-22-11",
+    "kind": "forecast",
+    "label": "Campus dining moves to app ordering at every hall by fall 20",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-15-12",
+    "kind": "forecast",
+    "label": "A small-language-model runs fully on a phone for class notes",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-08-13",
+    "kind": "forecast",
+    "label": "Rents in college towns rise faster than the national average",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-01-14",
+    "kind": "forecast",
+    "label": "At least one big bank hires interns through a take-home AI p",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-29-15",
+    "kind": "forecast",
+    "label": "Student founders raise more pre-seed rounds in 2027 than in ",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-22-16",
+    "kind": "forecast",
+    "label": "Coding courses grade the test file, not only the code, by fa",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-15-17",
+    "kind": "forecast",
+    "label": "Two-person teams win most campus hackathons in 2027.",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-08-18",
+    "kind": "forecast",
+    "label": "Shift work apps add AI scheduling for small cafes by 2027.",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-01-19",
+    "kind": "forecast",
+    "label": "Open models match last year's best closed model by mid 2027.",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-29-20",
+    "kind": "forecast",
+    "label": "Most club budgets move to shared sheets with automatic remin",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-22-21",
+    "kind": "forecast",
+    "label": "Internship interviews include one live AI task by summer 202",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "P-2026-11-15-22",
+    "kind": "forecast",
+    "label": "The price of a model answer falls by half again within a yea",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "SH-2026-11-29-9",
+    "kind": "shift",
+    "label": "Office hours are moving to short video replies.",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "SH-2026-11-22-10",
+    "kind": "shift",
+    "label": "Student jobs now list AI tools as a plus.",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "SH-2026-11-15-11",
+    "kind": "shift",
+    "label": "Free compute for students is getting easier to get.",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "SH-2026-11-29-12",
+    "kind": "shift",
+    "label": "Landlords near campus are posting prices online earlier each",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "SH-2026-11-22-13",
+    "kind": "shift",
+    "label": "Clubs are replacing group chats with small shared tools.",
+    "status": "open",
+    "depth": 0
+   },
+   {
+    "id": "SH-2026-11-15-14",
+    "kind": "shift",
+    "label": "Small apps are getting found through short videos, not store",
+    "status": "open",
+    "depth": 0
+   },
+   {
     "id": "D-2026-11-27-1",
     "kind": "dropin",
     "label": "A video on running three AI agents at once",
@@ -1471,6 +2289,38 @@
     "b": "P-2026-11-15-10"
    },
    {
+    "a": "s:campus-newsletter",
+    "b": "I-2026-11-22-1"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "I-2026-11-15-2"
+   },
+   {
+    "a": "s:campus-newsletter",
+    "b": "I-2026-11-08-3"
+   },
+   {
+    "a": "p:a-founder-newsletter",
+    "b": "I-2026-11-01-4"
+   },
+   {
+    "a": "p:a-founder-newsletter",
+    "b": "I-2026-11-29-5"
+   },
+   {
+    "a": "p:a-founder-newsletter",
+    "b": "I-2026-11-22-6"
+   },
+   {
+    "a": "p:a-founder-newsletter",
+    "b": "I-2026-11-15-7"
+   },
+   {
+    "a": "p:a-founder-newsletter",
+    "b": "I-2026-11-08-8"
+   },
+   {
     "a": "p:developer-youtube",
     "b": "L-2026-11-29-1"
    },
@@ -1493,6 +2343,158 @@
    {
     "a": "p:tech-podcast",
     "b": "S-2026-11-28-3"
+   },
+   {
+    "a": "s:campus-newsletter",
+    "b": "SEED-1"
+   },
+   {
+    "a": "s:campus-newsletter",
+    "b": "SEED-2"
+   },
+   {
+    "a": "p:a-founder-newsletter",
+    "b": "P-2026-11-22-11"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "P-2026-11-22-11"
+   },
+   {
+    "a": "p:markets-podcast",
+    "b": "P-2026-11-15-12"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "P-2026-11-15-12"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "P-2026-11-08-13"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "P-2026-11-08-13"
+   },
+   {
+    "a": "p:housing-economist",
+    "b": "P-2026-11-01-14"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "P-2026-11-01-14"
+   },
+   {
+    "a": "s:an-ai-lab-blog",
+    "b": "P-2026-11-29-15"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "P-2026-11-29-15"
+   },
+   {
+    "a": "p:tech-podcast",
+    "b": "P-2026-11-22-16"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "P-2026-11-22-16"
+   },
+   {
+    "a": "p:a-founder-newsletter",
+    "b": "P-2026-11-15-17"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "P-2026-11-15-17"
+   },
+   {
+    "a": "p:markets-podcast",
+    "b": "P-2026-11-08-18"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "P-2026-11-08-18"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "P-2026-11-01-19"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "P-2026-11-01-19"
+   },
+   {
+    "a": "p:housing-economist",
+    "b": "P-2026-11-29-20"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "P-2026-11-29-20"
+   },
+   {
+    "a": "s:an-ai-lab-blog",
+    "b": "P-2026-11-22-21"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "P-2026-11-22-21"
+   },
+   {
+    "a": "p:tech-podcast",
+    "b": "P-2026-11-15-22"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "P-2026-11-15-22"
+   },
+   {
+    "a": "p:tech-podcast",
+    "b": "SH-2026-11-29-9"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "SH-2026-11-29-9"
+   },
+   {
+    "a": "p:a-founder-newsletter",
+    "b": "SH-2026-11-22-10"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "SH-2026-11-22-10"
+   },
+   {
+    "a": "s:our-world-in-data",
+    "b": "SH-2026-11-15-11"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "SH-2026-11-15-11"
+   },
+   {
+    "a": "s:campus-newsletter",
+    "b": "SH-2026-11-29-12"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "SH-2026-11-29-12"
+   },
+   {
+    "a": "p:developer-youtube",
+    "b": "SH-2026-11-22-13"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "SH-2026-11-22-13"
+   },
+   {
+    "a": "p:housing-economist",
+    "b": "SH-2026-11-15-14"
+   },
+   {
+    "a": "s:hacker-news",
+    "b": "SH-2026-11-15-14"
    },
    {
     "a": "s:your-drop-in",
@@ -1541,17 +2543,65 @@
    {
     "a": "SH-2026-11-29-3",
     "b": "P-2026-11-15-10"
+   },
+   {
+    "a": "SH-2026-11-22-4",
+    "b": "P-2026-11-22-11"
+   },
+   {
+    "a": "SH-2026-11-15-5",
+    "b": "P-2026-11-15-12"
+   },
+   {
+    "a": "SH-2026-11-29-6",
+    "b": "P-2026-11-08-13"
+   },
+   {
+    "a": "SH-2026-11-22-7",
+    "b": "P-2026-11-01-14"
+   },
+   {
+    "a": "SH-2026-11-15-8",
+    "b": "P-2026-11-29-15"
+   },
+   {
+    "a": "SH-2026-11-22-1",
+    "b": "P-2026-11-22-16"
+   },
+   {
+    "a": "SH-2026-11-15-2",
+    "b": "P-2026-11-15-17"
+   },
+   {
+    "a": "SH-2026-11-29-3",
+    "b": "P-2026-11-08-18"
+   },
+   {
+    "a": "SH-2026-11-22-4",
+    "b": "P-2026-11-01-19"
+   },
+   {
+    "a": "SH-2026-11-15-5",
+    "b": "P-2026-11-29-20"
+   },
+   {
+    "a": "SH-2026-11-29-6",
+    "b": "P-2026-11-22-21"
+   },
+   {
+    "a": "SH-2026-11-22-7",
+    "b": "P-2026-11-15-22"
    }
   ]
  },
  "stats": {
-  "threads": 36,
-  "open": 36,
+  "threads": 54,
+  "open": 54,
   "kept": 0,
   "dropped": 0,
-  "shifts": 8,
+  "shifts": 14,
   "seeds": 2,
-  "forecasts": 10,
+  "forecasts": 22,
   "hits": 1,
   "misses": 0,
   "digs": 0,
