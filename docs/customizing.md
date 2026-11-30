@@ -92,9 +92,12 @@ What you want done.
 
 ## The dashboard
 
-`/dashboard` writes `dashboard/data/layout.json`, the list of tiles in order. You can edit that file
-by hand too: the known tiles are `move`, `due`, `week`, `needs_you`, `school_news`, `queue`,
-`projects` and `status`. `dashboard/index.html` is one file, no framework, no build step.
+The dashboard is HQ, the author's own daily page: three tabs (HQ, Oracle, Tracker), no framework, no
+build step. `dashboard/hq/template.html` is the page; `dashboard/hq/build.py` fills it from your files
+on every load. Arrange widgets on the page itself (drag, pin, archive), or run `/dashboard`, which
+writes the same layout to `dashboard/data/state/state--layout.json`. Widgets the core cannot feed
+(reach out, outreach, the daily read, grade bars) read `dashboard/data/hq/extras.json`, and the Oracle
+tab reads `dashboard/data/hq/oracle.json`; the demo's copies in `dashboard/demo/hq/` show each shape.
 `serve.py` is Python standard library only. A new write route keeps the three guards the others use:
 the same-origin check, the `Content-Type` requirement, and the atomic save with a backup. Another
 port: `python3 serve.py --port 8123`.

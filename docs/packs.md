@@ -32,7 +32,7 @@ packs/<name>/
     {"id": "reading-sync", "label": "Reading sync", "cadence": "daily",
      "routine": "packs/reading/routines/reading-sync.md", "due_hours": 24}
   ],
-  "tiles": ["status"]
+  "tiles": ["bots"]
 }
 ```
 
@@ -45,7 +45,7 @@ packs/<name>/
   starts the day after the first scan. Manual jobs are never offered; the user asks for them by
   name or with `/sync <id>`. A job with `"connector": "gmail"` is skipped while that connector is
   not `on` in `brain/connectors.md`.
-- `tiles`: the dashboard tiles its data feeds.
+- `tiles`: the HQ widgets its data feeds (ids in `.claude/commands/dashboard.md`).
 
 `due.py` reads every pack listed under `packs` in `brain/routines/config.json`, so a pack that is not
 installed never nags.
@@ -78,7 +78,7 @@ A markdown file of numbered steps that Claude follows inside a chat. Rules every
   page means stop and ask the user to sign in.
 - Explain a step in one or two plain sentences before it asks for anything, and let the user skip it.
 
-The run log is `dashboard/data/runs.json`. The dashboard draws one bar per job per week from it, and
+The run log is `dashboard/data/runs.json`. HQ's Bots widget draws one bar per job from it (the last 30 days), and
 `python3 brain/tools/runlog.py show` prints it as a table.
 
 ## Showing something on the dashboard

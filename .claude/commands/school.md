@@ -80,6 +80,6 @@ Say, in three or four lines:
 - What was built: `school/<term>/` with the classes, the tracker rows, what was skipped.
 - What the next sync does: "Each day, the first chat runs a short sync: new files, announcements,
   moved dates, newly graded and missing work. You do nothing. Say 'sync school' to run it now."
-- Where it shows: the dashboard's Due and School news tiles, if `/dashboard` is set up.
+- Where it shows: HQ's Do, This week and School widgets and the Tracker tab (`python3 serve.py`).
 Then log it: `python3 brain/tools/runlog.py log school-scan <ok|partial|skipped> "<one line>" --label "School scan" --pack student --cadence manual`.
 If this ran inside `/setup`, hand back to it now.

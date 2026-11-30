@@ -10,5 +10,5 @@
   {"id": "slack-scan", "autostart": true, "label": "Slack scan", "cadence": "daily", "routine": "packs/connect/routines/slack-scan.md", "due_hours": 20, "connector": "slack"},
   {"id": "voice", "label": "Voice profile", "cadence": "manual", "routine": "packs/connect/routines/voice.md", "due_hours": 720}
  ],
- "tiles": ["needs_you", "week", "school_news", "status"]
+ "tiles": ["do", "today", "week", "school", "bots"]
 }

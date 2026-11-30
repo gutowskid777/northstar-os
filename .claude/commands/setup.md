@@ -192,8 +192,8 @@ it. Never chain two without asking.
    stays on this computer and in your private repo, and each source shows a size estimate before you
    turn it on. The first batch takes about 15 minutes and uses your Claude plan, and a big footprint
    keeps building over later sessions." Yes: follow `.claude/commands/footprint.md`.
-3. Your dashboard. "Last, your own dashboard page. You pick a few tiles, like your move, what is due
-   and your week. Fewer is better. About 2 minutes." Yes: if `.claude/commands/dashboard.md` exists,
+3. Your dashboard. "Last, your HQ page: what to do now, your week, school and your jobs' status on
+   one local page, with a Tracker tab. You pick what sits on top. About 2 minutes." Yes: if `.claude/commands/dashboard.md` exists,
    follow it; if it does not, say the dashboard interview is not in this copy yet and that
    `python3 serve.py` shows the default page.
 
@@ -202,7 +202,7 @@ it. Never chain two without asking.
 Run `python3 brain/tools/tree-check.py --all` (must be clean), then commit by name only the pack
 paths that exist and changed: `brain/routines/config.json`, `brain/tree.json`, `school/`,
 `dashboard/data/tracker.json`, `dashboard/data/runs.json`, `brain/connectors.md`, `brain/docs/voice.md`,
-`brain/knowledge/`, `dashboard/data/layout.json`. Raw text and the Today pieces are gitignored on
+`brain/knowledge/`, `dashboard/data/state/`. Raw text and the Today pieces are gitignored on
 purpose (`_raw/`, `brain/knowledge/_build/`, `dashboard/data/today/`): never force-add them.
 
 ## 5. Close

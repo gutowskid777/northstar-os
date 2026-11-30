@@ -8,5 +8,5 @@
   {"id": "footprint-refresh", "label": "Footprint refresh", "cadence": "weekly", "routine": "packs/footprint/routines/footprint-refresh.md", "due_hours": 168},
   {"id": "footprint-connectors", "label": "Footprint from connectors", "cadence": "manual", "routine": "packs/footprint/routines/footprint-connectors.md", "due_hours": 720}
  ],
- "tiles": ["status"]
+ "tiles": ["bots"]
 }
