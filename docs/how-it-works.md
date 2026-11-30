@@ -117,7 +117,7 @@ assistant offers them in one line. `/sync` runs them all.
 
 **Why not a scheduler:** a cloud cron sees only what you last pushed, so it forces constant pushing.
 A local cron fires while the laptop is shut. The start of a chat is the one moment when the files are
-fresh and you are present. The dashboard draws its weekly status bars from the same log.
+fresh and you are present. HQ's Bots widget draws a 30-day status bar per job from the same log.
 
 ## 9. The pre-push privacy guard
 
