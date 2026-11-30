@@ -37,7 +37,8 @@ Read these, quietly:
 | `money`, `li` | Price alerts, LinkedIn messages | `invest_alerts`, `linkedin_e` in `extras.json` |
 
 A widget with no data is never drawn, so keeping one does no harm: it appears the day its data does.
-`extras.json` is optional. Its shapes are the ones in `dashboard/demo/hq/extras.json`; a routine of
+`extras.json` is optional. Its shapes are the ones in `dashboard/demo/hq/extras.json` and
+`dashboard/hq/extras.example.json` (the news pick, scanners and bot lights the demo leaves out); a routine of
 the user's own can write it. The Oracle tab reads `dashboard/data/hq/oracle.json` (shape:
 `dashboard/demo/hq/oracle.json`) and says it is empty until then. The Tracker tab is
 `dashboard/data/tracker.json`; edits on the page save straight back into it.

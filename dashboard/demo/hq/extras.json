@@ -82,19 +82,6 @@
    "why": "Alum on the data team; asked about summer roles."
   },
   {
-   "id": "lena-hart-fernway-health",
-   "person": "Lena Hart",
-   "company": "Fernway Health",
-   "channel": "linkedin",
-   "status": "sent",
-   "status_note": "",
-   "sent_date": "2026-11-27",
-   "next_step": "Nothing yet. She replies on weekdays.",
-   "follow_up": "2026-12-04",
-   "draft_where": "LinkedIn message.",
-   "why": "Analyst program lead; the application closes Monday."
-  },
-  {
    "id": "arlo-menon-bluegill-capital",
    "person": "Arlo Menon",
    "company": "Bluegill Capital",
@@ -119,110 +106,6 @@
    "follow_up": "",
    "draft_where": "Draft in your school mail.",
    "why": "Asked her about the summer hardware internship."
-  },
-  {
-   "id": "marcus-bell-tidewater-bank",
-   "person": "Marcus Bell",
-   "company": "Tidewater Bank",
-   "channel": "email",
-   "status": "drafted",
-   "status_note": "ready in Gmail",
-   "sent_date": "",
-   "next_step": "Read it and send.",
-   "follow_up": "",
-   "draft_where": "Draft in your school mail.",
-   "why": "Alum from the climbing club."
-  },
-  {
-   "id": "mira-castell-juniper-studio",
-   "person": "Mira Castell",
-   "company": "Juniper Studio",
-   "channel": "email",
-   "status": "drafted",
-   "status_note": "needs an address",
-   "sent_date": "",
-   "next_step": "Find her address on the studio site.",
-   "follow_up": "",
-   "draft_where": "Draft saved in notes.",
-   "why": "Design internship, small team."
-  },
-  {
-   "id": "jude-brooks-lattice-ai",
-   "person": "Jude Brooks",
-   "company": "Lattice AI",
-   "channel": "email",
-   "status": "drafted",
-   "status_note": "needs an address",
-   "sent_date": "",
-   "next_step": "Ask Theo for an intro instead.",
-   "follow_up": "",
-   "draft_where": "Draft saved in notes.",
-   "why": "Theo interned there."
-  },
-  {
-   "id": "nora-quinn-city-food-bank",
-   "person": "Nora Quinn",
-   "company": "City food bank",
-   "channel": "imessage",
-   "status": "drafted",
-   "status_note": "text ready",
-   "sent_date": "",
-   "next_step": "Send the text about volunteering in January.",
-   "follow_up": "",
-   "draft_where": "Text ready in Messages.",
-   "why": "Volunteer shift lead."
-  },
-  {
-   "id": "rosa-ortiz-common-grounds",
-   "person": "Rosa Ortiz",
-   "company": "Common Grounds",
-   "channel": "imessage",
-   "status": "drafted",
-   "status_note": "text ready",
-   "sent_date": "",
-   "next_step": "Ask if two more coworkers can test the app.",
-   "follow_up": "",
-   "draft_where": "Text ready in Messages.",
-   "why": "Your manager at the cafe."
-  },
-  {
-   "id": "ivy-moreau-orchard-ventures",
-   "person": "Ivy Moreau",
-   "company": "Orchard Ventures",
-   "channel": "email",
-   "status": "drafted",
-   "status_note": "needs a person",
-   "sent_date": "",
-   "next_step": "Find who runs their student program.",
-   "follow_up": "",
-   "draft_where": "Draft saved in notes.",
-   "why": "Student scout program."
-  },
-  {
-   "id": "cal-adler-northwind-labs",
-   "person": "Cal Adler",
-   "company": "Northwind Labs",
-   "channel": "email",
-   "status": "no-reply",
-   "status_note": "",
-   "sent_date": "2026-11-09",
-   "next_step": "Leave it; Maya is the better path in.",
-   "follow_up": "",
-   "draft_where": "",
-   "why": "Engineer, cold email."
-  },
-  {
-   "id": "tess-varga-copperline",
-   "person": "Tess Varga",
-   "company": "Copperline",
-   "channel": "email",
-   "status": "skipped",
-   "status_note": "",
-   "sent_date": "",
-   "next_step": "",
-   "follow_up": "",
-   "draft_where": "",
-   "why": "Owen is the better contact."
   }
  ],
  "learned": [
@@ -974,78 +857,6 @@
    }
   ]
  },
- "news": [
-  {
-   "id": "n1",
-   "title": "Small teams are shipping with AI agents",
-   "why": "Three-person startups now ship what took twenty, and the bottleneck moved to knowing what to build. Worth ten minutes before your Monday coffee chat.",
-   "source": "Newsletter",
-   "url": "https://en.wikipedia.org/wiki/Intelligent_agent",
-   "image": ""
-  }
- ],
- "tenpoint_pick": {
-  "n": 3,
-  "head": "Why rents rise faster near new transit",
-  "line": "New train lines lift rents within a mile in the first two years, which is the exact question your rent price model asks.",
-  "url": "https://www.wsj.com/newsletters/the-10-point",
-  "date": "2026-11-29",
-  "today_url": "https://www.wsj.com/newsletters/the-10-point"
- },
- "edge_e": [
-  {
-   "id": "edge-1",
-   "line": "Try a notebook model for the STATS project: it writes the first chart from your data in one prompt.",
-   "url": "https://en.wikipedia.org/wiki/Notebook_interface"
-  }
- ],
- "digest_url": "?tab=oracle",
- "scanners": [
-  {
-   "id": "fix-campus",
-   "label": "Campus events",
-   "status": "ok",
-   "last": "2026-11-28T21:00:00"
-  },
-  {
-   "id": "fix-jobs",
-   "label": "Job board",
-   "status": "ok",
-   "last": "2026-11-27T13:20:00"
-  },
-  {
-   "id": "fix-club",
-   "label": "Club calendar",
-   "status": "ok",
-   "last": "2026-11-26T09:00:00"
-  }
- ],
- "bot_lights": [
-  {
-   "id": "bot-inbox",
-   "label": "Inbox bot",
-   "status": "ok",
-   "last": "2026-11-29T08:01:00"
-  },
-  {
-   "id": "bot-files",
-   "label": "School files",
-   "status": "ok",
-   "last": "2026-11-29T08:02:00"
-  },
-  {
-   "id": "bot-events",
-   "label": "Events to calendar",
-   "status": "ok",
-   "last": "2026-11-28T21:00:00"
-  },
-  {
-   "id": "bot-tracker",
-   "label": "Tracker",
-   "status": "ok",
-   "last": "2026-11-29T08:02:00"
-  }
- ],
  "archive": {
   "days": [
    {
@@ -1055,72 +866,45 @@
       "id": "arc-0-0",
       "title": "Read: two essays on climate and cities",
       "why": "",
-      "section": "school",
-      "source": "Calendar",
+      "section": "events",
+      "source": "Gmail",
       "url": "",
       "status": "aged out",
-      "at": "2026-11-29T11:33:00",
+      "at": "2026-11-29T14:53:00",
       "day": "2026-11-29"
      },
      {
       "id": "arc-0-1",
-      "title": "Read: two essays on climate and cities",
+      "title": "Reply to the climbing club treasurer",
       "why": "",
-      "section": "school",
-      "source": "Calendar",
+      "section": "do",
+      "source": "Gmail",
       "url": "",
-      "status": "aged out",
-      "at": "2026-11-29T09:20:00",
+      "status": "seen",
+      "at": "2026-11-29T10:31:00",
       "day": "2026-11-29"
      },
      {
       "id": "arc-0-2",
-      "title": "Pick up the textbook",
+      "title": "Update the portfolio header",
       "why": "",
       "section": "events",
-      "source": "Calendar",
+      "source": "Slack",
       "url": "",
-      "status": "dismissed",
-      "at": "2026-11-29T16:56:00",
+      "status": "seen",
+      "at": "2026-11-29T14:38:00",
       "day": "2026-11-29"
      },
      {
       "id": "arc-0-3",
-      "title": "Pick up the textbook",
-      "why": "",
-      "section": "do",
-      "source": "Calendar",
-      "url": "",
-      "status": "aged out",
-      "at": "2026-11-29T11:55:00",
-      "day": "2026-11-29"
-     }
-    ]
-   },
-   {
-    "day": "2026-11-28",
-    "items": [
-     {
-      "id": "arc-1-0",
-      "title": "Update the portfolio header",
-      "why": "",
-      "section": "needs",
-      "source": "Calendar",
-      "url": "",
-      "status": "aged out",
-      "at": "2026-11-28T11:08:00",
-      "day": "2026-11-28"
-     },
-     {
-      "id": "arc-1-1",
-      "title": "Read: two essays on climate and cities",
+      "title": "Reply to the climbing club treasurer",
       "why": "",
       "section": "school",
-      "source": "Calendar",
+      "source": "Slack",
       "url": "",
-      "status": "dismissed",
-      "at": "2026-11-28T18:31:00",
-      "day": "2026-11-28"
+      "status": "done",
+      "at": "2026-11-29T08:06:00",
+      "day": "2026-11-29"
      }
     ]
    },
@@ -1129,63 +913,14 @@
     "items": [
      {
       "id": "arc-2-0",
-      "title": "Hack night sign-up",
-      "why": "",
-      "section": "school",
-      "source": "Calendar",
-      "url": "",
-      "status": "aged out",
-      "at": "2026-11-27T11:29:00",
-      "day": "2026-11-27"
-     },
-     {
-      "id": "arc-2-1",
-      "title": "Cafe schedule for December",
-      "why": "",
-      "section": "do",
-      "source": "Calendar",
-      "url": "",
-      "status": "done",
-      "at": "2026-11-27T16:04:00",
-      "day": "2026-11-27"
-     },
-     {
-      "id": "arc-2-2",
-      "title": "Pick up the textbook",
-      "why": "",
-      "section": "events",
-      "source": "Gmail",
-      "url": "",
-      "status": "aged out",
-      "at": "2026-11-27T11:50:00",
-      "day": "2026-11-27"
-     }
-    ]
-   },
-   {
-    "day": "2026-11-26",
-    "items": [
-     {
-      "id": "arc-3-0",
-      "title": "Campus job fair",
-      "why": "",
-      "section": "school",
-      "source": "Slack",
-      "url": "",
-      "status": "dismissed",
-      "at": "2026-11-26T14:59:00",
-      "day": "2026-11-26"
-     },
-     {
-      "id": "arc-3-1",
-      "title": "Cafe schedule for December",
+      "title": "Library hold: river essays",
       "why": "",
       "section": "needs",
-      "source": "Slack",
+      "source": "School sync",
       "url": "",
-      "status": "seen",
-      "at": "2026-11-26T08:11:00",
-      "day": "2026-11-26"
+      "status": "dismissed",
+      "at": "2026-11-27T20:51:00",
+      "day": "2026-11-27"
      }
     ]
    },
@@ -1194,24 +929,35 @@
     "items": [
      {
       "id": "arc-4-0",
-      "title": "Group chat: STATS project roles",
+      "title": "Read: two essays on climate and cities",
       "why": "",
-      "section": "do",
-      "source": "Gmail",
+      "section": "events",
+      "source": "Slack",
       "url": "",
       "status": "seen",
-      "at": "2026-11-25T21:56:00",
+      "at": "2026-11-25T13:17:00",
       "day": "2026-11-25"
      },
      {
       "id": "arc-4-1",
-      "title": "Reply to the climbing club treasurer",
+      "title": "BIO lab safety form",
       "why": "",
-      "section": "needs",
-      "source": "Slack",
+      "section": "do",
+      "source": "Calendar",
       "url": "",
       "status": "done",
-      "at": "2026-11-25T19:35:00",
+      "at": "2026-11-25T21:57:00",
+      "day": "2026-11-25"
+     },
+     {
+      "id": "arc-4-2",
+      "title": "Hack night sign-up",
+      "why": "",
+      "section": "do",
+      "source": "Calendar",
+      "url": "",
+      "status": "seen",
+      "at": "2026-11-25T15:39:00",
       "day": "2026-11-25"
      }
     ]
@@ -1221,85 +967,25 @@
     "items": [
      {
       "id": "arc-5-0",
-      "title": "Update the portfolio header",
+      "title": "Read: two essays on climate and cities",
       "why": "",
-      "section": "school",
-      "source": "School sync",
+      "section": "do",
+      "source": "Slack",
       "url": "",
-      "status": "seen",
-      "at": "2026-11-24T18:46:00",
+      "status": "dismissed",
+      "at": "2026-11-24T17:48:00",
       "day": "2026-11-24"
      },
      {
       "id": "arc-5-1",
-      "title": "Coffee with Theo",
-      "why": "",
-      "section": "events",
-      "source": "Slack",
-      "url": "",
-      "status": "seen",
-      "at": "2026-11-24T10:49:00",
-      "day": "2026-11-24"
-     },
-     {
-      "id": "arc-5-2",
-      "title": "Cafe schedule for December",
-      "why": "",
-      "section": "school",
-      "source": "Gmail",
-      "url": "",
-      "status": "dismissed",
-      "at": "2026-11-24T09:12:00",
-      "day": "2026-11-24"
-     }
-    ]
-   },
-   {
-    "day": "2026-11-23",
-    "items": [
-     {
-      "id": "arc-6-0",
-      "title": "Reply to the climbing club treasurer",
-      "why": "",
-      "section": "do",
-      "source": "School sync",
-      "url": "",
-      "status": "seen",
-      "at": "2026-11-23T18:53:00",
-      "day": "2026-11-23"
-     },
-     {
-      "id": "arc-6-1",
-      "title": "Campus job fair",
+      "title": "Read: two essays on climate and cities",
       "why": "",
       "section": "needs",
-      "source": "School sync",
-      "url": "",
-      "status": "seen",
-      "at": "2026-11-23T21:03:00",
-      "day": "2026-11-23"
-     },
-     {
-      "id": "arc-6-2",
-      "title": "Cafe schedule for December",
-      "why": "",
-      "section": "school",
       "source": "Gmail",
       "url": "",
       "status": "seen",
-      "at": "2026-11-23T21:28:00",
-      "day": "2026-11-23"
-     },
-     {
-      "id": "arc-6-3",
-      "title": "Campus job fair",
-      "why": "",
-      "section": "school",
-      "source": "Calendar",
-      "url": "",
-      "status": "seen",
-      "at": "2026-11-23T12:58:00",
-      "day": "2026-11-23"
+      "at": "2026-11-24T11:14:00",
+      "day": "2026-11-24"
      }
     ]
    },
@@ -1308,13 +994,13 @@
     "items": [
      {
       "id": "arc-7-0",
-      "title": "Pay the club dues",
+      "title": "Hack night sign-up",
       "why": "",
       "section": "school",
-      "source": "Slack",
+      "source": "Calendar",
       "url": "",
-      "status": "seen",
-      "at": "2026-11-22T14:02:00",
+      "status": "done",
+      "at": "2026-11-22T21:52:00",
       "day": "2026-11-22"
      }
     ]
@@ -1324,13 +1010,24 @@
     "items": [
      {
       "id": "arc-8-0",
-      "title": "Pick up the textbook",
+      "title": "Campus job fair",
       "why": "",
-      "section": "school",
+      "section": "needs",
       "source": "Calendar",
       "url": "",
-      "status": "seen",
-      "at": "2026-11-21T18:34:00",
+      "status": "dismissed",
+      "at": "2026-11-21T09:15:00",
+      "day": "2026-11-21"
+     },
+     {
+      "id": "arc-8-1",
+      "title": "Coffee with Theo",
+      "why": "",
+      "section": "needs",
+      "source": "Slack",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-11-21T12:25:00",
       "day": "2026-11-21"
      }
     ]
@@ -1340,35 +1037,35 @@
     "items": [
      {
       "id": "arc-9-0",
-      "title": "Reply to the climbing club treasurer",
-      "why": "",
-      "section": "school",
-      "source": "School sync",
-      "url": "",
-      "status": "seen",
-      "at": "2026-11-20T19:11:00",
-      "day": "2026-11-20"
-     },
-     {
-      "id": "arc-9-1",
-      "title": "Pick up the textbook",
-      "why": "",
-      "section": "events",
-      "source": "School sync",
-      "url": "",
-      "status": "done",
-      "at": "2026-11-20T08:53:00",
-      "day": "2026-11-20"
-     },
-     {
-      "id": "arc-9-2",
-      "title": "Pay the club dues",
+      "title": "ECON practice quiz",
       "why": "",
       "section": "do",
       "source": "Slack",
       "url": "",
       "status": "done",
-      "at": "2026-11-20T12:31:00",
+      "at": "2026-11-20T10:10:00",
+      "day": "2026-11-20"
+     },
+     {
+      "id": "arc-9-1",
+      "title": "Pay the club dues",
+      "why": "",
+      "section": "needs",
+      "source": "Slack",
+      "url": "",
+      "status": "done",
+      "at": "2026-11-20T12:25:00",
+      "day": "2026-11-20"
+     },
+     {
+      "id": "arc-9-2",
+      "title": "Library hold: river essays",
+      "why": "",
+      "section": "events",
+      "source": "Gmail",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-20T16:55:00",
       "day": "2026-11-20"
      }
     ]
@@ -1378,13 +1075,24 @@
     "items": [
      {
       "id": "arc-10-0",
-      "title": "Read: two essays on climate and cities",
+      "title": "Pay the club dues",
       "why": "",
       "section": "needs",
       "source": "Gmail",
       "url": "",
+      "status": "done",
+      "at": "2026-11-19T14:52:00",
+      "day": "2026-11-19"
+     },
+     {
+      "id": "arc-10-1",
+      "title": "Pay the club dues",
+      "why": "",
+      "section": "school",
+      "source": "School sync",
+      "url": "",
       "status": "seen",
-      "at": "2026-11-19T15:17:00",
+      "at": "2026-11-19T15:18:00",
       "day": "2026-11-19"
      }
     ]
@@ -1394,46 +1102,13 @@
     "items": [
      {
       "id": "arc-11-0",
-      "title": "Campus job fair",
+      "title": "Book office hours, STATS",
       "why": "",
-      "section": "do",
-      "source": "Slack",
-      "url": "",
-      "status": "seen",
-      "at": "2026-11-18T15:17:00",
-      "day": "2026-11-18"
-     },
-     {
-      "id": "arc-11-1",
-      "title": "Update the portfolio header",
-      "why": "",
-      "section": "school",
-      "source": "Calendar",
-      "url": "",
-      "status": "done",
-      "at": "2026-11-18T17:38:00",
-      "day": "2026-11-18"
-     },
-     {
-      "id": "arc-11-2",
-      "title": "Reply to the climbing club treasurer",
-      "why": "",
-      "section": "do",
-      "source": "Calendar",
-      "url": "",
-      "status": "seen",
-      "at": "2026-11-18T10:42:00",
-      "day": "2026-11-18"
-     },
-     {
-      "id": "arc-11-3",
-      "title": "Campus job fair",
-      "why": "",
-      "section": "do",
-      "source": "Slack",
+      "section": "needs",
+      "source": "Gmail",
       "url": "",
       "status": "aged out",
-      "at": "2026-11-18T13:28:00",
+      "at": "2026-11-18T18:01:00",
       "day": "2026-11-18"
      }
     ]
@@ -1443,24 +1118,13 @@
     "items": [
      {
       "id": "arc-12-0",
-      "title": "Book office hours, STATS",
+      "title": "Update the portfolio header",
       "why": "",
-      "section": "events",
-      "source": "Calendar",
+      "section": "school",
+      "source": "Slack",
       "url": "",
       "status": "seen",
-      "at": "2026-11-17T09:50:00",
-      "day": "2026-11-17"
-     },
-     {
-      "id": "arc-12-1",
-      "title": "Group chat: STATS project roles",
-      "why": "",
-      "section": "events",
-      "source": "Gmail",
-      "url": "",
-      "status": "dismissed",
-      "at": "2026-11-17T09:47:00",
+      "at": "2026-11-17T09:12:00",
       "day": "2026-11-17"
      }
     ]
@@ -1470,24 +1134,13 @@
     "items": [
      {
       "id": "arc-13-0",
-      "title": "Reply to the climbing club treasurer",
+      "title": "Library hold: river essays",
       "why": "",
       "section": "school",
       "source": "School sync",
       "url": "",
       "status": "dismissed",
-      "at": "2026-11-16T08:02:00",
-      "day": "2026-11-16"
-     },
-     {
-      "id": "arc-13-1",
-      "title": "Read: two essays on climate and cities",
-      "why": "",
-      "section": "do",
-      "source": "School sync",
-      "url": "",
-      "status": "seen",
-      "at": "2026-11-16T14:36:00",
+      "at": "2026-11-16T21:50:00",
       "day": "2026-11-16"
      }
     ]
@@ -1497,46 +1150,46 @@
     "items": [
      {
       "id": "arc-14-0",
-      "title": "Pay the club dues",
+      "title": "Book office hours, STATS",
       "why": "",
-      "section": "do",
+      "section": "school",
       "source": "Calendar",
       "url": "",
-      "status": "seen",
-      "at": "2026-11-15T13:10:00",
+      "status": "aged out",
+      "at": "2026-11-15T11:46:00",
       "day": "2026-11-15"
      },
      {
       "id": "arc-14-1",
-      "title": "Coffee with Theo",
+      "title": "Pick up the textbook",
       "why": "",
-      "section": "do",
-      "source": "Calendar",
+      "section": "needs",
+      "source": "Slack",
       "url": "",
-      "status": "done",
-      "at": "2026-11-15T21:41:00",
+      "status": "aged out",
+      "at": "2026-11-15T15:32:00",
       "day": "2026-11-15"
      },
      {
       "id": "arc-14-2",
-      "title": "Group chat: STATS project roles",
+      "title": "Book office hours, STATS",
+      "why": "",
+      "section": "school",
+      "source": "School sync",
+      "url": "",
+      "status": "seen",
+      "at": "2026-11-15T19:16:00",
+      "day": "2026-11-15"
+     },
+     {
+      "id": "arc-14-3",
+      "title": "Hack night sign-up",
       "why": "",
       "section": "needs",
       "source": "Calendar",
       "url": "",
       "status": "seen",
-      "at": "2026-11-15T12:06:00",
-      "day": "2026-11-15"
-     },
-     {
-      "id": "arc-14-3",
-      "title": "Reply to the climbing club treasurer",
-      "why": "",
-      "section": "school",
-      "source": "Gmail",
-      "url": "",
-      "status": "seen",
-      "at": "2026-11-15T15:17:00",
+      "at": "2026-11-15T14:38:00",
       "day": "2026-11-15"
      }
     ]
@@ -1546,24 +1199,24 @@
     "items": [
      {
       "id": "arc-15-0",
-      "title": "Library hold: river essays",
+      "title": "Book office hours, STATS",
       "why": "",
-      "section": "do",
-      "source": "Calendar",
+      "section": "school",
+      "source": "Gmail",
       "url": "",
-      "status": "dismissed",
-      "at": "2026-11-14T11:10:00",
+      "status": "done",
+      "at": "2026-11-14T16:54:00",
       "day": "2026-11-14"
      },
      {
       "id": "arc-15-1",
-      "title": "Hack night sign-up",
+      "title": "Campus job fair",
       "why": "",
-      "section": "do",
-      "source": "Calendar",
+      "section": "needs",
+      "source": "Gmail",
       "url": "",
-      "status": "aged out",
-      "at": "2026-11-14T11:18:00",
+      "status": "seen",
+      "at": "2026-11-14T12:00:00",
       "day": "2026-11-14"
      }
     ]
@@ -1573,24 +1226,24 @@
     "items": [
      {
       "id": "arc-16-0",
-      "title": "Library hold: river essays",
+      "title": "Cafe schedule for December",
       "why": "",
-      "section": "school",
+      "section": "do",
       "source": "Slack",
       "url": "",
       "status": "seen",
-      "at": "2026-11-13T19:55:00",
+      "at": "2026-11-13T13:12:00",
       "day": "2026-11-13"
      },
      {
       "id": "arc-16-1",
-      "title": "Library hold: river essays",
+      "title": "Coffee with Theo",
       "why": "",
-      "section": "school",
+      "section": "do",
       "source": "Gmail",
       "url": "",
-      "status": "done",
-      "at": "2026-11-13T09:03:00",
+      "status": "aged out",
+      "at": "2026-11-13T20:32:00",
       "day": "2026-11-13"
      }
     ]
@@ -1600,24 +1253,46 @@
     "items": [
      {
       "id": "arc-17-0",
-      "title": "Update the portfolio header",
+      "title": "Campus job fair",
       "why": "",
       "section": "school",
-      "source": "Slack",
+      "source": "Gmail",
       "url": "",
-      "status": "done",
-      "at": "2026-11-12T20:10:00",
+      "status": "aged out",
+      "at": "2026-11-12T09:14:00",
       "day": "2026-11-12"
      },
      {
       "id": "arc-17-1",
-      "title": "BIO lab safety form",
+      "title": "Campus job fair",
+      "why": "",
+      "section": "school",
+      "source": "School sync",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-12T13:25:00",
+      "day": "2026-11-12"
+     },
+     {
+      "id": "arc-17-2",
+      "title": "Group chat: STATS project roles",
+      "why": "",
+      "section": "needs",
+      "source": "Slack",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-12T10:01:00",
+      "day": "2026-11-12"
+     },
+     {
+      "id": "arc-17-3",
+      "title": "Pay the club dues",
       "why": "",
       "section": "events",
-      "source": "Gmail",
+      "source": "School sync",
       "url": "",
-      "status": "dismissed",
-      "at": "2026-11-12T14:39:00",
+      "status": "done",
+      "at": "2026-11-12T18:45:00",
       "day": "2026-11-12"
      }
     ]
@@ -1627,25 +1302,63 @@
     "items": [
      {
       "id": "arc-18-0",
-      "title": "Reply to the climbing club treasurer",
+      "title": "ECON practice quiz",
       "why": "",
-      "section": "events",
-      "source": "Gmail",
+      "section": "school",
+      "source": "School sync",
       "url": "",
-      "status": "done",
-      "at": "2026-11-11T18:37:00",
+      "status": "aged out",
+      "at": "2026-11-11T18:06:00",
       "day": "2026-11-11"
      },
      {
       "id": "arc-18-1",
+      "title": "BIO lab safety form",
+      "why": "",
+      "section": "events",
+      "source": "Gmail",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-11T17:46:00",
+      "day": "2026-11-11"
+     },
+     {
+      "id": "arc-18-2",
       "title": "Book office hours, STATS",
       "why": "",
-      "section": "school",
-      "source": "Slack",
+      "section": "do",
+      "source": "School sync",
       "url": "",
       "status": "done",
-      "at": "2026-11-11T21:15:00",
+      "at": "2026-11-11T17:10:00",
       "day": "2026-11-11"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-10",
+    "items": [
+     {
+      "id": "arc-19-0",
+      "title": "Book office hours, STATS",
+      "why": "",
+      "section": "events",
+      "source": "Slack",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-11-10T19:02:00",
+      "day": "2026-11-10"
+     },
+     {
+      "id": "arc-19-1",
+      "title": "Library hold: river essays",
+      "why": "",
+      "section": "events",
+      "source": "Slack",
+      "url": "",
+      "status": "seen",
+      "at": "2026-11-10T17:31:00",
+      "day": "2026-11-10"
      }
     ]
    },
@@ -1654,24 +1367,35 @@
     "items": [
      {
       "id": "arc-20-0",
-      "title": "Pay the club dues",
+      "title": "Library hold: river essays",
       "why": "",
-      "section": "do",
-      "source": "Gmail",
+      "section": "events",
+      "source": "School sync",
       "url": "",
-      "status": "seen",
-      "at": "2026-11-09T17:49:00",
+      "status": "aged out",
+      "at": "2026-11-09T08:07:00",
       "day": "2026-11-09"
      },
      {
       "id": "arc-20-1",
-      "title": "Cafe schedule for December",
+      "title": "Group chat: STATS project roles",
       "why": "",
-      "section": "school",
+      "section": "events",
+      "source": "Gmail",
+      "url": "",
+      "status": "done",
+      "at": "2026-11-09T11:43:00",
+      "day": "2026-11-09"
+     },
+     {
+      "id": "arc-20-2",
+      "title": "Reply to the climbing club treasurer",
+      "why": "",
+      "section": "do",
       "source": "Calendar",
       "url": "",
-      "status": "aged out",
-      "at": "2026-11-09T09:51:00",
+      "status": "seen",
+      "at": "2026-11-09T20:58:00",
       "day": "2026-11-09"
      }
     ]
@@ -1681,47 +1405,63 @@
     "items": [
      {
       "id": "arc-21-0",
-      "title": "ECON practice quiz",
+      "title": "Cafe schedule for December",
       "why": "",
-      "section": "school",
+      "section": "do",
+      "source": "School sync",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-11-08T19:39:00",
+      "day": "2026-11-08"
+     }
+    ]
+   },
+   {
+    "day": "2026-11-07",
+    "items": [
+     {
+      "id": "arc-22-0",
+      "title": "Book office hours, STATS",
+      "why": "",
+      "section": "events",
       "source": "Gmail",
       "url": "",
       "status": "aged out",
-      "at": "2026-11-08T14:50:00",
-      "day": "2026-11-08"
+      "at": "2026-11-07T14:28:00",
+      "day": "2026-11-07"
      },
      {
-      "id": "arc-21-1",
-      "title": "Pick up the textbook",
+      "id": "arc-22-1",
+      "title": "Pay the club dues",
       "why": "",
-      "section": "do",
+      "section": "needs",
       "source": "Gmail",
       "url": "",
       "status": "seen",
-      "at": "2026-11-08T10:46:00",
-      "day": "2026-11-08"
+      "at": "2026-11-07T14:43:00",
+      "day": "2026-11-07"
      },
      {
-      "id": "arc-21-2",
+      "id": "arc-22-2",
       "title": "Library hold: river essays",
       "why": "",
       "section": "school",
-      "source": "Slack",
+      "source": "School sync",
       "url": "",
-      "status": "aged out",
-      "at": "2026-11-08T20:08:00",
-      "day": "2026-11-08"
+      "status": "seen",
+      "at": "2026-11-07T08:44:00",
+      "day": "2026-11-07"
      },
      {
-      "id": "arc-21-3",
-      "title": "Book office hours, STATS",
+      "id": "arc-22-3",
+      "title": "Group chat: STATS project roles",
       "why": "",
-      "section": "school",
+      "section": "events",
       "source": "Slack",
       "url": "",
-      "status": "aged out",
-      "at": "2026-11-08T19:04:00",
-      "day": "2026-11-08"
+      "status": "seen",
+      "at": "2026-11-07T20:40:00",
+      "day": "2026-11-07"
      }
     ]
    },
@@ -1730,46 +1470,13 @@
     "items": [
      {
       "id": "arc-23-0",
-      "title": "ECON practice quiz",
+      "title": "Library hold: river essays",
       "why": "",
-      "section": "do",
-      "source": "School sync",
-      "url": "",
-      "status": "aged out",
-      "at": "2026-11-06T09:48:00",
-      "day": "2026-11-06"
-     },
-     {
-      "id": "arc-23-1",
-      "title": "Hack night sign-up",
-      "why": "",
-      "section": "do",
+      "section": "events",
       "source": "Slack",
       "url": "",
       "status": "done",
-      "at": "2026-11-06T21:23:00",
-      "day": "2026-11-06"
-     },
-     {
-      "id": "arc-23-2",
-      "title": "Update the portfolio header",
-      "why": "",
-      "section": "needs",
-      "source": "Gmail",
-      "url": "",
-      "status": "aged out",
-      "at": "2026-11-06T17:10:00",
-      "day": "2026-11-06"
-     },
-     {
-      "id": "arc-23-3",
-      "title": "Update the portfolio header",
-      "why": "",
-      "section": "needs",
-      "source": "School sync",
-      "url": "",
-      "status": "seen",
-      "at": "2026-11-06T12:53:00",
+      "at": "2026-11-06T10:22:00",
       "day": "2026-11-06"
      }
     ]
@@ -1779,35 +1486,13 @@
     "items": [
      {
       "id": "arc-24-0",
-      "title": "Campus job fair",
+      "title": "Pick up the textbook",
       "why": "",
       "section": "do",
-      "source": "School sync",
-      "url": "",
-      "status": "seen",
-      "at": "2026-11-05T14:24:00",
-      "day": "2026-11-05"
-     },
-     {
-      "id": "arc-24-1",
-      "title": "Group chat: STATS project roles",
-      "why": "",
-      "section": "events",
-      "source": "Gmail",
-      "url": "",
-      "status": "done",
-      "at": "2026-11-05T20:50:00",
-      "day": "2026-11-05"
-     },
-     {
-      "id": "arc-24-2",
-      "title": "Update the portfolio header",
-      "why": "",
-      "section": "events",
       "source": "Slack",
       "url": "",
-      "status": "seen",
-      "at": "2026-11-05T11:37:00",
+      "status": "aged out",
+      "at": "2026-11-05T10:08:00",
       "day": "2026-11-05"
      }
     ]
@@ -1817,41 +1502,36 @@
     "items": [
      {
       "id": "arc-25-0",
-      "title": "Library hold: river essays",
+      "title": "Cafe schedule for December",
       "why": "",
-      "section": "school",
+      "section": "needs",
       "source": "School sync",
       "url": "",
-      "status": "done",
-      "at": "2026-11-04T14:42:00",
+      "status": "seen",
+      "at": "2026-11-04T19:15:00",
       "day": "2026-11-04"
      },
      {
       "id": "arc-25-1",
-      "title": "Update the portfolio header",
+      "title": "Read: two essays on climate and cities",
       "why": "",
       "section": "needs",
-      "source": "Calendar",
-      "url": "",
-      "status": "dismissed",
-      "at": "2026-11-04T14:05:00",
-      "day": "2026-11-04"
-     }
-    ]
-   },
-   {
-    "day": "2026-11-03",
-    "items": [
-     {
-      "id": "arc-26-0",
-      "title": "Coffee with Theo",
-      "why": "",
-      "section": "events",
-      "source": "School sync",
+      "source": "Slack",
       "url": "",
       "status": "aged out",
-      "at": "2026-11-03T08:19:00",
-      "day": "2026-11-03"
+      "at": "2026-11-04T19:19:00",
+      "day": "2026-11-04"
+     },
+     {
+      "id": "arc-25-2",
+      "title": "BIO lab safety form",
+      "why": "",
+      "section": "school",
+      "source": "Slack",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-04T18:52:00",
+      "day": "2026-11-04"
      }
     ]
    },
@@ -1860,24 +1540,24 @@
     "items": [
      {
       "id": "arc-27-0",
-      "title": "Hack night sign-up",
+      "title": "Pick up the textbook",
       "why": "",
-      "section": "do",
-      "source": "Gmail",
+      "section": "school",
+      "source": "Slack",
       "url": "",
       "status": "dismissed",
-      "at": "2026-11-02T14:26:00",
+      "at": "2026-11-02T21:49:00",
       "day": "2026-11-02"
      },
      {
       "id": "arc-27-1",
-      "title": "Hack night sign-up",
+      "title": "Pick up the textbook",
       "why": "",
-      "section": "events",
-      "source": "School sync",
+      "section": "school",
+      "source": "Gmail",
       "url": "",
-      "status": "seen",
-      "at": "2026-11-02T13:34:00",
+      "status": "aged out",
+      "at": "2026-11-02T08:23:00",
       "day": "2026-11-02"
      }
     ]
@@ -1887,13 +1567,24 @@
     "items": [
      {
       "id": "arc-28-0",
+      "title": "Book office hours, STATS",
+      "why": "",
+      "section": "do",
+      "source": "Gmail",
+      "url": "",
+      "status": "aged out",
+      "at": "2026-11-01T12:12:00",
+      "day": "2026-11-01"
+     },
+     {
+      "id": "arc-28-1",
       "title": "Reply to the climbing club treasurer",
       "why": "",
       "section": "events",
       "source": "School sync",
       "url": "",
-      "status": "dismissed",
-      "at": "2026-11-01T17:02:00",
+      "status": "done",
+      "at": "2026-11-01T10:20:00",
       "day": "2026-11-01"
      }
     ]
@@ -1903,13 +1594,24 @@
     "items": [
      {
       "id": "arc-29-0",
-      "title": "Pay the club dues",
+      "title": "ECON practice quiz",
       "why": "",
-      "section": "do",
+      "section": "events",
       "source": "Calendar",
       "url": "",
       "status": "seen",
-      "at": "2026-10-31T19:56:00",
+      "at": "2026-10-31T16:04:00",
+      "day": "2026-10-31"
+     },
+     {
+      "id": "arc-29-1",
+      "title": "Read: two essays on climate and cities",
+      "why": "",
+      "section": "do",
+      "source": "School sync",
+      "url": "",
+      "status": "dismissed",
+      "at": "2026-10-31T09:47:00",
       "day": "2026-10-31"
      }
     ]
@@ -1923,107 +1625,99 @@
   },
   {
    "d": "2026-10-29",
-   "n": 3
-  },
-  {
-   "d": "2026-10-28",
-   "n": 15
-  },
-  {
-   "d": "2026-10-27",
-   "n": 9
-  },
-  {
-   "d": "2026-10-25",
-   "n": 6
-  },
-  {
-   "d": "2026-10-24",
-   "n": 3
-  },
-  {
-   "d": "2026-10-23",
-   "n": 3
-  },
-  {
-   "d": "2026-10-22",
-   "n": 18
-  },
-  {
-   "d": "2026-10-21",
-   "n": 9
-  },
-  {
-   "d": "2026-10-20",
-   "n": 6
-  },
-  {
-   "d": "2026-10-18",
-   "n": 12
-  },
-  {
-   "d": "2026-10-17",
-   "n": 18
-  },
-  {
-   "d": "2026-10-15",
    "n": 0
   },
   {
-   "d": "2026-10-14",
+   "d": "2026-10-28",
+   "n": 9
+  },
+  {
+   "d": "2026-10-27",
+   "n": 18
+  },
+  {
+   "d": "2026-10-26",
+   "n": 0
+  },
+  {
+   "d": "2026-10-25",
+   "n": 0
+  },
+  {
+   "d": "2026-10-24",
+   "n": 15
+  },
+  {
+   "d": "2026-10-23",
+   "n": 15
+  },
+  {
+   "d": "2026-10-22",
+   "n": 6
+  },
+  {
+   "d": "2026-10-21",
+   "n": 0
+  },
+  {
+   "d": "2026-10-20",
+   "n": 0
+  },
+  {
+   "d": "2026-10-19",
+   "n": 9
+  },
+  {
+   "d": "2026-10-17",
    "n": 3
+  },
+  {
+   "d": "2026-10-15",
+   "n": 15
+  },
+  {
+   "d": "2026-10-14",
+   "n": 18
   },
   {
    "d": "2026-10-13",
-   "n": 3
+   "n": 6
   },
   {
    "d": "2026-10-12",
-   "n": 18
+   "n": 6
   },
   {
    "d": "2026-10-11",
    "n": 15
   },
   {
-   "d": "2026-10-10",
-   "n": 0
+   "d": "2026-10-09",
+   "n": 6
   },
   {
    "d": "2026-10-08",
-   "n": 18
-  },
-  {
-   "d": "2026-10-07",
-   "n": 9
+   "n": 6
   },
   {
    "d": "2026-10-06",
-   "n": 18
-  },
-  {
-   "d": "2026-10-04",
    "n": 0
   },
   {
-   "d": "2026-10-03",
-   "n": 6
-  },
-  {
-   "d": "2026-10-02",
-   "n": 6
+   "d": "2026-10-05",
+   "n": 12
   },
   {
    "d": "2026-10-01",
-   "n": 15
-  },
-  {
-   "d": "2026-09-30",
-   "n": 15
+   "n": 0
   },
   {
    "d": "2026-09-29",
-   "n": 12
+   "n": 9
+  },
+  {
+   "d": "2026-09-28",
+   "n": 6
   },
   {
    "d": "2026-09-27",
@@ -2031,51 +1725,59 @@
   },
   {
    "d": "2026-09-26",
-   "n": 6
-  },
-  {
-   "d": "2026-09-25",
-   "n": 0
-  },
-  {
-   "d": "2026-09-24",
-   "n": 18
-  },
-  {
-   "d": "2026-09-22",
-   "n": 9
-  },
-  {
-   "d": "2026-09-21",
-   "n": 18
-  },
-  {
-   "d": "2026-09-20",
-   "n": 3
-  },
-  {
-   "d": "2026-09-19",
    "n": 15
   },
   {
-   "d": "2026-09-18",
-   "n": 6
+   "d": "2026-09-25",
+   "n": 3
   },
   {
-   "d": "2026-09-17",
-   "n": 0
-  },
-  {
-   "d": "2026-09-14",
-   "n": 12
-  },
-  {
-   "d": "2026-09-12",
+   "d": "2026-09-24",
    "n": 9
   },
   {
-   "d": "2026-09-11",
+   "d": "2026-09-23",
+   "n": 0
+  },
+  {
+   "d": "2026-09-21",
+   "n": 3
+  },
+  {
+   "d": "2026-09-20",
+   "n": 0
+  },
+  {
+   "d": "2026-09-19",
    "n": 12
+  },
+  {
+   "d": "2026-09-17",
+   "n": 9
+  },
+  {
+   "d": "2026-09-16",
+   "n": 0
+  },
+  {
+   "d": "2026-09-15",
+   "n": 12
+  },
+  {
+   "d": "2026-09-14",
+   "n": 6
+  },
+  {
+   "d": "2026-09-13",
+   "n": 0
+  },
+  {
+   "d": "2026-09-12",
+   "n": 18
+  },
+  {
+   "d": "2026-09-11",
+   "n": 15
   },
   {
    "d": "2026-09-10",
@@ -2083,47 +1785,39 @@
   },
   {
    "d": "2026-09-09",
-   "n": 3
-  },
-  {
-   "d": "2026-09-08",
-   "n": 12
-  },
-  {
-   "d": "2026-09-07",
-   "n": 12
-  },
-  {
-   "d": "2026-09-05",
    "n": 18
   },
   {
-   "d": "2026-09-03",
+   "d": "2026-09-08",
+   "n": 6
+  },
+  {
+   "d": "2026-09-07",
    "n": 9
   },
   {
-   "d": "2026-09-01",
-   "n": 15
+   "d": "2026-09-06",
+   "n": 6
+  },
+  {
+   "d": "2026-09-05",
+   "n": 9
   },
   {
    "d": "2026-08-30",
    "n": 18
   },
   {
-   "d": "2026-08-29",
-   "n": 18
-  },
-  {
    "d": "2026-08-28",
-   "n": 12
+   "n": 6
   },
   {
    "d": "2026-08-27",
-   "n": 3
+   "n": 6
   },
   {
    "d": "2026-08-26",
-   "n": 18
+   "n": 9
   },
   {
    "d": "2026-08-24",
@@ -2131,63 +1825,83 @@
   },
   {
    "d": "2026-08-23",
-   "n": 15
+   "n": 18
   },
   {
    "d": "2026-08-22",
-   "n": 0
+   "n": 15
   },
   {
    "d": "2026-08-21",
-   "n": 9
+   "n": 3
   },
   {
    "d": "2026-08-20",
-   "n": 6
+   "n": 15
+  },
+  {
+   "d": "2026-08-19",
+   "n": 0
   },
   {
    "d": "2026-08-18",
-   "n": 6
+   "n": 12
   },
   {
-   "d": "2026-08-16",
+   "d": "2026-08-17",
    "n": 12
   },
   {
    "d": "2026-08-15",
-   "n": 9
-  },
-  {
-   "d": "2026-08-14",
-   "n": 15
-  },
-  {
-   "d": "2026-08-13",
-   "n": 9
-  },
-  {
-   "d": "2026-08-12",
-   "n": 18
-  },
-  {
-   "d": "2026-08-10",
    "n": 3
   },
   {
-   "d": "2026-08-08",
-   "n": 12
+   "d": "2026-08-14",
+   "n": 9
   },
   {
-   "d": "2026-08-06",
+   "d": "2026-08-13",
+   "n": 3
+  },
+  {
+   "d": "2026-08-12",
+   "n": 3
+  },
+  {
+   "d": "2026-08-11",
+   "n": 0
+  },
+  {
+   "d": "2026-08-10",
    "n": 18
   },
   {
+   "d": "2026-08-09",
+   "n": 0
+  },
+  {
+   "d": "2026-08-08",
+   "n": 15
+  },
+  {
+   "d": "2026-08-07",
+   "n": 9
+  },
+  {
+   "d": "2026-08-06",
+   "n": 9
+  },
+  {
+   "d": "2026-08-05",
+   "n": 12
+  },
+  {
    "d": "2026-08-04",
-   "n": 6
+   "n": 15
   },
   {
    "d": "2026-08-03",
-   "n": 9
+   "n": 12
   },
   {
    "d": "2026-08-02",
@@ -2195,25 +1909,17 @@
   },
   {
    "d": "2026-08-01",
-   "n": 18
-  },
-  {
-   "d": "2026-07-31",
-   "n": 9
+   "n": 0
   },
   {
    "d": "2026-07-30",
-   "n": 9
+   "n": 12
   },
   {
    "d": "2026-07-29",
-   "n": 6
-  },
-  {
-   "d": "2026-07-27",
-   "n": 9
+   "n": 15
   }
  ],
  "week_heads_up": "Thursday's ECON Prelim 2 is in Rowe 200 at 7:30pm. Two practice exams before then, one tonight.",
- "tomorrow_heads_up": "The Fernway application closes at 5pm, and STATS office hours start at 4:30. Submit before you walk over."
+ "tomorrow_heads_up": "Coffee with Maya at 3pm. Have the resume v2 link ready before you join."
 }

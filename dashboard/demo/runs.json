@@ -1716,1390 +1716,400 @@
     }
    ]
   },
-  "lectures": {
-   "label": "Lecture transcripts",
-   "pack": "student",
-   "cadence": "manual",
-   "runs": [
-    {
-     "at": "2026-09-13T21:12:00",
-     "status": "ok",
-     "note": "0 lectures filed, 0 notes"
-    },
-    {
-     "at": "2026-10-07T21:14:00",
-     "status": "ok",
-     "note": "2 lectures filed, 0 notes"
-    },
-    {
-     "at": "2026-10-14T21:16:00",
-     "status": "ok",
-     "note": "2 lectures filed, 3 notes"
-    },
-    {
-     "at": "2026-11-06T21:13:00",
-     "status": "ok",
-     "note": "3 lectures filed, 0 notes"
-    },
-    {
-     "at": "2026-11-08T21:16:00",
-     "status": "ok",
-     "note": "3 lectures filed, 0 notes"
-    },
-    {
-     "at": "2026-11-16T21:10:00",
-     "status": "ok",
-     "note": "3 lectures filed, 1 notes"
-    },
-    {
-     "at": "2026-11-20T21:16:00",
-     "status": "ok",
-     "note": "0 lectures filed, 2 notes"
-    }
-   ]
-  },
-  "exam-prep": {
-   "label": "Exam prep",
-   "pack": "student",
-   "cadence": "manual",
-   "runs": [
-    {
-     "at": "2026-09-08T20:06:00",
-     "status": "ok",
-     "note": "0 practice sets, 0 weak topics"
-    },
-    {
-     "at": "2026-09-13T20:03:00",
-     "status": "ok",
-     "note": "4 practice sets, 1 weak topics"
-    },
-    {
-     "at": "2026-09-16T20:03:00",
-     "status": "ok",
-     "note": "1 practice sets, 0 weak topics"
-    },
-    {
-     "at": "2026-09-17T20:01:00",
-     "status": "ok",
-     "note": "0 practice sets, 0 weak topics"
-    },
-    {
-     "at": "2026-09-20T20:05:00",
-     "status": "ok",
-     "note": "1 practice sets, 3 weak topics"
-    },
-    {
-     "at": "2026-10-04T20:05:00",
-     "status": "ok",
-     "note": "0 practice sets, 0 weak topics"
-    },
-    {
-     "at": "2026-10-19T20:03:00",
-     "status": "ok",
-     "note": "1 practice sets, 3 weak topics"
-    },
-    {
-     "at": "2026-10-26T20:06:00",
-     "status": "ok",
-     "note": "4 practice sets, 2 weak topics"
-    },
-    {
-     "at": "2026-11-09T20:04:00",
-     "status": "ok",
-     "note": "3 practice sets, 1 weak topics"
-    }
-   ]
-  },
-  "your-move-refresh": {
-   "label": "Move refresh",
-   "pack": "core",
-   "cadence": "daily",
-   "runs": [
-    {
-     "at": "2026-09-07T07:35:00",
-     "status": "ok",
-     "note": "move kept, 3 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-09-08T07:33:00",
-     "status": "ok",
-     "note": "move kept, 0 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-09-09T07:31:00",
-     "status": "ok",
-     "note": "move kept, 2 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-09-10T07:33:00",
-     "status": "ok",
-     "note": "move kept, 2 rows ranked, 2 new"
-    },
-    {
-     "at": "2026-09-11T07:30:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-09-12T07:33:00",
-     "status": "ok",
-     "note": "move kept, 2 rows ranked, 2 new"
-    },
-    {
-     "at": "2026-09-13T07:33:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-09-14T07:31:00",
-     "status": "ok",
-     "note": "move kept, 3 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-09-15T07:30:00",
-     "status": "ok",
-     "note": "move kept, 2 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-09-17T07:32:00",
-     "status": "ok",
-     "note": "move kept, 3 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-09-18T07:36:00",
-     "status": "ok",
-     "note": "move kept, 0 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-09-19T07:36:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 2 new"
-    },
-    {
-     "at": "2026-09-21T07:30:00",
-     "status": "ok",
-     "note": "move kept, 0 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-09-23T07:36:00",
-     "status": "ok",
-     "note": "move kept, 3 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-09-24T07:32:00",
-     "status": "ok",
-     "note": "move kept, 0 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-09-25T07:31:00",
-     "status": "ok",
-     "note": "move kept, 0 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-09-26T07:31:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-09-28T07:36:00",
-     "status": "ok",
-     "note": "move kept, 4 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-09-29T07:30:00",
-     "status": "ok",
-     "note": "move kept, 4 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-09-30T07:35:00",
-     "status": "ok",
-     "note": "move kept, 0 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-10-01T07:33:00",
-     "status": "ok",
-     "note": "move kept, 3 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-10-02T07:33:00",
-     "status": "ok",
-     "note": "move kept, 0 rows ranked, 2 new"
-    },
-    {
-     "at": "2026-10-03T07:33:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-10-04T07:36:00",
-     "status": "ok",
-     "note": "move kept, 0 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-10-05T07:36:00",
-     "status": "ok",
-     "note": "move kept, 2 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-10-06T07:35:00",
-     "status": "ok",
-     "note": "move kept, 3 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-10-07T07:33:00",
-     "status": "ok",
-     "note": "move kept, 2 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-10-08T07:35:00",
-     "status": "ok",
-     "note": "move kept, 2 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-10-10T07:36:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-10-11T07:30:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-10-12T07:32:00",
-     "status": "ok",
-     "note": "move kept, 2 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-10-13T07:31:00",
-     "status": "ok",
-     "note": "move kept, 3 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-10-14T07:36:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-10-15T07:33:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 2 new"
-    },
-    {
-     "at": "2026-10-16T07:32:00",
-     "status": "partial",
-     "note": "one class page did not load"
-    },
-    {
-     "at": "2026-10-17T07:35:00",
-     "status": "ok",
-     "note": "move kept, 2 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-10-19T07:30:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-10-20T07:32:00",
-     "status": "ok",
-     "note": "move kept, 2 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-10-21T07:34:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 2 new"
-    },
-    {
-     "at": "2026-10-22T07:35:00",
-     "status": "ok",
-     "note": "move kept, 4 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-10-23T07:36:00",
-     "status": "ok",
-     "note": "move kept, 0 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-10-24T07:34:00",
-     "status": "ok",
-     "note": "move kept, 4 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-10-25T07:36:00",
-     "status": "ok",
-     "note": "move kept, 4 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-10-26T07:32:00",
-     "status": "ok",
-     "note": "move kept, 2 rows ranked, 2 new"
-    },
-    {
-     "at": "2026-10-27T07:30:00",
-     "status": "ok",
-     "note": "move kept, 3 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-10-28T07:31:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 2 new"
-    },
-    {
-     "at": "2026-10-29T07:31:00",
-     "status": "ok",
-     "note": "move kept, 2 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-10-30T07:34:00",
-     "status": "ok",
-     "note": "move kept, 0 rows ranked, 2 new"
-    },
-    {
-     "at": "2026-10-31T07:32:00",
-     "status": "ok",
-     "note": "move kept, 0 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-11-01T07:34:00",
-     "status": "ok",
-     "note": "move kept, 2 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-11-02T07:33:00",
-     "status": "ok",
-     "note": "move kept, 0 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-11-03T07:30:00",
-     "status": "ok",
-     "note": "move kept, 4 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-11-04T07:31:00",
-     "status": "ok",
-     "note": "move kept, 4 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-11-05T07:30:00",
-     "status": "ok",
-     "note": "move kept, 0 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-11-06T07:36:00",
-     "status": "ok",
-     "note": "move kept, 2 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-11-07T07:35:00",
-     "status": "ok",
-     "note": "move kept, 4 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-11-08T07:30:00",
-     "status": "ok",
-     "note": "move kept, 0 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-11-09T07:30:00",
-     "status": "ok",
-     "note": "move kept, 4 rows ranked, 2 new"
-    },
-    {
-     "at": "2026-11-10T07:36:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-11-11T07:31:00",
-     "status": "ok",
-     "note": "move kept, 3 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-11-12T07:34:00",
-     "status": "ok",
-     "note": "move kept, 3 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-11-13T07:36:00",
-     "status": "ok",
-     "note": "move kept, 3 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-11-14T07:36:00",
-     "status": "ok",
-     "note": "move kept, 2 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-11-15T07:36:00",
-     "status": "ok",
-     "note": "move kept, 2 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-11-16T07:31:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 2 new"
-    },
-    {
-     "at": "2026-11-17T07:30:00",
-     "status": "ok",
-     "note": "move kept, 0 rows ranked, 2 new"
-    },
-    {
-     "at": "2026-11-18T07:34:00",
-     "status": "ok",
-     "note": "move kept, 3 rows ranked, 1 new"
-    },
-    {
-     "at": "2026-11-19T07:36:00",
-     "status": "ok",
-     "note": "move kept, 3 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-11-20T07:30:00",
-     "status": "ok",
-     "note": "move kept, 0 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-11-21T07:35:00",
-     "status": "ok",
-     "note": "move kept, 4 rows ranked, 2 new"
-    },
-    {
-     "at": "2026-11-22T07:32:00",
-     "status": "ok",
-     "note": "move kept, 4 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-11-23T07:32:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-11-24T07:30:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 0 new"
-    },
-    {
-     "at": "2026-11-25T07:30:00",
-     "status": "ok",
-     "note": "move kept, 4 rows ranked, 2 new"
-    },
-    {
-     "at": "2026-11-26T07:30:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 3 new"
-    },
-    {
-     "at": "2026-11-27T07:32:00",
-     "status": "ok",
-     "note": "move kept, 3 rows ranked, 2 new"
-    },
-    {
-     "at": "2026-11-28T07:36:00",
-     "status": "ok",
-     "note": "move kept, 4 rows ranked, 2 new"
-    },
-    {
-     "at": "2026-11-29T07:31:00",
-     "status": "ok",
-     "note": "move kept, 1 rows ranked, 3 new"
-    }
-   ]
-  },
   "daily-read": {
    "label": "Daily read",
    "pack": "routine",
    "cadence": "daily",
    "runs": [
     {
-     "at": "2026-09-07T05:49:00",
+     "at": "2026-09-07T05:48:00",
      "status": "ok",
-     "note": "4 sources read, 2 picked"
+     "note": "2 sources read, 1 picked"
     },
     {
-     "at": "2026-09-08T05:47:00",
+     "at": "2026-09-08T05:49:00",
+     "status": "ok",
+     "note": "3 sources read, 0 picked"
+    },
+    {
+     "at": "2026-09-09T05:48:00",
+     "status": "ok",
+     "note": "1 sources read, 3 picked"
+    },
+    {
+     "at": "2026-09-10T05:46:00",
+     "status": "ok",
+     "note": "1 sources read, 3 picked"
+    },
+    {
+     "at": "2026-09-11T05:51:00",
      "status": "ok",
      "note": "0 sources read, 1 picked"
     },
     {
-     "at": "2026-09-09T05:45:00",
+     "at": "2026-09-12T05:51:00",
      "status": "ok",
-     "note": "3 sources read, 3 picked"
-    },
-    {
-     "at": "2026-09-10T05:49:00",
-     "status": "ok",
-     "note": "1 sources read, 2 picked"
-    },
-    {
-     "at": "2026-09-11T05:45:00",
-     "status": "ok",
-     "note": "1 sources read, 2 picked"
-    },
-    {
-     "at": "2026-09-12T05:48:00",
-     "status": "ok",
-     "note": "0 sources read, 2 picked"
+     "note": "3 sources read, 2 picked"
     },
     {
      "at": "2026-09-13T05:50:00",
      "status": "ok",
-     "note": "3 sources read, 2 picked"
+     "note": "0 sources read, 1 picked"
     },
     {
-     "at": "2026-09-14T05:47:00",
+     "at": "2026-09-14T05:50:00",
      "status": "ok",
-     "note": "1 sources read, 3 picked"
+     "note": "0 sources read, 0 picked"
     },
     {
-     "at": "2026-09-15T05:51:00",
-     "status": "ok",
-     "note": "1 sources read, 2 picked"
-    },
-    {
-     "at": "2026-09-16T05:51:00",
-     "status": "ok",
-     "note": "3 sources read, 2 picked"
-    },
-    {
-     "at": "2026-09-17T05:51:00",
-     "status": "ok",
-     "note": "1 sources read, 3 picked"
-    },
-    {
-     "at": "2026-09-18T05:48:00",
-     "status": "ok",
-     "note": "4 sources read, 0 picked"
-    },
-    {
-     "at": "2026-09-19T05:51:00",
+     "at": "2026-09-15T05:48:00",
      "status": "partial",
      "note": "one class page did not load"
     },
     {
-     "at": "2026-09-20T05:47:00",
-     "status": "ok",
-     "note": "3 sources read, 3 picked"
-    },
-    {
-     "at": "2026-09-21T05:50:00",
-     "status": "ok",
-     "note": "3 sources read, 3 picked"
-    },
-    {
-     "at": "2026-09-22T05:48:00",
-     "status": "ok",
-     "note": "3 sources read, 3 picked"
-    },
-    {
-     "at": "2026-09-23T05:49:00",
+     "at": "2026-09-16T05:50:00",
      "status": "ok",
      "note": "1 sources read, 3 picked"
     },
     {
-     "at": "2026-09-24T05:51:00",
+     "at": "2026-09-17T05:48:00",
      "status": "ok",
      "note": "2 sources read, 2 picked"
     },
     {
-     "at": "2026-09-25T05:48:00",
-     "status": "ok",
-     "note": "2 sources read, 1 picked"
-    },
-    {
-     "at": "2026-09-26T05:47:00",
-     "status": "ok",
-     "note": "0 sources read, 0 picked"
-    },
-    {
-     "at": "2026-09-27T05:49:00",
-     "status": "ok",
-     "note": "4 sources read, 2 picked"
-    },
-    {
-     "at": "2026-09-28T05:48:00",
-     "status": "ok",
-     "note": "4 sources read, 3 picked"
-    },
-    {
-     "at": "2026-09-29T05:45:00",
-     "status": "ok",
-     "note": "2 sources read, 3 picked"
-    },
-    {
-     "at": "2026-09-30T05:47:00",
-     "status": "ok",
-     "note": "0 sources read, 3 picked"
-    },
-    {
-     "at": "2026-10-01T05:46:00",
-     "status": "ok",
-     "note": "4 sources read, 1 picked"
-    },
-    {
-     "at": "2026-10-02T05:50:00",
-     "status": "ok",
-     "note": "3 sources read, 2 picked"
-    },
-    {
-     "at": "2026-10-03T05:47:00",
+     "at": "2026-09-18T05:48:00",
      "status": "ok",
      "note": "1 sources read, 2 picked"
     },
     {
-     "at": "2026-10-04T05:45:00",
-     "status": "ok",
-     "note": "2 sources read, 1 picked"
-    },
-    {
-     "at": "2026-10-05T05:50:00",
-     "status": "ok",
-     "note": "2 sources read, 3 picked"
-    },
-    {
-     "at": "2026-10-06T05:49:00",
-     "status": "ok",
-     "note": "4 sources read, 1 picked"
-    },
-    {
-     "at": "2026-10-07T05:47:00",
-     "status": "ok",
-     "note": "0 sources read, 0 picked"
-    },
-    {
-     "at": "2026-10-08T05:45:00",
-     "status": "ok",
-     "note": "0 sources read, 3 picked"
-    },
-    {
-     "at": "2026-10-09T05:47:00",
-     "status": "ok",
-     "note": "4 sources read, 0 picked"
-    },
-    {
-     "at": "2026-10-10T05:46:00",
-     "status": "ok",
-     "note": "0 sources read, 0 picked"
-    },
-    {
-     "at": "2026-10-11T05:51:00",
-     "status": "ok",
-     "note": "4 sources read, 2 picked"
-    },
-    {
-     "at": "2026-10-12T05:48:00",
-     "status": "ok",
-     "note": "1 sources read, 1 picked"
-    },
-    {
-     "at": "2026-10-13T05:45:00",
-     "status": "ok",
-     "note": "4 sources read, 0 picked"
-    },
-    {
-     "at": "2026-10-14T05:51:00",
-     "status": "ok",
-     "note": "4 sources read, 3 picked"
-    },
-    {
-     "at": "2026-10-15T05:50:00",
-     "status": "ok",
-     "note": "0 sources read, 0 picked"
-    },
-    {
-     "at": "2026-10-16T05:47:00",
-     "status": "ok",
-     "note": "1 sources read, 2 picked"
-    },
-    {
-     "at": "2026-10-17T05:47:00",
-     "status": "ok",
-     "note": "0 sources read, 0 picked"
-    },
-    {
-     "at": "2026-10-18T05:46:00",
-     "status": "ok",
-     "note": "0 sources read, 0 picked"
-    },
-    {
-     "at": "2026-10-19T05:45:00",
-     "status": "ok",
-     "note": "0 sources read, 3 picked"
-    },
-    {
-     "at": "2026-10-20T05:49:00",
-     "status": "ok",
-     "note": "0 sources read, 1 picked"
-    },
-    {
-     "at": "2026-10-21T05:48:00",
-     "status": "ok",
-     "note": "3 sources read, 2 picked"
-    },
-    {
-     "at": "2026-10-22T05:46:00",
-     "status": "ok",
-     "note": "3 sources read, 0 picked"
-    },
-    {
-     "at": "2026-10-23T05:48:00",
-     "status": "ok",
-     "note": "4 sources read, 1 picked"
-    },
-    {
-     "at": "2026-10-24T05:51:00",
-     "status": "ok",
-     "note": "3 sources read, 0 picked"
-    },
-    {
-     "at": "2026-10-25T05:48:00",
-     "status": "ok",
-     "note": "1 sources read, 2 picked"
-    },
-    {
-     "at": "2026-10-26T05:45:00",
-     "status": "skipped",
-     "note": "nothing new since the last run"
-    },
-    {
-     "at": "2026-10-27T05:50:00",
-     "status": "ok",
-     "note": "2 sources read, 3 picked"
-    },
-    {
-     "at": "2026-10-28T05:48:00",
-     "status": "ok",
-     "note": "2 sources read, 1 picked"
-    },
-    {
-     "at": "2026-10-29T05:45:00",
-     "status": "ok",
-     "note": "1 sources read, 3 picked"
-    },
-    {
-     "at": "2026-10-30T05:50:00",
-     "status": "ok",
-     "note": "1 sources read, 1 picked"
-    },
-    {
-     "at": "2026-10-31T05:49:00",
-     "status": "ok",
-     "note": "4 sources read, 1 picked"
-    },
-    {
-     "at": "2026-11-01T05:47:00",
-     "status": "ok",
-     "note": "1 sources read, 1 picked"
-    },
-    {
-     "at": "2026-11-02T05:47:00",
-     "status": "ok",
-     "note": "3 sources read, 1 picked"
-    },
-    {
-     "at": "2026-11-03T05:50:00",
-     "status": "ok",
-     "note": "1 sources read, 3 picked"
-    },
-    {
-     "at": "2026-11-04T05:49:00",
-     "status": "ok",
-     "note": "2 sources read, 3 picked"
-    },
-    {
-     "at": "2026-11-05T05:46:00",
-     "status": "ok",
-     "note": "3 sources read, 1 picked"
-    },
-    {
-     "at": "2026-11-06T05:49:00",
-     "status": "ok",
-     "note": "4 sources read, 0 picked"
-    },
-    {
-     "at": "2026-11-07T05:50:00",
-     "status": "ok",
-     "note": "3 sources read, 0 picked"
-    },
-    {
-     "at": "2026-11-08T05:50:00",
-     "status": "ok",
-     "note": "0 sources read, 3 picked"
-    },
-    {
-     "at": "2026-11-09T05:46:00",
-     "status": "ok",
-     "note": "1 sources read, 2 picked"
-    },
-    {
-     "at": "2026-11-10T05:51:00",
-     "status": "ok",
-     "note": "4 sources read, 2 picked"
-    },
-    {
-     "at": "2026-11-11T05:45:00",
+     "at": "2026-09-19T05:47:00",
      "status": "ok",
      "note": "0 sources read, 2 picked"
     },
     {
-     "at": "2026-11-12T05:47:00",
+     "at": "2026-09-20T05:51:00",
      "status": "ok",
-     "note": "3 sources read, 2 picked"
+     "note": "2 sources read, 2 picked"
     },
     {
-     "at": "2026-11-13T05:46:00",
-     "status": "ok",
-     "note": "1 sources read, 2 picked"
+     "at": "2026-09-21T05:47:00",
+     "status": "failed",
+     "note": "the connector did not answer"
     },
     {
-     "at": "2026-11-15T05:45:00",
-     "status": "ok",
-     "note": "2 sources read, 3 picked"
-    },
-    {
-     "at": "2026-11-16T05:47:00",
-     "status": "ok",
-     "note": "1 sources read, 3 picked"
-    },
-    {
-     "at": "2026-11-17T05:47:00",
-     "status": "ok",
-     "note": "2 sources read, 0 picked"
-    },
-    {
-     "at": "2026-11-18T05:45:00",
-     "status": "ok",
-     "note": "0 sources read, 3 picked"
-    },
-    {
-     "at": "2026-11-19T05:48:00",
-     "status": "ok",
-     "note": "2 sources read, 1 picked"
-    },
-    {
-     "at": "2026-11-20T05:49:00",
-     "status": "ok",
-     "note": "1 sources read, 1 picked"
-    },
-    {
-     "at": "2026-11-21T05:45:00",
-     "status": "ok",
-     "note": "3 sources read, 2 picked"
-    },
-    {
-     "at": "2026-11-22T05:51:00",
-     "status": "ok",
-     "note": "2 sources read, 0 picked"
-    },
-    {
-     "at": "2026-11-23T05:45:00",
+     "at": "2026-09-22T05:51:00",
      "status": "ok",
      "note": "1 sources read, 0 picked"
     },
     {
-     "at": "2026-11-24T05:48:00",
+     "at": "2026-09-23T05:49:00",
+     "status": "ok",
+     "note": "4 sources read, 3 picked"
+    },
+    {
+     "at": "2026-09-24T05:45:00",
+     "status": "ok",
+     "note": "0 sources read, 0 picked"
+    },
+    {
+     "at": "2026-09-25T05:51:00",
+     "status": "ok",
+     "note": "4 sources read, 0 picked"
+    },
+    {
+     "at": "2026-09-26T05:50:00",
+     "status": "ok",
+     "note": "3 sources read, 1 picked"
+    },
+    {
+     "at": "2026-09-27T05:45:00",
+     "status": "ok",
+     "note": "0 sources read, 1 picked"
+    },
+    {
+     "at": "2026-09-28T05:50:00",
+     "status": "ok",
+     "note": "1 sources read, 0 picked"
+    },
+    {
+     "at": "2026-09-29T05:47:00",
+     "status": "ok",
+     "note": "0 sources read, 0 picked"
+    },
+    {
+     "at": "2026-09-30T05:51:00",
+     "status": "ok",
+     "note": "2 sources read, 2 picked"
+    },
+    {
+     "at": "2026-10-01T05:48:00",
      "status": "ok",
      "note": "2 sources read, 0 picked"
     },
     {
-     "at": "2026-11-25T05:47:00",
+     "at": "2026-10-02T05:49:00",
      "status": "ok",
-     "note": "4 sources read, 1 picked"
+     "note": "0 sources read, 3 picked"
     },
     {
-     "at": "2026-11-26T05:47:00",
+     "at": "2026-10-03T05:48:00",
      "status": "ok",
      "note": "3 sources read, 3 picked"
     },
     {
-     "at": "2026-11-27T05:50:00",
-     "status": "ok",
-     "note": "3 sources read, 0 picked"
-    },
-    {
-     "at": "2026-11-28T05:48:00",
+     "at": "2026-10-04T05:48:00",
      "status": "ok",
      "note": "4 sources read, 1 picked"
     },
     {
-     "at": "2026-11-29T05:46:00",
+     "at": "2026-10-05T05:46:00",
+     "status": "ok",
+     "note": "0 sources read, 3 picked"
+    },
+    {
+     "at": "2026-10-06T05:45:00",
+     "status": "ok",
+     "note": "3 sources read, 0 picked"
+    },
+    {
+     "at": "2026-10-07T05:51:00",
+     "status": "ok",
+     "note": "0 sources read, 1 picked"
+    },
+    {
+     "at": "2026-10-08T05:48:00",
+     "status": "ok",
+     "note": "2 sources read, 1 picked"
+    },
+    {
+     "at": "2026-10-09T05:51:00",
+     "status": "ok",
+     "note": "0 sources read, 2 picked"
+    },
+    {
+     "at": "2026-10-10T05:47:00",
+     "status": "ok",
+     "note": "1 sources read, 0 picked"
+    },
+    {
+     "at": "2026-10-11T05:45:00",
+     "status": "ok",
+     "note": "3 sources read, 2 picked"
+    },
+    {
+     "at": "2026-10-12T05:48:00",
+     "status": "ok",
+     "note": "0 sources read, 0 picked"
+    },
+    {
+     "at": "2026-10-13T05:49:00",
+     "status": "ok",
+     "note": "1 sources read, 3 picked"
+    },
+    {
+     "at": "2026-10-15T05:50:00",
+     "status": "ok",
+     "note": "3 sources read, 3 picked"
+    },
+    {
+     "at": "2026-10-16T05:50:00",
+     "status": "ok",
+     "note": "0 sources read, 2 picked"
+    },
+    {
+     "at": "2026-10-17T05:51:00",
+     "status": "ok",
+     "note": "3 sources read, 3 picked"
+    },
+    {
+     "at": "2026-10-18T05:47:00",
      "status": "ok",
      "note": "4 sources read, 2 picked"
-    }
-   ]
-  },
-  "events-scan": {
-   "label": "Events scan",
-   "pack": "routine",
-   "cadence": "daily",
-   "runs": [
-    {
-     "at": "2026-09-07T21:01:00",
-     "status": "failed",
-     "note": "the connector did not answer"
     },
     {
-     "at": "2026-09-08T21:00:00",
+     "at": "2026-10-19T05:51:00",
      "status": "ok",
-     "note": "2 events found, 3 added to calendar"
+     "note": "4 sources read, 2 picked"
     },
     {
-     "at": "2026-09-09T21:05:00",
-     "status": "ok",
-     "note": "1 events found, 3 added to calendar"
-    },
-    {
-     "at": "2026-09-10T21:01:00",
-     "status": "ok",
-     "note": "0 events found, 3 added to calendar"
-    },
-    {
-     "at": "2026-09-11T21:05:00",
-     "status": "ok",
-     "note": "2 events found, 1 added to calendar"
-    },
-    {
-     "at": "2026-09-12T21:04:00",
-     "status": "ok",
-     "note": "2 events found, 0 added to calendar"
-    },
-    {
-     "at": "2026-09-13T21:06:00",
-     "status": "failed",
-     "note": "the connector did not answer"
-    },
-    {
-     "at": "2026-09-14T21:00:00",
-     "status": "ok",
-     "note": "0 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-09-15T21:02:00",
-     "status": "ok",
-     "note": "0 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-09-16T21:01:00",
-     "status": "ok",
-     "note": "3 events found, 0 added to calendar"
-    },
-    {
-     "at": "2026-09-17T21:01:00",
-     "status": "ok",
-     "note": "2 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-09-18T21:00:00",
-     "status": "ok",
-     "note": "3 events found, 3 added to calendar"
-    },
-    {
-     "at": "2026-09-19T21:00:00",
-     "status": "ok",
-     "note": "4 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-09-20T21:00:00",
-     "status": "skipped",
-     "note": "nothing new since the last run"
-    },
-    {
-     "at": "2026-09-21T21:05:00",
-     "status": "ok",
-     "note": "2 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-09-22T21:06:00",
-     "status": "ok",
-     "note": "0 events found, 0 added to calendar"
-    },
-    {
-     "at": "2026-09-23T21:05:00",
-     "status": "ok",
-     "note": "2 events found, 1 added to calendar"
-    },
-    {
-     "at": "2026-09-24T21:06:00",
-     "status": "failed",
-     "note": "the connector did not answer"
-    },
-    {
-     "at": "2026-09-25T21:03:00",
-     "status": "ok",
-     "note": "4 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-09-26T21:02:00",
-     "status": "ok",
-     "note": "2 events found, 1 added to calendar"
-    },
-    {
-     "at": "2026-09-27T21:00:00",
-     "status": "skipped",
-     "note": "nothing new since the last run"
-    },
-    {
-     "at": "2026-09-28T21:01:00",
-     "status": "ok",
-     "note": "3 events found, 0 added to calendar"
-    },
-    {
-     "at": "2026-09-29T21:04:00",
-     "status": "ok",
-     "note": "1 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-09-30T21:01:00",
-     "status": "ok",
-     "note": "1 events found, 1 added to calendar"
-    },
-    {
-     "at": "2026-10-01T21:03:00",
+     "at": "2026-10-20T05:49:00",
      "status": "partial",
      "note": "one class page did not load"
     },
     {
-     "at": "2026-10-02T21:06:00",
+     "at": "2026-10-21T05:50:00",
      "status": "ok",
-     "note": "0 events found, 0 added to calendar"
+     "note": "3 sources read, 3 picked"
     },
     {
-     "at": "2026-10-03T21:01:00",
+     "at": "2026-10-22T05:47:00",
      "status": "ok",
-     "note": "4 events found, 3 added to calendar"
+     "note": "1 sources read, 3 picked"
     },
     {
-     "at": "2026-10-04T21:02:00",
+     "at": "2026-10-23T05:46:00",
      "status": "ok",
-     "note": "4 events found, 3 added to calendar"
+     "note": "2 sources read, 3 picked"
     },
     {
-     "at": "2026-10-05T21:03:00",
+     "at": "2026-10-24T05:51:00",
      "status": "ok",
-     "note": "1 events found, 1 added to calendar"
+     "note": "0 sources read, 2 picked"
     },
     {
-     "at": "2026-10-06T21:04:00",
+     "at": "2026-10-25T05:47:00",
      "status": "ok",
-     "note": "4 events found, 2 added to calendar"
+     "note": "4 sources read, 1 picked"
     },
     {
-     "at": "2026-10-07T21:03:00",
+     "at": "2026-10-26T05:47:00",
      "status": "ok",
-     "note": "2 events found, 3 added to calendar"
+     "note": "4 sources read, 3 picked"
     },
     {
-     "at": "2026-10-08T21:06:00",
-     "status": "partial",
-     "note": "one class page did not load"
-    },
-    {
-     "at": "2026-10-09T21:04:00",
+     "at": "2026-10-27T05:46:00",
      "status": "ok",
-     "note": "2 events found, 2 added to calendar"
+     "note": "3 sources read, 3 picked"
     },
     {
-     "at": "2026-10-10T21:06:00",
+     "at": "2026-10-28T05:49:00",
+     "status": "ok",
+     "note": "1 sources read, 2 picked"
+    },
+    {
+     "at": "2026-10-30T05:51:00",
+     "status": "ok",
+     "note": "2 sources read, 0 picked"
+    },
+    {
+     "at": "2026-10-31T05:51:00",
+     "status": "ok",
+     "note": "4 sources read, 2 picked"
+    },
+    {
+     "at": "2026-11-01T05:51:00",
+     "status": "ok",
+     "note": "4 sources read, 2 picked"
+    },
+    {
+     "at": "2026-11-02T05:46:00",
+     "status": "ok",
+     "note": "4 sources read, 1 picked"
+    },
+    {
+     "at": "2026-11-03T05:49:00",
+     "status": "ok",
+     "note": "2 sources read, 2 picked"
+    },
+    {
+     "at": "2026-11-04T05:46:00",
+     "status": "ok",
+     "note": "4 sources read, 1 picked"
+    },
+    {
+     "at": "2026-11-06T05:50:00",
+     "status": "ok",
+     "note": "0 sources read, 2 picked"
+    },
+    {
+     "at": "2026-11-07T05:47:00",
+     "status": "ok",
+     "note": "2 sources read, 0 picked"
+    },
+    {
+     "at": "2026-11-08T05:46:00",
+     "status": "ok",
+     "note": "0 sources read, 0 picked"
+    },
+    {
+     "at": "2026-11-09T05:47:00",
+     "status": "ok",
+     "note": "3 sources read, 1 picked"
+    },
+    {
+     "at": "2026-11-10T05:51:00",
+     "status": "ok",
+     "note": "0 sources read, 3 picked"
+    },
+    {
+     "at": "2026-11-11T05:51:00",
+     "status": "ok",
+     "note": "1 sources read, 2 picked"
+    },
+    {
+     "at": "2026-11-13T05:45:00",
+     "status": "ok",
+     "note": "0 sources read, 0 picked"
+    },
+    {
+     "at": "2026-11-15T05:51:00",
+     "status": "ok",
+     "note": "3 sources read, 0 picked"
+    },
+    {
+     "at": "2026-11-16T05:47:00",
+     "status": "ok",
+     "note": "0 sources read, 0 picked"
+    },
+    {
+     "at": "2026-11-17T05:46:00",
+     "status": "ok",
+     "note": "0 sources read, 3 picked"
+    },
+    {
+     "at": "2026-11-18T05:46:00",
+     "status": "ok",
+     "note": "1 sources read, 1 picked"
+    },
+    {
+     "at": "2026-11-20T05:51:00",
+     "status": "ok",
+     "note": "4 sources read, 0 picked"
+    },
+    {
+     "at": "2026-11-21T05:45:00",
+     "status": "ok",
+     "note": "4 sources read, 3 picked"
+    },
+    {
+     "at": "2026-11-22T05:50:00",
+     "status": "ok",
+     "note": "0 sources read, 1 picked"
+    },
+    {
+     "at": "2026-11-23T05:48:00",
+     "status": "ok",
+     "note": "3 sources read, 0 picked"
+    },
+    {
+     "at": "2026-11-24T05:48:00",
+     "status": "ok",
+     "note": "0 sources read, 2 picked"
+    },
+    {
+     "at": "2026-11-25T05:48:00",
+     "status": "ok",
+     "note": "1 sources read, 0 picked"
+    },
+    {
+     "at": "2026-11-26T05:51:00",
+     "status": "ok",
+     "note": "0 sources read, 1 picked"
+    },
+    {
+     "at": "2026-11-27T05:51:00",
+     "status": "ok",
+     "note": "2 sources read, 1 picked"
+    },
+    {
+     "at": "2026-11-28T05:50:00",
+     "status": "ok",
+     "note": "3 sources read, 0 picked"
+    },
+    {
+     "at": "2026-11-29T05:45:00",
      "status": "skipped",
      "note": "nothing new since the last run"
-    },
-    {
-     "at": "2026-10-11T21:05:00",
-     "status": "partial",
-     "note": "one class page did not load"
-    },
-    {
-     "at": "2026-10-12T21:04:00",
-     "status": "ok",
-     "note": "1 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-10-13T21:04:00",
-     "status": "ok",
-     "note": "4 events found, 1 added to calendar"
-    },
-    {
-     "at": "2026-10-14T21:01:00",
-     "status": "ok",
-     "note": "1 events found, 1 added to calendar"
-    },
-    {
-     "at": "2026-10-15T21:01:00",
-     "status": "ok",
-     "note": "2 events found, 0 added to calendar"
-    },
-    {
-     "at": "2026-10-16T21:04:00",
-     "status": "ok",
-     "note": "3 events found, 1 added to calendar"
-    },
-    {
-     "at": "2026-10-17T21:06:00",
-     "status": "ok",
-     "note": "0 events found, 0 added to calendar"
-    },
-    {
-     "at": "2026-10-18T21:06:00",
-     "status": "ok",
-     "note": "3 events found, 1 added to calendar"
-    },
-    {
-     "at": "2026-10-19T21:03:00",
-     "status": "ok",
-     "note": "0 events found, 0 added to calendar"
-    },
-    {
-     "at": "2026-10-20T21:04:00",
-     "status": "ok",
-     "note": "1 events found, 1 added to calendar"
-    },
-    {
-     "at": "2026-10-21T21:03:00",
-     "status": "ok",
-     "note": "2 events found, 0 added to calendar"
-    },
-    {
-     "at": "2026-10-22T21:03:00",
-     "status": "ok",
-     "note": "0 events found, 1 added to calendar"
-    },
-    {
-     "at": "2026-10-23T21:04:00",
-     "status": "ok",
-     "note": "3 events found, 0 added to calendar"
-    },
-    {
-     "at": "2026-10-24T21:01:00",
-     "status": "ok",
-     "note": "0 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-10-25T21:00:00",
-     "status": "ok",
-     "note": "0 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-10-26T21:05:00",
-     "status": "ok",
-     "note": "4 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-10-27T21:02:00",
-     "status": "ok",
-     "note": "2 events found, 0 added to calendar"
-    },
-    {
-     "at": "2026-10-28T21:05:00",
-     "status": "ok",
-     "note": "0 events found, 0 added to calendar"
-    },
-    {
-     "at": "2026-10-29T21:06:00",
-     "status": "ok",
-     "note": "3 events found, 0 added to calendar"
-    },
-    {
-     "at": "2026-10-30T21:00:00",
-     "status": "ok",
-     "note": "0 events found, 3 added to calendar"
-    },
-    {
-     "at": "2026-10-31T21:06:00",
-     "status": "ok",
-     "note": "1 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-11-01T21:04:00",
-     "status": "ok",
-     "note": "1 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-11-02T21:00:00",
-     "status": "ok",
-     "note": "2 events found, 3 added to calendar"
-    },
-    {
-     "at": "2026-11-04T21:06:00",
-     "status": "ok",
-     "note": "3 events found, 0 added to calendar"
-    },
-    {
-     "at": "2026-11-05T21:06:00",
-     "status": "ok",
-     "note": "4 events found, 3 added to calendar"
-    },
-    {
-     "at": "2026-11-06T21:01:00",
-     "status": "ok",
-     "note": "3 events found, 3 added to calendar"
-    },
-    {
-     "at": "2026-11-07T21:02:00",
-     "status": "ok",
-     "note": "0 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-11-08T21:01:00",
-     "status": "ok",
-     "note": "1 events found, 0 added to calendar"
-    },
-    {
-     "at": "2026-11-09T21:04:00",
-     "status": "ok",
-     "note": "3 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-11-10T21:04:00",
-     "status": "skipped",
-     "note": "nothing new since the last run"
-    },
-    {
-     "at": "2026-11-11T21:04:00",
-     "status": "ok",
-     "note": "1 events found, 3 added to calendar"
-    },
-    {
-     "at": "2026-11-13T21:02:00",
-     "status": "ok",
-     "note": "2 events found, 3 added to calendar"
-    },
-    {
-     "at": "2026-11-14T21:05:00",
-     "status": "skipped",
-     "note": "nothing new since the last run"
-    },
-    {
-     "at": "2026-11-16T21:05:00",
-     "status": "ok",
-     "note": "1 events found, 3 added to calendar"
-    },
-    {
-     "at": "2026-11-17T21:06:00",
-     "status": "ok",
-     "note": "2 events found, 1 added to calendar"
-    },
-    {
-     "at": "2026-11-18T21:06:00",
-     "status": "ok",
-     "note": "0 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-11-19T21:06:00",
-     "status": "ok",
-     "note": "1 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-11-20T21:05:00",
-     "status": "ok",
-     "note": "0 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-11-21T21:01:00",
-     "status": "skipped",
-     "note": "nothing new since the last run"
-    },
-    {
-     "at": "2026-11-22T21:00:00",
-     "status": "partial",
-     "note": "one class page did not load"
-    },
-    {
-     "at": "2026-11-23T21:03:00",
-     "status": "ok",
-     "note": "3 events found, 3 added to calendar"
-    },
-    {
-     "at": "2026-11-24T21:01:00",
-     "status": "ok",
-     "note": "1 events found, 0 added to calendar"
-    },
-    {
-     "at": "2026-11-25T21:00:00",
-     "status": "ok",
-     "note": "4 events found, 2 added to calendar"
-    },
-    {
-     "at": "2026-11-26T21:02:00",
-     "status": "ok",
-     "note": "0 events found, 1 added to calendar"
-    },
-    {
-     "at": "2026-11-27T21:06:00",
-     "status": "skipped",
-     "note": "nothing new since the last run"
-    },
-    {
-     "at": "2026-11-28T21:03:00",
-     "status": "partial",
-     "note": "the club calendar page timed out"
-    }
-   ]
-  },
-  "oracle-scan": {
-   "label": "Oracle scan",
-   "pack": "routine",
-   "cadence": "weekly",
-   "runs": [
-    {
-     "at": "2026-09-13T18:36:00",
-     "status": "ok",
-     "note": "1 threads grown, 2 new"
-    },
-    {
-     "at": "2026-09-20T18:31:00",
-     "status": "ok",
-     "note": "0 threads grown, 1 new"
-    },
-    {
-     "at": "2026-09-27T18:30:00",
-     "status": "ok",
-     "note": "1 threads grown, 0 new"
-    },
-    {
-     "at": "2026-10-04T18:35:00",
-     "status": "ok",
-     "note": "4 threads grown, 2 new"
-    },
-    {
-     "at": "2026-10-11T18:34:00",
-     "status": "ok",
-     "note": "1 threads grown, 2 new"
-    },
-    {
-     "at": "2026-10-18T18:30:00",
-     "status": "ok",
-     "note": "0 threads grown, 2 new"
-    },
-    {
-     "at": "2026-10-25T18:35:00",
-     "status": "ok",
-     "note": "2 threads grown, 0 new"
-    },
-    {
-     "at": "2026-11-01T18:31:00",
-     "status": "ok",
-     "note": "4 threads grown, 2 new"
-    },
-    {
-     "at": "2026-11-08T18:30:00",
-     "status": "ok",
-     "note": "3 threads grown, 0 new"
-    },
-    {
-     "at": "2026-11-15T18:34:00",
-     "status": "ok",
-     "note": "2 threads grown, 3 new"
-    },
-    {
-     "at": "2026-11-22T18:30:00",
-     "status": "ok",
-     "note": "3 threads grown, 0 new"
-    },
-    {
-     "at": "2026-11-29T18:30:00",
-     "status": "ok",
-     "note": "4 threads grown, 2 new"
     }
    ]
   },
@@ -3109,399 +2119,424 @@
    "cadence": "daily",
    "runs": [
     {
-     "at": "2026-09-07T12:00:00",
+     "at": "2026-09-07T12:01:00",
+     "status": "ok",
+     "note": "1 files, 0 MB"
+    },
+    {
+     "at": "2026-09-08T12:06:00",
+     "status": "ok",
+     "note": "1 files, 3 MB"
+    },
+    {
+     "at": "2026-09-09T12:00:00",
+     "status": "ok",
+     "note": "1 files, 1 MB"
+    },
+    {
+     "at": "2026-09-10T12:02:00",
      "status": "ok",
      "note": "2 files, 1 MB"
     },
     {
-     "at": "2026-09-09T12:06:00",
+     "at": "2026-09-11T12:01:00",
      "status": "ok",
-     "note": "0 files, 2 MB"
+     "note": "3 files, 0 MB"
     },
     {
-     "at": "2026-09-10T12:05:00",
+     "at": "2026-09-12T12:06:00",
      "status": "ok",
-     "note": "4 files, 1 MB"
+     "note": "1 files, 3 MB"
     },
     {
-     "at": "2026-09-11T12:06:00",
+     "at": "2026-09-13T12:03:00",
      "status": "ok",
      "note": "1 files, 2 MB"
     },
     {
-     "at": "2026-09-12T12:04:00",
+     "at": "2026-09-14T12:03:00",
      "status": "ok",
-     "note": "2 files, 3 MB"
+     "note": "1 files, 0 MB"
     },
     {
-     "at": "2026-09-13T12:02:00",
+     "at": "2026-09-15T12:01:00",
      "status": "ok",
-     "note": "2 files, 1 MB"
-    },
-    {
-     "at": "2026-09-15T12:05:00",
-     "status": "ok",
-     "note": "2 files, 1 MB"
+     "note": "0 files, 2 MB"
     },
     {
      "at": "2026-09-16T12:04:00",
      "status": "ok",
-     "note": "0 files, 0 MB"
+     "note": "4 files, 2 MB"
     },
     {
-     "at": "2026-09-17T12:04:00",
-     "status": "ok",
-     "note": "4 files, 1 MB"
-    },
-    {
-     "at": "2026-09-18T12:05:00",
+     "at": "2026-09-17T12:01:00",
      "status": "ok",
      "note": "4 files, 2 MB"
     },
     {
-     "at": "2026-09-19T12:02:00",
-     "status": "ok",
-     "note": "1 files, 0 MB"
-    },
-    {
-     "at": "2026-09-20T12:05:00",
+     "at": "2026-09-18T12:02:00",
      "status": "ok",
      "note": "3 files, 1 MB"
     },
     {
-     "at": "2026-09-21T12:01:00",
+     "at": "2026-09-19T12:05:00",
      "status": "ok",
-     "note": "3 files, 3 MB"
+     "note": "1 files, 1 MB"
     },
     {
-     "at": "2026-09-22T12:00:00",
-     "status": "ok",
-     "note": "0 files, 0 MB"
-    },
-    {
-     "at": "2026-09-23T12:01:00",
-     "status": "ok",
-     "note": "2 files, 0 MB"
-    },
-    {
-     "at": "2026-09-24T12:00:00",
-     "status": "ok",
-     "note": "3 files, 1 MB"
-    },
-    {
-     "at": "2026-09-25T12:01:00",
-     "status": "ok",
-     "note": "3 files, 1 MB"
-    },
-    {
-     "at": "2026-09-26T12:02:00",
-     "status": "ok",
-     "note": "3 files, 2 MB"
-    },
-    {
-     "at": "2026-09-27T12:03:00",
-     "status": "ok",
-     "note": "4 files, 1 MB"
-    },
-    {
-     "at": "2026-09-28T12:06:00",
-     "status": "ok",
-     "note": "2 files, 1 MB"
-    },
-    {
-     "at": "2026-09-29T12:06:00",
+     "at": "2026-09-20T12:06:00",
      "status": "ok",
      "note": "0 files, 3 MB"
     },
     {
-     "at": "2026-09-30T12:01:00",
+     "at": "2026-09-21T12:04:00",
+     "status": "ok",
+     "note": "4 files, 1 MB"
+    },
+    {
+     "at": "2026-09-22T12:06:00",
      "status": "ok",
      "note": "4 files, 3 MB"
     },
     {
-     "at": "2026-10-01T12:00:00",
+     "at": "2026-09-23T12:02:00",
+     "status": "ok",
+     "note": "2 files, 2 MB"
+    },
+    {
+     "at": "2026-09-24T12:00:00",
+     "status": "ok",
+     "note": "3 files, 0 MB"
+    },
+    {
+     "at": "2026-09-25T12:01:00",
      "status": "ok",
      "note": "1 files, 2 MB"
     },
     {
-     "at": "2026-10-02T12:06:00",
+     "at": "2026-09-26T12:01:00",
      "status": "ok",
-     "note": "1 files, 3 MB"
+     "note": "2 files, 0 MB"
     },
     {
-     "at": "2026-10-03T12:01:00",
+     "at": "2026-09-27T12:04:00",
+     "status": "ok",
+     "note": "0 files, 2 MB"
+    },
+    {
+     "at": "2026-09-28T12:02:00",
      "status": "ok",
      "note": "0 files, 0 MB"
     },
     {
-     "at": "2026-10-04T12:04:00",
+     "at": "2026-09-29T12:04:00",
      "status": "ok",
-     "note": "2 files, 1 MB"
+     "note": "2 files, 3 MB"
+    },
+    {
+     "at": "2026-09-30T12:03:00",
+     "status": "ok",
+     "note": "0 files, 3 MB"
+    },
+    {
+     "at": "2026-10-01T12:00:00",
+     "status": "ok",
+     "note": "4 files, 1 MB"
+    },
+    {
+     "at": "2026-10-02T12:01:00",
+     "status": "ok",
+     "note": "4 files, 1 MB"
+    },
+    {
+     "at": "2026-10-03T12:00:00",
+     "status": "ok",
+     "note": "0 files, 0 MB"
+    },
+    {
+     "at": "2026-10-04T12:06:00",
+     "status": "ok",
+     "note": "2 files, 0 MB"
     },
     {
      "at": "2026-10-05T12:05:00",
      "status": "ok",
-     "note": "1 files, 3 MB"
+     "note": "4 files, 1 MB"
     },
     {
      "at": "2026-10-06T12:00:00",
      "status": "ok",
-     "note": "3 files, 2 MB"
+     "note": "0 files, 1 MB"
     },
     {
-     "at": "2026-10-07T12:01:00",
+     "at": "2026-10-07T12:00:00",
      "status": "ok",
-     "note": "0 files, 0 MB"
+     "note": "4 files, 2 MB"
     },
     {
-     "at": "2026-10-08T12:05:00",
+     "at": "2026-10-08T12:06:00",
+     "status": "ok",
+     "note": "1 files, 1 MB"
+    },
+    {
+     "at": "2026-10-09T12:01:00",
+     "status": "ok",
+     "note": "3 files, 3 MB"
+    },
+    {
+     "at": "2026-10-10T12:04:00",
+     "status": "ok",
+     "note": "3 files, 3 MB"
+    },
+    {
+     "at": "2026-10-11T12:06:00",
      "status": "ok",
      "note": "3 files, 0 MB"
     },
     {
-     "at": "2026-10-10T12:03:00",
+     "at": "2026-10-12T12:06:00",
      "status": "ok",
-     "note": "0 files, 0 MB"
+     "note": "2 files, 3 MB"
     },
     {
-     "at": "2026-10-11T12:01:00",
+     "at": "2026-10-13T12:06:00",
      "status": "ok",
-     "note": "0 files, 1 MB"
+     "note": "2 files, 3 MB"
     },
     {
-     "at": "2026-10-12T12:04:00",
+     "at": "2026-10-14T12:01:00",
      "status": "ok",
-     "note": "4 files, 0 MB"
-    },
-    {
-     "at": "2026-10-13T12:01:00",
-     "status": "ok",
-     "note": "0 files, 2 MB"
-    },
-    {
-     "at": "2026-10-14T12:02:00",
-     "status": "ok",
-     "note": "1 files, 0 MB"
+     "note": "1 files, 2 MB"
     },
     {
      "at": "2026-10-15T12:00:00",
      "status": "ok",
-     "note": "2 files, 0 MB"
+     "note": "0 files, 2 MB"
     },
     {
-     "at": "2026-10-16T12:02:00",
-     "status": "ok",
-     "note": "4 files, 2 MB"
-    },
-    {
-     "at": "2026-10-18T12:04:00",
-     "status": "ok",
-     "note": "4 files, 2 MB"
-    },
-    {
-     "at": "2026-10-19T12:03:00",
-     "status": "ok",
-     "note": "2 files, 3 MB"
-    },
-    {
-     "at": "2026-10-20T12:06:00",
-     "status": "ok",
-     "note": "1 files, 3 MB"
-    },
-    {
-     "at": "2026-10-21T12:01:00",
-     "status": "ok",
-     "note": "1 files, 0 MB"
-    },
-    {
-     "at": "2026-10-22T12:01:00",
-     "status": "ok",
-     "note": "2 files, 3 MB"
-    },
-    {
-     "at": "2026-10-23T12:05:00",
-     "status": "ok",
-     "note": "0 files, 0 MB"
-    },
-    {
-     "at": "2026-10-25T12:03:00",
-     "status": "ok",
-     "note": "3 files, 2 MB"
-    },
-    {
-     "at": "2026-10-26T12:04:00",
-     "status": "ok",
-     "note": "3 files, 2 MB"
-    },
-    {
-     "at": "2026-10-27T12:05:00",
-     "status": "ok",
-     "note": "3 files, 2 MB"
-    },
-    {
-     "at": "2026-10-28T12:00:00",
-     "status": "ok",
-     "note": "2 files, 2 MB"
-    },
-    {
-     "at": "2026-10-29T12:02:00",
-     "status": "ok",
-     "note": "1 files, 2 MB"
-    },
-    {
-     "at": "2026-10-30T12:04:00",
-     "status": "ok",
-     "note": "2 files, 3 MB"
-    },
-    {
-     "at": "2026-10-31T12:04:00",
-     "status": "ok",
-     "note": "4 files, 2 MB"
-    },
-    {
-     "at": "2026-11-01T12:05:00",
-     "status": "ok",
-     "note": "2 files, 1 MB"
-    },
-    {
-     "at": "2026-11-02T12:05:00",
+     "at": "2026-10-16T12:04:00",
      "status": "ok",
      "note": "3 files, 1 MB"
     },
     {
-     "at": "2026-11-03T12:03:00",
-     "status": "ok",
-     "note": "0 files, 2 MB"
-    },
-    {
-     "at": "2026-11-04T12:03:00",
-     "status": "ok",
-     "note": "3 files, 0 MB"
-    },
-    {
-     "at": "2026-11-05T12:02:00",
-     "status": "ok",
-     "note": "0 files, 2 MB"
-    },
-    {
-     "at": "2026-11-06T12:05:00",
-     "status": "ok",
-     "note": "2 files, 3 MB"
-    },
-    {
-     "at": "2026-11-07T12:03:00",
-     "status": "ok",
-     "note": "3 files, 0 MB"
-    },
-    {
-     "at": "2026-11-08T12:00:00",
-     "status": "ok",
-     "note": "1 files, 1 MB"
-    },
-    {
-     "at": "2026-11-09T12:04:00",
-     "status": "ok",
-     "note": "4 files, 1 MB"
-    },
-    {
-     "at": "2026-11-10T12:00:00",
-     "status": "ok",
-     "note": "3 files, 2 MB"
-    },
-    {
-     "at": "2026-11-11T12:04:00",
-     "status": "ok",
-     "note": "2 files, 0 MB"
-    },
-    {
-     "at": "2026-11-12T12:02:00",
-     "status": "ok",
-     "note": "2 files, 2 MB"
-    },
-    {
-     "at": "2026-11-13T12:06:00",
-     "status": "ok",
-     "note": "0 files, 3 MB"
-    },
-    {
-     "at": "2026-11-14T12:00:00",
-     "status": "ok",
-     "note": "2 files, 2 MB"
-    },
-    {
-     "at": "2026-11-15T12:03:00",
-     "status": "ok",
-     "note": "0 files, 2 MB"
-    },
-    {
-     "at": "2026-11-16T12:01:00",
-     "status": "ok",
-     "note": "2 files, 2 MB"
-    },
-    {
-     "at": "2026-11-17T12:06:00",
-     "status": "ok",
-     "note": "4 files, 1 MB"
-    },
-    {
-     "at": "2026-11-18T12:06:00",
-     "status": "ok",
-     "note": "1 files, 2 MB"
-    },
-    {
-     "at": "2026-11-19T12:04:00",
+     "at": "2026-10-17T12:06:00",
      "status": "ok",
      "note": "3 files, 3 MB"
     },
     {
-     "at": "2026-11-20T12:04:00",
+     "at": "2026-10-18T12:00:00",
      "status": "ok",
      "note": "0 files, 0 MB"
     },
     {
-     "at": "2026-11-21T12:03:00",
+     "at": "2026-10-19T12:05:00",
      "status": "ok",
-     "note": "3 files, 3 MB"
+     "note": "4 files, 2 MB"
     },
     {
-     "at": "2026-11-22T12:01:00",
+     "at": "2026-10-20T12:02:00",
      "status": "ok",
-     "note": "3 files, 3 MB"
+     "note": "4 files, 0 MB"
     },
     {
-     "at": "2026-11-23T12:03:00",
+     "at": "2026-10-21T12:02:00",
      "status": "ok",
-     "note": "1 files, 1 MB"
+     "note": "1 files, 0 MB"
     },
     {
-     "at": "2026-11-24T12:06:00",
+     "at": "2026-10-22T12:00:00",
      "status": "ok",
-     "note": "2 files, 2 MB"
+     "note": "1 files, 0 MB"
     },
     {
-     "at": "2026-11-25T12:06:00",
+     "at": "2026-10-23T12:00:00",
+     "status": "ok",
+     "note": "4 files, 2 MB"
+    },
+    {
+     "at": "2026-10-24T12:00:00",
+     "status": "ok",
+     "note": "1 files, 3 MB"
+    },
+    {
+     "at": "2026-10-25T12:02:00",
+     "status": "ok",
+     "note": "3 files, 2 MB"
+    },
+    {
+     "at": "2026-10-26T12:06:00",
+     "status": "ok",
+     "note": "4 files, 2 MB"
+    },
+    {
+     "at": "2026-10-27T12:01:00",
+     "status": "ok",
+     "note": "1 files, 3 MB"
+    },
+    {
+     "at": "2026-10-28T12:04:00",
+     "status": "ok",
+     "note": "4 files, 2 MB"
+    },
+    {
+     "at": "2026-10-29T12:02:00",
      "status": "ok",
      "note": "0 files, 1 MB"
     },
     {
-     "at": "2026-11-26T12:00:00",
+     "at": "2026-10-30T12:00:00",
+     "status": "ok",
+     "note": "3 files, 3 MB"
+    },
+    {
+     "at": "2026-10-31T12:04:00",
+     "status": "ok",
+     "note": "1 files, 2 MB"
+    },
+    {
+     "at": "2026-11-01T12:00:00",
+     "status": "ok",
+     "note": "1 files, 2 MB"
+    },
+    {
+     "at": "2026-11-02T12:03:00",
+     "status": "ok",
+     "note": "0 files, 2 MB"
+    },
+    {
+     "at": "2026-11-03T12:05:00",
+     "status": "ok",
+     "note": "3 files, 2 MB"
+    },
+    {
+     "at": "2026-11-04T12:02:00",
+     "status": "ok",
+     "note": "1 files, 3 MB"
+    },
+    {
+     "at": "2026-11-05T12:06:00",
+     "status": "ok",
+     "note": "1 files, 2 MB"
+    },
+    {
+     "at": "2026-11-06T12:06:00",
+     "status": "ok",
+     "note": "3 files, 2 MB"
+    },
+    {
+     "at": "2026-11-07T12:06:00",
+     "status": "ok",
+     "note": "1 files, 3 MB"
+    },
+    {
+     "at": "2026-11-08T12:03:00",
+     "status": "ok",
+     "note": "4 files, 0 MB"
+    },
+    {
+     "at": "2026-11-09T12:06:00",
+     "status": "ok",
+     "note": "1 files, 3 MB"
+    },
+    {
+     "at": "2026-11-10T12:03:00",
+     "status": "ok",
+     "note": "4 files, 0 MB"
+    },
+    {
+     "at": "2026-11-11T12:02:00",
+     "status": "ok",
+     "note": "2 files, 2 MB"
+    },
+    {
+     "at": "2026-11-12T12:05:00",
+     "status": "ok",
+     "note": "4 files, 3 MB"
+    },
+    {
+     "at": "2026-11-13T12:03:00",
+     "status": "ok",
+     "note": "3 files, 3 MB"
+    },
+    {
+     "at": "2026-11-14T12:04:00",
+     "status": "ok",
+     "note": "1 files, 3 MB"
+    },
+    {
+     "at": "2026-11-15T12:06:00",
+     "status": "ok",
+     "note": "2 files, 2 MB"
+    },
+    {
+     "at": "2026-11-16T12:03:00",
+     "status": "ok",
+     "note": "2 files, 1 MB"
+    },
+    {
+     "at": "2026-11-17T12:02:00",
+     "status": "ok",
+     "note": "0 files, 0 MB"
+    },
+    {
+     "at": "2026-11-18T12:04:00",
+     "status": "ok",
+     "note": "4 files, 2 MB"
+    },
+    {
+     "at": "2026-11-19T12:03:00",
+     "status": "ok",
+     "note": "4 files, 3 MB"
+    },
+    {
+     "at": "2026-11-20T12:00:00",
+     "status": "ok",
+     "note": "2 files, 3 MB"
+    },
+    {
+     "at": "2026-11-21T12:02:00",
      "status": "ok",
      "note": "0 files, 3 MB"
     },
     {
-     "at": "2026-11-27T12:06:00",
-     "status": "ok",
-     "note": "3 files, 0 MB"
-    },
-    {
-     "at": "2026-11-28T12:04:00",
-     "status": "ok",
-     "note": "3 files, 0 MB"
-    },
-    {
-     "at": "2026-11-29T12:03:00",
+     "at": "2026-11-22T12:01:00",
      "status": "ok",
      "note": "4 files, 1 MB"
+    },
+    {
+     "at": "2026-11-23T12:05:00",
+     "status": "ok",
+     "note": "3 files, 2 MB"
+    },
+    {
+     "at": "2026-11-24T12:02:00",
+     "status": "ok",
+     "note": "1 files, 2 MB"
+    },
+    {
+     "at": "2026-11-25T12:00:00",
+     "status": "ok",
+     "note": "2 files, 1 MB"
+    },
+    {
+     "at": "2026-11-26T12:05:00",
+     "status": "ok",
+     "note": "2 files, 3 MB"
+    },
+    {
+     "at": "2026-11-27T12:04:00",
+     "status": "ok",
+     "note": "4 files, 1 MB"
+    },
+    {
+     "at": "2026-11-28T12:02:00",
+     "status": "ok",
+     "note": "0 files, 0 MB"
+    },
+    {
+     "at": "2026-11-29T12:00:00",
+     "status": "ok",
+     "note": "0 files, 3 MB"
     }
    ]
   }

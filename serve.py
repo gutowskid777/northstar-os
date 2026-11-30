@@ -83,7 +83,7 @@ BLOCKED_SUFFIXES = ('.bak', '.tmp')   # save_json's own artifacts are not public
 
 # The HQ page's saved docs (window.claude.use("db") in dashboard/hq/template.html). Anything else 404s.
 STATE_DOCS = {'state/actions', 'state/layout', 'state/oracle', 'tracker/state'}
-DEMO_STATE = {}   # demo mode keeps taps in memory only: a restart wipes them
+DEMO_STATE = {}   # demo mode keeps taps in memory only: a restart wipes them (seeded from dashboard/demo/state/)
 
 # Tracker rules (contract C4). No grades and no GPA, so no field for either.
 TRACKER_TYPES    = {'homework', 'exam', 'quiz', 'reading', 'project', 'other'}
@@ -790,6 +790,12 @@ def main():
     if args.demo and not os.path.isdir(DEMO_DIR):
         sys.exit('No dashboard/demo/ directory, so there is no demo data to show.')
     P = Paths(demo=args.demo)
+    if args.demo:
+        # The demo starts from its own saved docs (a calmer widget layout), kept in memory only.
+        for path in glob.glob(os.path.join(DEMO_DIR, 'state', '*.json')):
+            doc = os.path.basename(path)[:-5].replace('--', '/')
+            if doc in STATE_DOCS:
+                DEMO_STATE[doc] = load_json(path, None)
     os.chdir(ROOT)
     # ThreadingHTTPServer, not HTTPServer: the dashboard fires several concurrent fetches on
     # load; a single-threaded server head-of-line-blocks them.

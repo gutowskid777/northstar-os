@@ -1,0 +1,75 @@
+{
+ "_what": "Shapes for the optional extras the demo leaves out to stay calm. Copy what you need into dashboard/data/hq/extras.json. Made up.",
+ "news": [
+  {
+   "id": "n1",
+   "title": "Small teams are shipping with AI agents",
+   "why": "Three-person startups now ship what took twenty, and the bottleneck moved to knowing what to build. Worth ten minutes before your Monday coffee chat.",
+   "source": "Newsletter",
+   "url": "https://en.wikipedia.org/wiki/Intelligent_agent",
+   "image": ""
+  }
+ ],
+ "tenpoint_pick": {
+  "n": 3,
+  "head": "Why rents rise faster near new transit",
+  "line": "New train lines lift rents within a mile in the first two years, which is the exact question your rent price model asks.",
+  "url": "https://www.wsj.com/newsletters/the-10-point",
+  "date": "2026-11-29",
+  "today_url": "https://www.wsj.com/newsletters/the-10-point"
+ },
+ "edge_e": [
+  {
+   "id": "edge-1",
+   "line": "Try a notebook model for the STATS project: it writes the first chart from your data in one prompt.",
+   "url": "https://en.wikipedia.org/wiki/Notebook_interface"
+  }
+ ],
+ "digest_url": "?tab=oracle",
+ "scanners": [
+  {
+   "id": "fix-campus",
+   "label": "Campus events",
+   "status": "ok",
+   "last": "2026-11-28T21:00:00"
+  },
+  {
+   "id": "fix-jobs",
+   "label": "Job board",
+   "status": "ok",
+   "last": "2026-11-27T13:20:00"
+  },
+  {
+   "id": "fix-club",
+   "label": "Club calendar",
+   "status": "ok",
+   "last": "2026-11-26T09:00:00"
+  }
+ ],
+ "bot_lights": [
+  {
+   "id": "bot-inbox",
+   "label": "Inbox bot",
+   "status": "ok",
+   "last": "2026-11-29T08:01:00"
+  },
+  {
+   "id": "bot-files",
+   "label": "School files",
+   "status": "ok",
+   "last": "2026-11-29T08:02:00"
+  },
+  {
+   "id": "bot-events",
+   "label": "Events to calendar",
+   "status": "ok",
+   "last": "2026-11-28T21:00:00"
+  },
+  {
+   "id": "bot-tracker",
+   "label": "Tracker",
+   "status": "ok",
+   "last": "2026-11-29T08:02:00"
+  }
+ ]
+}

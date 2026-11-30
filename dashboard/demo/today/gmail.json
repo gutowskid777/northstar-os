@@ -23,28 +23,6 @@
    "verb": "reply",
    "url": "https://mail.google.com/mail/u/0/#inbox",
    "at": "2026-11-28T11:15:00"
-  },
-  {
-   "id": "gm-3",
-   "who": "Housing office",
-   "line": "Spring housing form closes Wednesday",
-   "short": "Fill the spring housing form",
-   "fact": "Closes Wednesday 5pm",
-   "due": "2026-12-02",
-   "verb": "open",
-   "url": "https://example.com/housing",
-   "at": "2026-11-27T09:00:00"
-  },
-  {
-   "id": "gm-4",
-   "who": "Jordan Pike",
-   "line": "Asked for the Lab 6 data sheet back so you can both submit",
-   "short": "Send Jordan the Lab 6 sheet",
-   "fact": "Lab 6 is late until it is in",
-   "due": "",
-   "verb": "reply",
-   "url": "https://mail.google.com/mail/u/0/#inbox",
-   "at": "2026-11-28T21:15:00"
   }
  ],
  "school_news": []

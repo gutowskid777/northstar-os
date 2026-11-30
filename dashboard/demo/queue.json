@@ -84,7 +84,7 @@
    "id": "decide-club-role",
    "code": "LIFE-2",
    "type": "decision",
-   "status": "open",
+   "status": "decided",
    "starred": false,
    "score": 4,
    "text": "Run for climbing club treasurer next term?",

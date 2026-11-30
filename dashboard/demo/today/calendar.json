@@ -129,13 +129,6 @@
    "kind": "campus"
   },
   {
-   "start": "2026-11-23T18:00:00",
-   "end": "2026-11-23T22:00:00",
-   "title": "Cafe shift",
-   "where": "Common Grounds",
-   "kind": "personal"
-  },
-  {
    "start": "2026-11-24T10:10:00",
    "end": "2026-11-24T11:25:00",
    "title": "ECON 210 lecture",
@@ -155,13 +148,6 @@
    "title": "PSYCH 101 lecture",
    "where": "Kane Hall",
    "kind": "class"
-  },
-  {
-   "start": "2026-11-24T17:30:00",
-   "end": "2026-11-24T18:30:00",
-   "title": "Resume review, career office",
-   "where": "Career center 102",
-   "kind": "personal"
   },
   {
    "start": "2026-11-25T09:05:00",
@@ -185,13 +171,6 @@
    "kind": "class"
   },
   {
-   "start": "2026-11-25T19:00:00",
-   "end": "2026-11-25T20:00:00",
-   "title": "ECON study group",
-   "where": "Library 2F",
-   "kind": "personal"
-  },
-  {
    "start": "2026-11-26T10:10:00",
    "end": "2026-11-26T11:25:00",
    "title": "ECON 210 lecture",
@@ -211,13 +190,6 @@
    "title": "PSYCH 101 lecture",
    "where": "Kane Hall",
    "kind": "class"
-  },
-  {
-   "start": "2026-11-26T16:30:00",
-   "end": "2026-11-26T17:30:00",
-   "title": "Office hours, STATS",
-   "where": "Baker 340",
-   "kind": "personal"
   },
   {
    "start": "2026-11-27T09:05:00",
@@ -290,27 +262,6 @@
    "kind": "personal"
   },
   {
-   "start": "2026-11-30T16:30:00",
-   "end": "2026-11-30T17:30:00",
-   "title": "Office hours, STATS",
-   "where": "Baker 340",
-   "kind": "personal"
-  },
-  {
-   "start": "2026-11-30T16:30:00",
-   "end": "2026-11-30T17:00:00",
-   "title": "Deadline 5:00 PM: Fernway Health summer analyst (apply)",
-   "where": "Online",
-   "kind": "personal"
-  },
-  {
-   "start": "2026-11-30T18:00:00",
-   "end": "2026-11-30T22:00:00",
-   "title": "Cafe shift",
-   "where": "Common Grounds",
-   "kind": "personal"
-  },
-  {
    "start": "2026-12-01T10:10:00",
    "end": "2026-12-01T11:25:00",
    "title": "ECON 210 lecture",
@@ -330,13 +281,6 @@
    "title": "PSYCH 101 lecture",
    "where": "Kane Hall",
    "kind": "class"
-  },
-  {
-   "start": "2026-12-01T17:00:00",
-   "end": "2026-12-01T18:00:00",
-   "title": "Housing info session",
-   "where": "Student center",
-   "kind": "campus"
   },
   {
    "start": "2026-12-02T09:05:00",
@@ -367,25 +311,11 @@
    "kind": "campus"
   },
   {
-   "start": "2026-12-02T19:00:00",
-   "end": "2026-12-02T20:30:00",
-   "title": "ECON review session",
-   "where": "Rowe 200",
-   "kind": "campus"
-  },
-  {
    "start": "2026-12-03T10:10:00",
    "end": "2026-12-03T11:25:00",
    "title": "ECON 210 lecture",
    "where": "Rowe 200",
    "kind": "class"
-  },
-  {
-   "start": "2026-12-03T12:00:00",
-   "end": "2026-12-03T13:00:00",
-   "title": "Lunch with Theo",
-   "where": "North dining",
-   "kind": "personal"
   },
   {
    "start": "2026-12-03T12:20:00",
@@ -400,13 +330,6 @@
    "title": "PSYCH 101 lecture",
    "where": "Kane Hall",
    "kind": "class"
-  },
-  {
-   "start": "2026-12-03T17:30:00",
-   "end": "2026-12-03T18:00:00",
-   "title": "Deadline 6:00 PM: Bluegill Capital spring insight week (apply)",
-   "where": "Online",
-   "kind": "personal"
   },
   {
    "start": "2026-12-04T09:05:00",
@@ -437,13 +360,6 @@
    "kind": "campus"
   },
   {
-   "start": "2026-12-06T14:00:00",
-   "end": "2026-12-06T15:00:00",
-   "title": "Study block: BIO final",
-   "where": "Library 3B",
-   "kind": "study"
-  },
-  {
    "start": "2026-12-07T10:00:00",
    "end": "2026-12-07T12:00:00",
    "title": "Study block: STATS final",
@@ -451,24 +367,10 @@
    "kind": "study"
   },
   {
-   "start": "2026-12-07T18:00:00",
-   "end": "2026-12-07T22:00:00",
-   "title": "Cafe shift",
-   "where": "Common Grounds",
-   "kind": "personal"
-  },
-  {
    "start": "2026-12-09T16:00:00",
    "end": "2026-12-09T17:00:00",
    "title": "Climbing club board meeting",
    "where": "Gym loft",
-   "kind": "campus"
-  },
-  {
-   "start": "2026-12-11T19:00:00",
-   "end": "2026-12-11T21:00:00",
-   "title": "End of term dinner, climbing club",
-   "where": "Collegetown",
    "kind": "campus"
   }
  ]

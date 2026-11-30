@@ -1,0 +1,10 @@
+{
+ "layout": {
+  "order": ["outreach", "today", "tom", "do", "money", "learn", "reach", "li", "week", "read", "school", "bots"],
+  "pinned": ["outreach"],
+  "archived": ["learn", "reach"],
+  "col": {"bots": "L"},
+  "at": "2026-11-29T08:00:00"
+ },
+ "updated": "2026-11-29T08:00:00"
+}
