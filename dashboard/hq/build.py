@@ -555,7 +555,7 @@ def oracle_data(S):
     if S.oracle:
         return S.oracle
     return {'name': 'Oracle', 'generated': S.now.isoformat(timespec='seconds'), 'scan_at': '',
-            'headline': 'Oracle fills in after its first weekly run. Until then this tab is empty.',
+            'headline': 'Nothing here yet. This tab shows the weekly action and thought that a research run of your own writes to dashboard/data/hq/oracle.json.',
             'window_days': 7, 'threads': [], 'people': [], 'network': {'nodes': [], 'links': []},
             'stats': {'threads': 0, 'open': 0, 'kept': 0, 'dropped': 0, 'shifts': 0, 'seeds': 0, 'forecasts': 0,
                       'hits': 0, 'misses': 0, 'digs': 0, 'sources_ok': 0, 'sources_failed': 0, 'items_pulled': 0},
