@@ -6,7 +6,7 @@
 **A ready-made setup for Claude Code that knows your goals and your full context, and tells you when
 you are drifting.** For founders, students and operators who are not engineers.
 
-![A Claude Code chat that knows the day and flags a detour, then the HQ page, in the demo](docs/img/demo.gif)
+![A Claude Code chat that knows the day and flags a detour, then the HQ, Oracle and Tracker tabs, in the demo](docs/img/demo.gif)
 
 ## What I was looking for
 
@@ -75,7 +75,9 @@ Demo mode writes nothing.
 
 The dashboard is HQ, the page I open every morning, with the same code and a made-up student's week
 in place of mine: what to do now, the week, school, and a status bar for every job. Tabs for
-Oracle (one thing to look into each week) and the assignment tracker.
+Oracle (one action and one thought for the week) and the assignment tracker. The Oracle tab shows
+what a weekly research run of your own writes to `dashboard/data/hq/oracle.json`; this repo ships the
+tab and the file format, not that research run.
 
 ## Optional packs
 

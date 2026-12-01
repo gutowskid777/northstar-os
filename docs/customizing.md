@@ -97,7 +97,8 @@ build step. `dashboard/hq/template.html` is the page; `dashboard/hq/build.py` fi
 on every load. Arrange widgets on the page itself (drag, pin, archive), or run `/dashboard`, which
 writes the same layout to `dashboard/data/state/state--layout.json`. Widgets the core cannot feed
 (reach out, outreach, the daily read, grade bars) read `dashboard/data/hq/extras.json`, and the Oracle
-tab reads `dashboard/data/hq/oracle.json`; the demo's copies in `dashboard/demo/hq/` and `dashboard/hq/extras.example.json` show each shape.
+tab reads `dashboard/data/hq/oracle.json` (its `weekly.current` edge and essay become ACTION and THOUGHTS;
+nothing in this repo writes that file, so the tab stays empty until a routine of your own does); the demo's copies in `dashboard/demo/hq/` and `dashboard/hq/extras.example.json` show each shape.
 `serve.py` is Python standard library only. A new write route keeps the three guards the others use:
 the same-origin check, the `Content-Type` requirement, and the atomic save with a backup. Another
 port: `python3 serve.py --port 8123`.
