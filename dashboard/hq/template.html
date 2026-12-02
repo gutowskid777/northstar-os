@@ -59,7 +59,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2.5px solid var(--acc);outline-offset:3px;border-radius:8px}
 .num{font-variant-numeric:tabular-nums}
 .page{max-width:1180px;margin:0 auto;padding:18px 16px 40px}
-.date{font:900 clamp(64px,21vw,176px)/.82 var(--disp);letter-spacing:-.01em;margin:4px 0 0;text-transform:uppercase}
+.date{font:900 clamp(64px,21vw,176px)/.82 var(--disp);letter-spacing:-.01em;margin:4px 0 0;text-transform:uppercase;white-space:nowrap}
 .dhead{margin:0 0 18px}
 .dtop{display:flex;align-items:last baseline;gap:10px 28px}
 .verse{flex:1 1 180px;max-width:340px;min-width:0;color:var(--mute);font:400 13px/1.45 var(--text);text-decoration:none;text-wrap:pretty}
@@ -484,8 +484,13 @@ function save(){writing=writing.then(function(){ if(!db)return null;
   return db.doc("state/actions").set({acted:acted,updated:new Date().toISOString()}); }).catch(function(){});return writing;}
 function act(id,status,text,word,extra){acted[id]=Object.assign({status:status,at:new Date().toISOString(),text:text||""},extra||{});
  answering=null;render();flash(word||"Saved");return save();}
+// the date stays on one line: shrink it until "NOVEMBER 29" fits the row (12-02, his "the 2 is on a next line")
+function fitDate(){document.querySelectorAll(".dhead .date").forEach(function(h){h.style.fontSize="";var w=h.closest(".dhead").clientWidth,v=h.parentNode.querySelector(".verse");if(v&&w>=700)w-=280;var s=parseFloat(getComputedStyle(h).fontSize);while(h.scrollWidth>w&&s>36){s-=2;h.style.fontSize=s+"px"}})}
+var fitDateOn=false;
 function header(){
  var n=now(), box=el("header",{class:"dhead"}), top=el("div",{class:"dtop"},el("h1",{class:"date num"},MONTH[n.getMonth()]+" "+n.getDate()));
+ requestAnimationFrame(fitDate);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitDate);
+ if(!fitDateOn){fitDateOn=true;window.addEventListener("resize",fitDate)}
  var P=D.daily_read&&D.daily_read.passage, V=P&&(P.verse&&P.verse.text?P.verse:null);
  if(V){
   top.appendChild(P.url?el("a",{class:"verse",href:P.url,target:"_blank",rel:"noopener",title:P.ref||V.ref||""},el("span",{class:"vt",text:V.text}),el("span",{class:"vr",text:V.ref}))
