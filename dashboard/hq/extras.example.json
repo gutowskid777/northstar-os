@@ -11,12 +11,10 @@
   }
  ],
  "tenpoint_pick": {
-  "n": 3,
-  "head": "Why rents rise faster near new transit",
-  "line": "New train lines lift rents within a mile in the first two years, which is the exact question your rent price model asks.",
-  "url": "https://www.wsj.com/newsletters/the-10-point",
-  "date": "2026-11-29",
-  "today_url": "https://www.wsj.com/newsletters/the-10-point"
+  "line": "Why rents rise faster near new transit lines",
+  "url": "https://en.wikipedia.org/wiki/Transit-oriented_development",
+  "source": "Morning brief",
+  "date": "2026-11-29"
  },
  "edge_e": [
   {
@@ -71,5 +69,13 @@
    "status": "ok",
    "last": "2026-11-29T08:02:00"
   }
- ]
+ ],
+ "daily_read_passage_example": {
+  "_what": "put this under daily_read.passage to show one short line beside the date",
+  "verse": {
+   "text": "Well begun is half done.",
+   "ref": "Aristotle"
+  },
+  "url": ""
+ }
 }

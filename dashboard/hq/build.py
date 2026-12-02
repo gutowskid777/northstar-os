@@ -8,6 +8,11 @@ serve.py calls bake() on every page load, so the page is always fresh. You can a
   python3 dashboard/hq/build.py --demo --now 2026-11-29T09:00 --out /tmp/hq.html
 
 WHERE EACH WIDGET COMES FROM
+  Priorities    the top widget: up to ten things to work on, ranked by a rule (no model call). Exams in the next
+                week and work due in three days first (an exam five days out or closer becomes "Study for ..."),
+                then replies owed, then applications and outreach, then your open queue by score. A queue row can
+                carry `short`, `why`, `url` and `copy` (the exact message to send: the page shows it with a Copy
+                button). It folds in the old Do list (its rows are one of the sources).
   Do            the Today pieces' needs_you rows, tracker rows due today, tomorrow or late, the top open decision
   Today, week   the Today pieces' calendar rows plus tracker due dates and exams
   School        tracker rows marked missing, exams in the next 7 days, school_news (grades, moved dates)
@@ -16,6 +21,8 @@ WHERE EACH WIDGET COMES FROM
   Archive       queue rows closed in the last 30 days
   Everything else is optional and comes from dashboard/data/hq/extras.json when it exists: reachout,
   outreach, learned, daily_read, tenpoint_pick, news, edge_e, grades_e, scanners, bot_lights, archive.
+  daily_read.passage.verse ({text, ref}) puts one short line beside the date (a quote, a verse, a motto),
+  and tenpoint_pick ({line, url, source}) puts one headline under it.
   The Oracle tab reads dashboard/data/hq/oracle.json. A widget with nothing to show is not drawn.
 
 Python 3 standard library only.
@@ -516,6 +523,106 @@ def archive(S):
     return {'days': days, 'total': sum(len(d['items']) for d in days), 'window_days': 30}
 
 
+# ---- Priorities: one ranked list at the top of HQ ------------------------------------------------
+
+P_OPEN = {'open', 'todo', 'doing', 'promoted', 'in-progress', 'in_progress', 'active'}
+P_REPLY = re.compile(r'^(reply|respond|answer|text|follow[ -]?up|write back|get back)\b|\bfollow[ -]?ups?\b', re.I)
+P_APPLY = re.compile(r'\b(apply|application|applications|internship|outreach|cold email|send (the )?emails?)\b', re.I)
+P_GENERIC = {'the', 'a', 'i', 'it', 'up', 'today', 'tomorrow', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'}
+STUDY_DAYS = 5
+STALE_DAYS = 21
+
+
+def _p_keys(text):
+    """Proper nouns after the first word: two rows about the same thing keep only the higher one."""
+    words = re.findall(r"[A-Za-z][A-Za-z'&.-]+", text or '')
+    return {w.lower().strip(".'") for w in words[1:] if w[0].isupper() and w.lower().strip(".'") not in P_GENERIC}
+
+
+def _p_cut(t, n=60, split=True):
+    t = re.sub(r'\s*\([^)]*\)', '', str(t or '')).strip()
+    if split:
+        t = re.split(r'[:;]| - ', t)[0].strip()
+    return t if len(t) <= n else t[:n - 3].rsplit(' ', 1)[0] + '...'
+
+
+def _p_when(d, t, today):
+    dd = d_of(d)
+    if not dd:
+        return ''
+    n = (dd - today).days
+    day = 'Today' if n == 0 else 'Tomorrow' if n == 1 else '%s %d/%d' % (DAY3[dd.weekday()], dd.month, dd.day)
+    return day + (', ' + t if t else '')
+
+
+def priorities(S, ag, do):
+    today = S.today
+    cand = []
+    for a in ag:
+        dd = d_of(a.get('date'))
+        if not dd:
+            continue
+        n = (dd - today).days
+        exam, due = a.get('kind') == 'exam', a.get('kind') == 'due'
+        if n < 0 or not (exam or due) or (exam and n > 7) or (not exam and n > 3):
+            continue
+        if a.get('name'):
+            name = _p_cut('%s %s' % (a.get('cls') or '', a['name']), 60, False) if not exam else _p_cut(a.get('title'))
+        else:
+            name = _p_cut(re.sub(r'^due:\s*', '', a.get('title') or '', flags=re.I).split(',')[0])
+        when = _p_when(a['date'], a.get('time') or '', today) + (', ' + a['where'] if a.get('where') else '')
+        if exam and 0 < n <= STUDY_DAYS:
+            cand.append({'id': 'study-' + str(a.get('id')), 'cls': 0, 'sub': -1, 'due': a['date'], 'score': 0,
+                         'short': 'Study for the ' + name, 'why': 'Exam ' + when, 'url': '', 'verb': 'done', 'src': 'agenda'})
+            continue
+        cand.append({'id': a.get('id'), 'cls': 0, 'sub': 0 if exam else 1, 'due': a['date'], 'score': 0,
+                     'short': name, 'why': when, 'url': '', 'verb': 'done', 'src': 'agenda'})
+    for r in do:
+        if r.get('src') == 'agenda':
+            continue
+        t = (r.get('short') or '') + ' ' + (r.get('title') or '')
+        due = r.get('due') or ''
+        n = (d_of(due) - today).days if d_of(due) else None
+        cls = 0 if (n is not None and n <= 3) else 1 if (r.get('verb') == 'reply' or P_REPLY.search(r.get('short') or '')) \
+            else 2 if P_APPLY.search(t) else 1
+        cand.append({'id': r['id'], 'cls': cls, 'sub': 2, 'due': due, 'score': 0, 'short': r.get('short') or _p_cut(r.get('title')),
+                     'why': r.get('fact') or '', 'url': r.get('url') or '', 'verb': r.get('verb') or 'done', 'src': r.get('src') or 'do'})
+    for q in S.queue.get('items') or []:
+        if q.get('status') not in P_OPEN or q.get('type') in ('decision', 'idea', 'note'):
+            continue
+        title = q.get('text') or q.get('title') or ''
+        if not title:
+            continue
+        last = d_of(q.get('updated') or q.get('created'))
+        if last and (today - last).days > STALE_DAYS and not (q.get('starred') or q.get('short')):
+            continue
+        due = q.get('due') or ''
+        n = (d_of(due) - today).days if d_of(due) else None
+        if n is not None and n < -1:
+            continue
+        cls = 0 if (n is not None and n <= 3) else 1 if P_REPLY.search(title) else 2 if P_APPLY.search(title) else 3
+        cand.append({'id': 'q-' + str(q.get('id')), 'cls': cls, 'sub': 2, 'due': due, 'score': q.get('score') or 0,
+                     'short': q.get('short') or _p_cut(title), 'why': q.get('why') or '', 'url': q.get('url') or '',
+                     'verb': 'open' if q.get('url') and not q.get('copy') else 'done', 'src': 'queue', 'copy': q.get('copy') or ''})
+    # study rows first, then by date inside a class, so work due today beats work due Tuesday
+    cand.sort(key=lambda c: (c['cls'], min(c['sub'], 0), c['due'] or '9999', c['sub'], -c['score']))
+    out, seen, per = [], set(), {}
+    for c in cand:
+        k = _p_keys(c['short'])
+        if c['id'] in {o['id'] for o in out} or (k and k & seen):
+            continue
+        if c['cls'] == 2 and per.get(2, 0) >= 4:
+            continue
+        seen |= k
+        per[c['cls']] = per.get(c['cls'], 0) + 1
+        out.append({x: c.get(x, '') for x in ('id', 'short', 'why', 'due', 'url', 'verb', 'src', 'cls', 'copy')})
+    top3 = next((o for o in out if o['cls'] == 3), None)
+    out = out[:10]
+    if top3 and top3 not in out:
+        out[-1] = top3   # the top project always makes the list
+    return out
+
+
 def hq_data(S, acted=None):
     ag = agenda(S)
     tomorrow, week = lookahead(S, ag)
@@ -543,6 +650,7 @@ def hq_data(S, acted=None):
               'digest_url', 'invest_alerts', 'linkedin_e'):
         if S.extras.get(k) is not None:
             D[k] = S.extras[k]
+    D['priorities'] = priorities(S, ag, D['do'])
     if D['daily_read']:
         dr = dict(D['daily_read'])
         age = (S.today - (d_of(dr.get('date')) or S.today)).days

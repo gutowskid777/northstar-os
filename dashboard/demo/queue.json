@@ -14,7 +14,10 @@
    "score": 9,
    "text": "Send the Essay 4 topic to Prof. Quist",
    "created": "2026-11-26",
-   "due": "2026-11-29"
+   "due": "2026-11-29",
+   "short": "Send the Essay 4 topic to Prof. Quist",
+   "why": "Due today. She asked for one line by tonight.",
+   "copy": "Hi Professor Quist, for Essay 4 I want to write about how river towns rebuilt after floods, using the two readings from this week. Does that work as a topic?"
   },
   {
    "id": "lab6-redo",

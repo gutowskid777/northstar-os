@@ -66,7 +66,9 @@
    "next_step": "Wait for her Monday slot; reply the same day.",
    "follow_up": "2026-12-02",
    "draft_where": "Sent from your school mail.",
-   "why": "Product internship referral, met at the career fair."
+   "why": "Product internship referral, met at the career fair.",
+   "priority": 1,
+   "link": "https://mail.example.com/thread/maya"
   },
   {
    "id": "owen-park-copperline",
@@ -79,7 +81,9 @@
    "next_step": "Follow up with one new line: the cafe app shipped.",
    "follow_up": "2026-11-27",
    "draft_where": "Sent from your school mail.",
-   "why": "Alum on the data team; asked about summer roles."
+   "why": "Alum on the data team; asked about summer roles.",
+   "priority": 2,
+   "text": "Hi Owen, quick follow-up: the cafe app I mentioned shipped last week (link below). Still happy to hear about summer roles on the data team whenever you have five minutes."
   },
   {
    "id": "arlo-menon-bluegill-capital",
@@ -92,7 +96,8 @@
    "next_step": "Send resume v2 when it is done.",
    "follow_up": "",
    "draft_where": "Thread in your school mail.",
-   "why": "Spring insight week."
+   "why": "Spring insight week.",
+   "priority": 3
   },
   {
    "id": "sofia-reyes-harbor-robotics",
@@ -105,7 +110,9 @@
    "next_step": "Read it and send.",
    "follow_up": "",
    "draft_where": "Draft in your school mail.",
-   "why": "Asked her about the summer hardware internship."
+   "why": "Asked her about the summer hardware internship.",
+   "priority": 1,
+   "link": "https://mail.example.com/drafts/sofia"
   }
  ],
  "learned": [
@@ -171,13 +178,11 @@
    ]
   },
   "passage": {
-   "ref": "Meditations 2.1",
-   "translation": "George Long",
-   "text": "Begin the morning by saying to thyself, I shall meet with the busy-body, the ungrateful, arrogant, deceitful, envious, unsocial. All these things happen to them by reason of their ignorance of what is good and evil.",
-   "why": "A long Sunday of shifts and studying. Decide now how you will meet the people in it.",
+   "ref": "Aristotle",
+   "text": "Well begun is half done.",
    "verse": {
-    "ref": "Meditations 2.1",
-    "text": "Begin the morning by saying to thyself, I shall meet with the busy-body, the ungrateful, arrogant, deceitful, envious, unsocial."
+    "text": "Well begun is half done.",
+    "ref": "Aristotle"
    }
   }
  },
@@ -1921,5 +1926,11 @@
   }
  ],
  "week_heads_up": "Thursday's ECON Prelim 2 is in Rowe 200 at 7:30pm. Two practice exams before then, one tonight.",
- "tomorrow_heads_up": "Coffee with Maya at 3pm. Have the resume v2 link ready before you join."
+ "tomorrow_heads_up": "Coffee with Maya at 3pm. Have the resume v2 link ready before you join.",
+ "tenpoint_pick": {
+  "line": "Why rents rise faster near new transit lines",
+  "url": "https://en.wikipedia.org/wiki/Transit-oriented_development",
+  "source": "Morning brief",
+  "date": "2026-11-29"
+ }
 }

@@ -74,7 +74,8 @@ both only read your files and print a few lines.
 Demo mode writes nothing.
 
 The dashboard is HQ, the page I open every morning, with the same code and a made-up student's week
-in place of mine: what to do now, the week, school, and a status bar for every job. Tabs for
+in place of mine: a ranked Priorities list at the top (with the exact message to send when a row is a
+note to someone), the week, outreach, school, and a status bar for every job. Tabs for
 Oracle (one action and one thought for the week) and the assignment tracker. The Oracle tab shows
 what a weekly research run of your own writes to `dashboard/data/hq/oracle.json`; this repo ships the
 tab and the file format, not that research run.

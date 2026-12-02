@@ -95,8 +95,12 @@ What you want done.
 The dashboard is HQ, the author's own daily page: three tabs (HQ, Oracle, Tracker), no framework, no
 build step. `dashboard/hq/template.html` is the page; `dashboard/hq/build.py` fills it from your files
 on every load. Arrange widgets on the page itself (drag, pin, archive), or run `/dashboard`, which
-writes the same layout to `dashboard/data/state/state--layout.json`. Widgets the core cannot feed
-(reach out, outreach, the daily read, grade bars) read `dashboard/data/hq/extras.json`, and the Oracle
+writes the same layout to `dashboard/data/state/state--layout.json`. Two pins at most; Priorities always
+sits on top. Priorities is built by a rule from your tracker, calendar and queue (exams and work due soon,
+then replies owed, then applications and outreach, then projects); give a queue row `copy` (the exact
+message) and `url` and the row gets a Copy and open button. Widgets the core cannot feed
+(reach out, outreach, grade bars, the line beside the date, the headline under it) read
+`dashboard/data/hq/extras.json`, and the Oracle
 tab reads `dashboard/data/hq/oracle.json` (its `weekly.current` edge and essay become ACTION and THOUGHTS;
 nothing in this repo writes that file, so the tab stays empty until a routine of your own does); the demo's copies in `dashboard/demo/hq/` and `dashboard/hq/extras.example.json` show each shape.
 `serve.py` is Python standard library only. A new write route keeps the three guards the others use:
