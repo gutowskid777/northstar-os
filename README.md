@@ -6,7 +6,7 @@
 **A ready-made setup for Claude Code that knows your goals and your full context, and tells you when
 you are drifting.** For founders, students and operators who are not engineers.
 
-![A Claude Code chat that knows the day and flags a detour, then the HQ, Oracle and Tracker tabs, in the demo](docs/img/demo.gif)
+![A Claude Code chat that flags a detour, then HQ (Priorities, money, outreach, HQ learned, grades, bots, LinkedIn), the Oracle tab and the tracker, in the demo](docs/img/demo.gif)
 
 ## What I was looking for
 
@@ -75,10 +75,13 @@ Demo mode writes nothing.
 
 The dashboard is HQ, the page I open every morning, with the same code and a made-up student's week
 in place of mine: a ranked Priorities list at the top (with the exact message to send when a row is a
-note to someone), the week, outreach, school, and a status bar for every job. Tabs for
-Oracle (one action and one thought for the week) and the assignment tracker. The Oracle tab shows
-what a weekly research run of your own writes to `dashboard/data/hq/oracle.json`; this repo ships the
-tab and the file format, not that research run.
+note to someone), what HQ learned about you this week (keep it, drop it or say it your way), one person
+to reach out to, outreach with where each conversation stands, LinkedIn messages with replies drafted,
+money alerts, grades by class (tap one for the full breakdown), and a 30-day status bar for every bot
+and feed. Tabs for Oracle (one action and one thought for the week) and the assignment tracker. The
+core fills Priorities, the week, school and the bot bars from your files. The other widgets, and the
+Oracle tab, show what a job of your own writes to `dashboard/data/hq/` (an inbox bot, a LinkedIn pass,
+a weekly research run); this repo ships the widgets and the file formats, not those jobs.
 
 ## Optional packs
 

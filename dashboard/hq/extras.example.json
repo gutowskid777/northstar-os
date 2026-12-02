@@ -1,5 +1,5 @@
 {
- "_what": "Shapes for the optional extras the demo leaves out to stay calm. Copy what you need into dashboard/data/hq/extras.json. Made up.",
+ "_what": "Shapes for more optional extras. Copy what you need into dashboard/data/hq/extras.json. Made up.",
  "news": [
   {
    "id": "n1",
@@ -77,5 +77,35 @@
    "ref": "Aristotle"
   },
   "url": ""
+ },
+ "invest_alerts": [
+  {
+   "id": "inv-1",
+   "asset": "Total market index fund",
+   "kind": "ladder",
+   "number": "Down 7% from your last buy, so step 2 of your plan: buy $50.",
+   "why": "Your plan, set in October: add a little each time it drops another 5%.",
+   "link": "",
+   "expires": "2026-12-06T23:59:00"
+  }
+ ],
+ "linkedin_e": {
+  "url": "https://www.linkedin.com/messaging/",
+  "at": "2026-11-29T08:05:00",
+  "rows": [
+   {
+    "id": "li-1",
+    "name": "Ines Kowal",
+    "kind": "known",
+    "what": "Alum from the climbing club, now at a fintech startup: happy to read your resume this week."
+   },
+   {
+    "id": "li-2",
+    "name": "Lucia Ferrante",
+    "kind": "pitch",
+    "what": "Staffing agency, offering a commission-only sales internship.",
+    "draft": "Thanks for thinking of me, Lucia. I'm focused on product and engineering internships this summer, so I'll pass on this one."
+   }
+  ]
  }
 }

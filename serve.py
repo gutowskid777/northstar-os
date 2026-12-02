@@ -791,7 +791,7 @@ def main():
         sys.exit('No dashboard/demo/ directory, so there is no demo data to show.')
     P = Paths(demo=args.demo)
     if args.demo:
-        # The demo starts from its own saved docs (a calmer widget layout), kept in memory only.
+        # The demo starts from its own saved docs (the author's widget layout), kept in memory only.
         for path in glob.glob(os.path.join(DEMO_DIR, 'state', '*.json')):
             doc = os.path.basename(path)[:-5].replace('--', '/')
             if doc in STATE_DOCS:

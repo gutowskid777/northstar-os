@@ -1,9 +1,9 @@
 {
  "layout": {
-  "order": ["outreach", "today", "tom", "do", "money", "learn", "reach", "li", "week", "read", "school", "bots"],
-  "pinned": ["outreach"],
-  "archived": ["learn", "reach"],
-  "col": {"bots": "L"},
+  "order": ["do", "reach", "learn", "li", "money", "outreach", "school", "bots", "read", "today", "tom", "week"],
+  "pinned": ["do"],
+  "archived": ["week", "today"],
+  "col": {"do": "L", "reach": "L", "learn": "L", "li": "L", "money": "R", "outreach": "R", "school": "R", "bots": "R", "read": "R", "tom": "R"},
   "at": "2026-11-29T08:00:00"
  },
  "updated": "2026-11-29T08:00:00"
