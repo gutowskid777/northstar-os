@@ -104,6 +104,7 @@ beside the date, the headline under it) read
 `dashboard/data/hq/extras.json`, and the Oracle
 tab reads `dashboard/data/hq/oracle.json` (its `weekly.current` edge and essay become ACTION and THOUGHTS;
 nothing in this repo writes that file, so the tab stays empty until a routine of your own does); the demo's copies in `dashboard/demo/hq/` and `dashboard/hq/extras.example.json` show each shape.
+The first time a new week's Oracle arrives, the tab plays a short show of how it came together (`dashboard/oracle-show/`, three.js r169, MIT); Replay next to the intro line plays it again.
 `serve.py` is Python standard library only. A new write route keeps the three guards the others use:
 the same-origin check, the `Content-Type` requirement, and the atomic save with a backup. Another
 port: `python3 serve.py --port 8123`.

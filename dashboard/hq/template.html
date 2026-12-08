@@ -14,12 +14,14 @@
   script below provides: each doc is a JSON file under dashboard/data/state/ (demo mode keeps them in
   memory and writes nothing). Widgets: Priorities, Today, This week, Reach out, Outreach, HQ learned,
   School, Bots, plus Tomorrow (from 5pm) and Weekend and next week (Friday noon to Sunday).
+  The Oracle tab plays a short show the first time a new week's Oracle arrives (dashboard/oracle-show/).
   A widget with no data is not drawn.
 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600&display=swap">
+<script type="importmap">{"imports":{"three":"/oracle-show/vendor/three/build/three.module.min.js","three/addons/":"/oracle-show/vendor/three/examples/jsm/"}}</script>
 <style>:root{
   --bg:#ECEAF1; --ink:#1A1625; --mute:#6B6578; --faint:#A39DB0; --line:#DCD8E4; --tile:#FFFFFF;
   --acc:#5B3DF5; --onacc:#FFFFFF; --accsoft:#E6E1FF;
@@ -1483,6 +1485,12 @@ h1.oracle{font:900 var(--s1)/.9 var(--disp);margin:0;text-transform:uppercase;co
 .how li b{font-weight:600;color:var(--ink2)}
 .how li span{margin-left:4px}
 .intro{font:400 var(--s3)/1.5 var(--text);color:var(--mute);margin:26px auto 0;max-width:1100px}
+/* the weekly show: a New tag on a new week, Replay plays it again */
+.newpill{display:inline-block;vertical-align:1px;margin-left:8px;font:700 11px/1 var(--text);letter-spacing:.08em;text-transform:uppercase;color:#1a1206;background:#FFD25E;border-radius:999px;padding:5px 8px 4px}
+.replay{display:inline-flex;vertical-align:middle;align-items:center;gap:6px;margin-left:8px;min-height:32px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink2);font:600 13px/1 var(--text);padding:0 12px 0 10px;transition:border-color .15s,color .15s}
+.replay:hover{border-color:var(--acc);color:var(--ink)}
+.replay svg{width:13px;height:13px}
+.newpill[hidden],.replay[hidden]{display:none}
 .fine{color:var(--mute);font-size:var(--s3);margin:18px 0 40px}
 .fine:empty{display:none}
 .toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:9;max-width:calc(100% - 32px);text-align:center}
@@ -1491,7 +1499,7 @@ h1.oracle{font:900 var(--s1)/.9 var(--disp);margin:0;text-transform:uppercase;co
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
 #record-fold{scroll-margin-top:76px}
 </style>
-<p class="wrap intro">Oracle reads what you follow each week and gives you one thing to do and one idea to think about.</p>
+<p class="wrap intro">Oracle reads what you follow each week and gives you one thing to do and one idea to think about.<span class="newpill" id="newpill" title="A new week since you last looked" hidden>New</span><button class="replay" id="replay" type="button" aria-label="Replay how this week came together" hidden><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8a5.5 5.5 0 1 0 1.7-4"/><path d="M2.2 2.2v3.2h3.2"/></svg>Replay</button></p>
 <section class="wrap week" id="week" aria-label="This week"></section>
 <main class="wrap">
   <section class="how" aria-label="How it works">
@@ -1514,6 +1522,7 @@ h1.oracle{font:900 var(--s1)/.9 var(--disp);margin:0;text-transform:uppercase;co
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </template>
 <script>
+window.ORACLE_SHOW_SRC="/oracle-show/oracle-show.js";   /* the weekly show, served from dashboard/oracle-show/ */
 window.__oracleBoot=function(ROOT,HOST){
 "use strict";
 var $=function(s){return ROOT.querySelector(s)};
@@ -1754,6 +1763,44 @@ function initFold(){var b=$("#foldbtn"),box=$("#record-fold"),note=$("#foldnote"
     note.textContent=on?"Every thread, with Keep, Drop, Dig and Note on each.":"";}
   b.onclick=function(){on=!on;try{sessionStorage.setItem("oracle-fold",on?"1":"0");}catch(err){}paint();if(on&&!RM)box.scrollIntoView({behavior:"smooth",block:"start"});};paint();}
 renderWeekly();initFold();render();renderPeople();renderRecord();
+
+/* The weekly show (dashboard/oracle-show/, the file window.ORACLE_SHOW_SRC names; three.js r169, MIT).
+   The first time a new Oracle week is opened it plays once: a rush through everything Oracle read, the sources that fed
+   this week's two picks light up and grow a crystal shaped by their connections, ACTION and THOUGHTS form inside it, it
+   breaks and the words drop onto this page, glowing, then cool. Replay plays it again; Skip, Esc or a tap jumps to the
+   page. Reduced motion, no WebGL2, no storage to remember the week or no show file: no show, the page as always.
+   The words are hidden before the first paint while it loads, so they are never seen before the show makes them. */
+(function weeklyShow(){
+  var SRC=window.ORACLE_SHOW_SRC, w=DATA.weekly&&DATA.weekly.current, week=$("#week"), intro=$(".intro"), main=$("main");
+  var blks=week?week.querySelectorAll(".blk"):[];
+  if(!SRC||!w||!w.date||blks.length<2)return;
+  var gl=false;try{gl=!!document.createElement("canvas").getContext("webgl2");}catch(err){}
+  if(RM||!gl)return;
+  var KEY="oracle.show.seenWeek", WEEK=String(w.date), box=null;
+  try{localStorage.setItem(KEY+".t","1");localStorage.removeItem(KEY+".t");box=localStorage;}catch(err){try{sessionStorage.setItem(KEY+".t","1");box=sessionStorage;}catch(err2){}}
+  var isNew=false;try{isNew=!!box&&box.getItem(KEY)!==WEEK;}catch(err){}
+  function markSeen(){try{if(box)box.setItem(KEY,WEEK);}catch(err){}}
+  var pill=$("#newpill"), rp=$("#replay");
+  if(pill)pill.hidden=!isNew; if(rp)rp.hidden=false;
+  var A=blks[0], T=blks[1], targets={wordA:A.querySelector(".word"),titleA:A.querySelector("h3"),wordT:T.querySelector(".word"),titleT:T.querySelector("h3")};
+  if(!targets.wordA||!targets.titleA||!targets.wordT||!targets.titleT)return;
+  var rootNode=week.getRootNode(), mountTo=rootNode.host?rootNode:rootNode.body;   // HQ's tab: its shadow root; alone: the body
+  var text=[targets.wordA,targets.titleA,targets.wordT,targets.titleT], rest=[intro,main];
+  [A,T].forEach(function(b){Array.prototype.forEach.call(b.querySelectorAll(".bc > *:not(h3)"),function(e){rest.push(e);});});
+  var curtain=null, held=false;
+  function hold(){held=true;[intro,week,main].forEach(function(e){if(e)e.style.visibility="hidden";});
+    curtain=el("div",{"aria-hidden":"true"});curtain.style.cssText="position:fixed;inset:0;z-index:1000;background:#000";mountTo.appendChild(curtain);}
+  function release(){if(curtain){curtain.remove();curtain=null;}if(!held)return;held=false;[intro,week,main].forEach(function(e){if(e)e.style.visibility="";});}
+  var page={set:function(t,r){release();text.forEach(function(e){e.style.opacity=t;});rest.forEach(function(e){if(e)e.style.opacity=r;});},
+    reset:function(){release();text.concat(rest).forEach(function(e){if(e)e.style.opacity="";});}};
+  var ready=null;
+  function load(){if(!ready)ready=import(SRC).then(function(m){var wk=m.weekFrom(DATA);if(!wk)throw new Error("no week to show");
+    return m.createOracleShow({week:wk,targets:targets,page:page,mount:mountTo,onDone:markSeen});});return ready;}
+  function fail(err){release();ready=null;if(window.console)console.warn("Oracle show:",err&&err.message||err);}
+  function play(){load().then(function(s){s.play();},fail);}
+  if(rp)rp.addEventListener("click",play);
+  if(isNew){hold();var wait=setTimeout(release,8000);load().then(function(s){clearTimeout(wait);s.play();},function(err){clearTimeout(wait);fail(err);});}
+})();
 window.__oracle={act:act,acted:function(){return acted},save:save,db:function(){return db}};
 if(window.claude&&window.claude.use){
  window.claude.use("db").then(function(s){ if(!s)return; db=s;
